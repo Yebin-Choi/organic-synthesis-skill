@@ -232,11 +232,11 @@ acetaminophen, celecoxib, imatinib, lapatinib, valsartan
 변환기가 한다.
 
 ```
-PYTHONIOENCODING=utf-8 envs/main/Scripts/python.exe scripts/to_docx.py
+PYTHONIOENCODING=utf-8 python scripts/to_docx.py
 ```
 
-여기서도 `envs/main/Scripts/python.exe` 가 없으면 네 파이썬(`python` 또는
-`python3`)으로 바꿔 돌린다.
+`python` 이 없다고 하면 `python3` 으로 바꿔 돌린다. 이 저장소를 만든 사람의
+가상환경(`envs/main/Scripts/python.exe`)이 있으면 그것을 써도 된다.
 
 **꾸러미가 없다고 멈추면** 두 개를 깔고 다시 돌린다. 변환기가 무엇이 없는지
 이름을 대 준다.
@@ -338,7 +338,7 @@ https://models.dev/api.json (1024 단위의 정확한 수)
 보고서를 저장했으면 **네가 직접** 검사기를 돌린다. 시키지 않아도 돌린다.
 
 ```
-PYTHONIOENCODING=utf-8 envs/main/Scripts/python.exe scripts/check_numbers.py --summary
+PYTHONIOENCODING=utf-8 python scripts/check_numbers.py --summary
 ```
 
 **`--summary` 를 꼭 붙인다.** 붙이지 않으면 40KB 가 넘는 JSON 이 통째로 쏟아져
@@ -350,9 +350,9 @@ PYTHONIOENCODING=utf-8 envs/main/Scripts/python.exe scripts/check_numbers.py --s
 다른 과정이 나오고, 저장소에는 제출물이 아닌 파일이 쌓인다.
 `--summary` 가 그 일을 한다.
 
-**`envs/main/Scripts/python.exe` 가 없는 컴퓨터라면** 그것은 이 저장소를 만든
-사람의 가상환경이다. 그 자리에 네 파이썬을 넣어 돌린다. 윈도우면 `python`,
-맥, 리눅스면 `python3` 이다.
+**`python` 이 없다고 하면** `python3` 으로 바꿔 돌린다. 맥과 리눅스가 그렇다.
+이 저장소를 만든 사람의 가상환경(`envs/main/Scripts/python.exe`)이 있으면
+그것을 써도 되지만, 없는 컴퓨터가 보통이다.
 
 ```
 PYTHONIOENCODING=utf-8 python scripts/check_numbers.py --summary
