@@ -1,0 +1,14 @@
+{
+  "cas": "637354-25-7",
+  "supplier": "ChemScene",
+  "product_no": "CS-1635255",
+  "url": "https://www.chemscene.com/product/637354-25-7.html",
+  "found": true,
+  "fetched_at": "2026-12-16T21:40:00+09:00",
+  "method": "browser (제품 블록만 추림)",
+  "note": "카탈로그에 있으나 포장별 가격을 공개하지 않는다 (Bulk Inquiry)",
+  "raw_sha256": "d4766ad1d5579866440f2f8dedf8f29d03a5021862e170216706e3a268eeffc5",
+  "raw_chars": 207,
+  "raw_text": "CAS No. 637354-25-7\nCat. No.\tCS-1635255\nPurity\t>=97%\nStructure of 637354-25-7\nSize\t\tPrice\tQuantity\n Bulk Inquiry\nMolecular Formula\tC10H9N3O2S\nMolecular Weight\t235.26\nSMILES\tO=S(=O)(C=1N=CC=C(N1)C2=CN=CC=C2)C",
+  "snapshot_file": "637354-25-7__chemscene_CS1635255.json"
+}

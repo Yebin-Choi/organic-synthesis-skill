@@ -1,0 +1,337 @@
+{
+  "model": "drfp_randomforest_uspto",
+  "stage": "yield",
+  "tool": "drfp (개발자가 공개한 저장소). 학습 스크립트 scripts/training/yield_prediction_uspto.py 와 같은 자료와 같은 fingerprint 설정이다",
+  "why_this_data": "개발자가 함께 주는 AZ 자료는 AstraZeneca 사내 전자연구노트 반응이고, Yield-BERT 공개 체크포인트는 Buchwald-Hartwig 한 반응군이다. 우리 경로의 아마이드 결합과 아실화는 둘 중 어느 쪽에도 없다. 같은 저장소가 주는 USPTO USPTO 반응 기록 자료로 옮겨 학습했다",
+  "why_many_regressors": "개발자가 USPTO 에 쓴 알고리즘은 XGBoost 하나지만, 같은 저장소가 AstraZeneca 자료에는 XGBoost 와 RandomForest 와 MLP 세 변형을 준다. 개발자가 준 셋은 모두 tree 또는 neural network 계열이라, linear 인 Ridge 와 k-nearest neighbor 를 기준선으로 더해 7종을 같은 fingerprint 로 같은 학습 자료와 시험 자료에서 견주었다. 기준선을 넘지 못하는 알고리즘이 있다면 fingerprint 에 수율로 읽을 신호가 얼마나 있는지도 함께 드러난다",
+  "encoder": {
+    "n_folded_length": 2048,
+    "radius": 3,
+    "rings": true
+  },
+  "regressor_comparison": {
+    "Ridge": {
+      "family": "linear",
+      "from_author_repo": false,
+      "mae": 20.48,
+      "r2": 0.0729,
+      "fit_seconds": 1.1
+    },
+    "kNN": {
+      "family": "k-nearest neighbor",
+      "from_author_repo": false,
+      "mae": 20.51,
+      "r2": 0.0079,
+      "fit_seconds": 6.5
+    },
+    "RandomForest": {
+      "family": "bagging",
+      "from_author_repo": true,
+      "mae": 19.67,
+      "r2": 0.1241,
+      "fit_seconds": 478.3
+    },
+    "ExtraTrees": {
+      "family": "bagging",
+      "from_author_repo": false,
+      "mae": 25.15,
+      "r2": -0.5718,
+      "fit_seconds": 828.1
+    },
+    "HistGradientBoosting": {
+      "family": "boosting",
+      "from_author_repo": false,
+      "mae": 20.28,
+      "r2": 0.1007,
+      "fit_seconds": 16.9
+    },
+    "XGBoost": {
+      "family": "boosting",
+      "from_author_repo": true,
+      "mae": 20.05,
+      "r2": 0.1101,
+      "fit_seconds": 5.0
+    },
+    "MLP": {
+      "family": "neural network",
+      "from_author_repo": true,
+      "mae": 20.51,
+      "r2": 0.0541,
+      "fit_seconds": 47.8
+    }
+  },
+  "regressor_chosen": "RandomForest",
+  "regressor_choice_reason": "같은 시험 자료에서 R2가 가장 높다",
+  "author_reference": {
+    "above": {
+      "n": 39524,
+      "r2": 0.1243,
+      "mae": 15.64
+    },
+    "below": {
+      "n": 60408,
+      "r2": 0.1977,
+      "mae": 19.54
+    }
+  },
+  "n_train": 60000,
+  "n_test": 8000,
+  "in_domain_benchmark": {
+    "family": "배깅 숲",
+    "from_author_repo": true,
+    "mae": 19.67,
+    "r2": 0.1241,
+    "fit_seconds": 478.3
+  },
+  "domain_check": {
+    "metric": "학습 자료에서 가장 비슷한 반응과 얼마나 겹치는지를 Tanimoto 유사도로 쟀다. 두 반응의 fingerprint 에서 함께 켜진 비트 비율이고, 1 에 가까울수록 학습 자료에 비슷한 반응이 있다는 뜻이다",
+    "cutoff": 0.3,
+    "n_reactions": 23,
+    "n_in_domain": 19,
+    "n_out_of_domain": 4,
+    "tanimoto_min": 0.23728813230991364,
+    "tanimoto_max": 0.8666666746139526,
+    "tanimoto_mean": 0.4931948761577192
+  },
+  "status": "ok",
+  "reportable": true,
+  "attribution": "none",
+  "in_domain_pred": {
+    "n": 19,
+    "mean": 71.46764995908869,
+    "min": 56.49285838574428,
+    "max": 86.63425674603171
+  },
+  "rows": [
+    {
+      "candidate": "acetaminophen",
+      "route_rank": 0,
+      "depth": 1,
+      "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "yield_pred_percent": 85.7075535714286,
+      "nearest_train_tanimoto": 0.6578947305679321,
+      "nearest_train_yield_percent": 86.1,
+      "in_domain": true
+    },
+    {
+      "candidate": "acetaminophen",
+      "route_rank": 1,
+      "depth": 1,
+      "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "yield_pred_percent": 79.54500000000003,
+      "nearest_train_tanimoto": 0.5538461804389954,
+      "nearest_train_yield_percent": 79.1,
+      "in_domain": true
+    },
+    {
+      "candidate": "acetaminophen",
+      "route_rank": 2,
+      "depth": 1,
+      "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "yield_pred_percent": 77.34776666666671,
+      "nearest_train_tanimoto": 0.6538461446762085,
+      "nearest_train_yield_percent": 61.6,
+      "in_domain": true
+    },
+    {
+      "candidate": "celecoxib",
+      "route_rank": 0,
+      "depth": 1,
+      "reaction_smiles": "Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+      "yield_pred_percent": 77.66483333333333,
+      "nearest_train_tanimoto": 0.7011494040489197,
+      "nearest_train_yield_percent": 94.2,
+      "in_domain": true
+    },
+    {
+      "candidate": "celecoxib",
+      "route_rank": 1,
+      "depth": 1,
+      "reaction_smiles": "Cc1ccc(C(=O)C=C(O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+      "yield_pred_percent": 73.39849999999996,
+      "nearest_train_tanimoto": 0.6705882549285889,
+      "nearest_train_yield_percent": 71.9,
+      "in_domain": true
+    },
+    {
+      "candidate": "celecoxib",
+      "route_rank": 2,
+      "depth": 1,
+      "reaction_smiles": "CC(=O)c1ccc(C)cc1.CCOC(=O)C(F)(F)F.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+      "yield_pred_percent": 70.24950000000001,
+      "nearest_train_tanimoto": 0.4444444477558136,
+      "nearest_train_yield_percent": 94.2,
+      "in_domain": true
+    },
+    {
+      "candidate": "imatinib",
+      "route_rank": 0,
+      "depth": 1,
+      "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+      "yield_pred_percent": 67.16556250000002,
+      "nearest_train_tanimoto": 0.6842105388641357,
+      "nearest_train_yield_percent": 50.2,
+      "in_domain": true
+    },
+    {
+      "candidate": "imatinib",
+      "route_rank": 0,
+      "depth": 3,
+      "reaction_smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1.Cc1ccc(N)cc1N>>Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1",
+      "yield_pred_percent": 62.69304166666664,
+      "nearest_train_tanimoto": 0.33870968222618103,
+      "nearest_train_yield_percent": 98.4,
+      "in_domain": true
+    },
+    {
+      "candidate": "imatinib",
+      "route_rank": 1,
+      "depth": 1,
+      "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+      "yield_pred_percent": 68.3119583333334,
+      "nearest_train_tanimoto": 0.5869565010070801,
+      "nearest_train_yield_percent": 96.1,
+      "in_domain": true
+    },
+    {
+      "candidate": "imatinib",
+      "route_rank": 1,
+      "depth": 3,
+      "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=S(Cl)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+      "yield_pred_percent": 86.63425674603171,
+      "nearest_train_tanimoto": 0.8666666746139526,
+      "nearest_train_yield_percent": 97.9,
+      "in_domain": true
+    },
+    {
+      "candidate": "imatinib",
+      "route_rank": 2,
+      "depth": 3,
+      "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=C(Cl)C(=O)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+      "yield_pred_percent": 82.94340075757567,
+      "nearest_train_tanimoto": 0.6097561120986938,
+      "nearest_train_yield_percent": 55.0,
+      "in_domain": true
+    },
+    {
+      "candidate": "lapatinib",
+      "route_rank": 0,
+      "depth": 1,
+      "reaction_smiles": "CS(=O)(=O)CCN.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1>>CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+      "yield_pred_percent": 67.25959702380953,
+      "nearest_train_tanimoto": 0.3777777850627899,
+      "nearest_train_yield_percent": 38.8,
+      "in_domain": true
+    },
+    {
+      "candidate": "lapatinib",
+      "route_rank": 0,
+      "depth": 3,
+      "reaction_smiles": "Fc1cccc(CBr)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+      "yield_pred_percent": 79.74233333333335,
+      "nearest_train_tanimoto": 0.47999998927116394,
+      "nearest_train_yield_percent": 95.0,
+      "in_domain": true
+    },
+    {
+      "candidate": "lapatinib",
+      "route_rank": 0,
+      "depth": 5,
+      "reaction_smiles": "Nc1ccc(O)c(Cl)c1.O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1",
+      "yield_pred_percent": 61.302166666666636,
+      "nearest_train_tanimoto": 0.54666668176651,
+      "nearest_train_yield_percent": 98.90000000000002,
+      "in_domain": true
+    },
+    {
+      "candidate": "lapatinib",
+      "route_rank": 1,
+      "depth": 3,
+      "reaction_smiles": "Fc1cccc(CCl)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+      "yield_pred_percent": 72.17909523809529,
+      "nearest_train_tanimoto": 0.3469387888908386,
+      "nearest_train_yield_percent": 38.1,
+      "in_domain": true
+    },
+    {
+      "candidate": "lapatinib",
+      "route_rank": 2,
+      "depth": 3,
+      "reaction_smiles": "O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1.OCc1cccc(F)c1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+      "yield_pred_percent": 73.30038690476191,
+      "nearest_train_tanimoto": 0.2571428716182709,
+      "nearest_train_yield_percent": 51.9,
+      "in_domain": false
+    },
+    {
+      "candidate": "valsartan",
+      "route_rank": 0,
+      "depth": 1,
+      "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O.CCCCC(=O)Cl>>CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(C(=O)O)C(C)C",
+      "yield_pred_percent": 67.96762500000001,
+      "nearest_train_tanimoto": 0.3333333432674408,
+      "nearest_train_yield_percent": 92.9,
+      "in_domain": true
+    },
+    {
+      "candidate": "valsartan",
+      "route_rank": 0,
+      "depth": 3,
+      "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O.C[Si](C)(C)N=[N+]=[N-]>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+      "yield_pred_percent": 64.14816666666665,
+      "nearest_train_tanimoto": 0.512499988079071,
+      "nearest_train_yield_percent": 82.3,
+      "in_domain": true
+    },
+    {
+      "candidate": "valsartan",
+      "route_rank": 0,
+      "depth": 5,
+      "reaction_smiles": "CC(C)C(=O)C(=O)O.N#Cc1ccccc1-c1ccc(CN)cc1>>CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O",
+      "yield_pred_percent": 67.8153095238095,
+      "nearest_train_tanimoto": 0.23728813230991364,
+      "nearest_train_yield_percent": 60.0,
+      "in_domain": false
+    },
+    {
+      "candidate": "valsartan",
+      "route_rank": 1,
+      "depth": 3,
+      "reaction_smiles": "CC(C)C(NCc1ccc(Br)cc1)C(=O)O.OB(O)c1ccccc1-c1nn[nH]n1>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+      "yield_pred_percent": 56.49285838574428,
+      "nearest_train_tanimoto": 0.5964912176132202,
+      "nearest_train_yield_percent": 58.1,
+      "in_domain": true
+    },
+    {
+      "candidate": "valsartan",
+      "route_rank": 1,
+      "depth": 5,
+      "reaction_smiles": "CC(C)C(=O)C(=O)O.NCc1ccc(Br)cc1>>CC(C)C(NCc1ccc(Br)cc1)C(=O)O",
+      "yield_pred_percent": 67.8153095238095,
+      "nearest_train_tanimoto": 0.23728813230991364,
+      "nearest_train_yield_percent": 60.0,
+      "in_domain": false
+    },
+    {
+      "candidate": "valsartan",
+      "route_rank": 2,
+      "depth": 3,
+      "reaction_smiles": "Brc1ccccc1-c1nn[nH]n1.CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+      "yield_pred_percent": 57.13213333333335,
+      "nearest_train_tanimoto": 0.4126984179019928,
+      "nearest_train_yield_percent": 47.7,
+      "in_domain": true
+    },
+    {
+      "candidate": "valsartan",
+      "route_rank": 2,
+      "depth": 5,
+      "reaction_smiles": "CC(C)C(=O)C(=O)O.CC1(C)OB(c2ccc(CN)cc2)OC1(C)C>>CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O",
+      "yield_pred_percent": 67.8153095238095,
+      "nearest_train_tanimoto": 0.23728813230991364,
+      "nearest_train_yield_percent": 60.0,
+      "in_domain": false
+    }
+  ]
+}

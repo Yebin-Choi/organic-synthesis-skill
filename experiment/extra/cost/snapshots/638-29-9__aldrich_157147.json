@@ -1,0 +1,14 @@
+{
+ "cas": "638-29-9",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "aldrich/157147",
+ "url": "https://www.sigmaaldrich.com/KR/ko/product/aldrich/157147",
+ "found": true,
+ "fetched_at": "2026-12-15T06:52:20+00:00",
+ "method": "browser_capture",
+ "note": "",
+ "raw_sha256": "1492b82cbbafe038aa7328a4b0508bec8fd4a70969dec4b689dfbf510690f5ba",
+ "raw_chars": 142,
+ "raw_text": "사이즈/SKU\t재고 정보\t가격 (VAT 별도)\n\n25 g\n157147-25G\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩68,208\n\n100 g\n157147-100G\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩101,703\n제품정보 (DICE 배송 시 비용 별도)\n",
+ "snapshot_file": "extra/cost/snapshots/638-29-9__aldrich_157147.json"
+}

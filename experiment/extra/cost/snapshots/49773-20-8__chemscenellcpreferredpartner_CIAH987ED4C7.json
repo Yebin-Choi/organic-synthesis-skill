@@ -1,0 +1,14 @@
+{
+ "cas": "49773-20-8",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "chemscenellcpreferredpartner/CIAH987ED4C7",
+ "url": "https://www.sigmaaldrich.com/KR/ko/product/chemscenellcpreferredpartner/CIAH987ED4C7",
+ "found": true,
+ "fetched_at": "2026-12-15T06:51:40+00:00",
+ "method": "browser_capture",
+ "note": "",
+ "raw_sha256": "34c7097bf31855d658798c36048ae31b595cfcd96fd3440ca7e68491de35c88f",
+ "raw_chars": 417,
+ "raw_text": "사이즈/SKU\t재고 정보\t가격 (VAT 별도)\n\n100 mg\nCIAH987ED4C7-100MG\t\nAldrich 제휴사로부터 12일 내에 출하\n\t\n₩183,300\n\n250 mg\nCIAH987ED4C7-250MG\t\nAldrich 제휴사로부터 12일 내에 출하\n\t\n₩193,300\n\n1 g\nCIAH987ED4C7-1G\t\nAldrich 제휴사로부터 12일 내에 출하\n\t\n₩201,700\n\n5 g\nCIAH987ED4C7-5G\t\nAldrich 제휴사로부터 12일 내에 출하\n\t\n₩296,700\n\n25 g\nCIAH987ED4C7-25G\t\nAldrich 제휴사로부터 12일 내에 출하\n\t\n₩605,200\n\n100 g\nCIAH987ED4C7-100G\t\nAldrich 제휴사로부터 17일 내에 출하\n\t\n₩1,922,300\n제품정보 (DICE 배송 시 비용 별도)\n",
+ "snapshot_file": "extra/cost/snapshots/49773-20-8__chemscenellcpreferredpartner_CIAH987ED4C7.json"
+}

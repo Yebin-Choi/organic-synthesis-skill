@@ -1,0 +1,14 @@
+{
+ "cas": "95-80-7",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "aldrich/101915",
+ "url": "https://www.sigmaaldrich.com/KR/ko/product/aldrich/101915",
+ "found": true,
+ "fetched_at": "2026-12-15T06:52:20+00:00",
+ "method": "browser_capture",
+ "note": "",
+ "raw_sha256": "80002fb23f91d6ff26dca03974af0e6d84a71b7dc9f6258fb379397ea21c344e",
+ "raw_chars": 143,
+ "raw_text": "사이즈/SKU\t재고 정보\t가격 (VAT 별도)\n\n50 g\n101915-50G\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩109,011\n\n250 g\n101915-250G\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩233,552\n제품정보 (DICE 배송 시 비용 별도)\n",
+ "snapshot_file": "extra/cost/snapshots/95-80-7__aldrich_101915.json"
+}

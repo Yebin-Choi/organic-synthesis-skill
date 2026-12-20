@@ -1,0 +1,58 @@
+{
+ "panel_half_span_angstrom": 14.66,
+ "figure": "results/figures_bonus/fig_cpk_candidates.png",
+ "note": "Discovery Studio 가 없어 RDKit 으로 3차원 좌표를 만들고 반데르발스 반지름의 원을 깊이 순으로 겹쳐 그렸다. 색은 CPK 관습을 따르고 반지름은 Bondi 1964 값을 쓴다.",
+ "vdw_radii_angstrom": {
+  "H": 1.2,
+  "C": 1.7,
+  "N": 1.55,
+  "O": 1.52,
+  "F": 1.47,
+  "S": 1.8,
+  "Cl": 1.75
+ },
+ "panel_span_angstrom": null,
+ "rows": [
+  {
+   "candidate": "celecoxib",
+   "chembl_id": "CHEMBL118",
+   "embedded": true,
+   "n_atoms_with_h": 40,
+   "method": "ETKDGv3 + MMFF94 최적화",
+   "seed": "0xF00D"
+  },
+  {
+   "candidate": "imatinib",
+   "chembl_id": "CHEMBL941",
+   "embedded": true,
+   "n_atoms_with_h": 68,
+   "method": "ETKDGv3 + MMFF94 최적화",
+   "seed": "0xF00D"
+  },
+  {
+   "candidate": "lapatinib",
+   "chembl_id": "CHEMBL554",
+   "embedded": true,
+   "n_atoms_with_h": 66,
+   "method": "ETKDGv3 + MMFF94 최적화",
+   "seed": "0xF00D"
+  },
+  {
+   "candidate": "valsartan",
+   "chembl_id": "CHEMBL1069",
+   "embedded": true,
+   "n_atoms_with_h": 61,
+   "method": "ETKDGv3 + MMFF94 최적화",
+   "seed": "0xF00D"
+  },
+  {
+   "candidate": "acetaminophen",
+   "chembl_id": "CHEMBL112",
+   "embedded": true,
+   "n_atoms_with_h": 20,
+   "method": "ETKDGv3 + MMFF94 최적화",
+   "seed": "0xF00D"
+  }
+ ],
+ "code_sha256": "70f856661c7d9d1961c1e43592d1735798c74a9c6ebc49aae944940ff5cdde64"
+}

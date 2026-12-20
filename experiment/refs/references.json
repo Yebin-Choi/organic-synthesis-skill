@@ -1,0 +1,105 @@
+{
+ "무엇인가": "보고서 참고문헌 절에 들어갈 서지와 그 확인 경로",
+ "고른 기준": "실제로 근거로 쓴 것만 넣는다. 도구를 썼다는 이유로 넣지 않고, 그 문헌이 보고서의 어느 주장을 떠받치는지 적을 수 있을 때만 넣는다",
+ "문헌 수": 10,
+ "문헌": [
+  {
+   "번호": 1,
+   "쓴 자리": "경로 단계 도구",
+   "서지": "Saigiridharan, L.; Hassen, A. K.; Lai, H.; Torren-Peraire, P.; Engkvist, O.; Genheden, S. AiZynthFinder 4.0: developments based on learnings from 3 years of industrial application. J. Cheminform. 2024, 16(1).",
+   "DOI": "10.1186/s13321-024-00860-x",
+   "확인": "Crossref 서지 대조",
+   "무엇의 근거인가": "경로를 만든 도구 자체"
+  },
+  {
+   "번호": 2,
+   "쓴 자리": "조건 단계 도구",
+   "서지": "Wang, X.; Hsieh, C.-Y.; Yin, X.; Wang, J.; Li, Y.; Deng, Y.; Jiang, D.; Wu, Z.; Du, H.; Chen, H.; Li, Y.; Liu, H.; Wang, Y.; Luo, P.; Hou, T.; Yao, X. Generic Interpretable Reaction Condition Predictions with Open Reaction Condition Datasets and Unsupervised Learning of Reaction Center. Research 2023, 6, 0231.",
+   "DOI": "10.34133/research.0231",
+   "확인": "개발자가 저장소 README 에 적어 둔 인용",
+   "무엇의 근거인가": "Parrot 이 무엇을 학습해 무엇을 내놓는 모델인가"
+  },
+  {
+   "번호": 3,
+   "쓴 자리": "수율 단계의 fingerprint",
+   "서지": "Probst, D.; Schwaller, P.; Reymond, J.-L. Reaction Classification and Yield Prediction using the Differential Reaction Fingerprint DRFP. Digital Discovery 2022.",
+   "DOI": null,
+   "확인": "개발자가 저장소 README 에 적어 둔 인용",
+   "무엇의 근거인가": "DRFP 가 반응을 숫자 배열로 바꾸기만 하고 수율을 내놓지 않는다는 것"
+  },
+  {
+   "번호": 4,
+   "쓴 자리": "수율 단계의 공개 체크포인트",
+   "서지": "Schwaller, P.; Vaucher, A. C.; Laino, T.; Reymond, J.-L. Prediction of chemical reaction yields using deep learning. Mach. Learn.: Sci. Technol. 2021, 2(1), 015016.",
+   "DOI": null,
+   "확인": "개발자가 저장소 README 에 적어 둔 인용",
+   "무엇의 근거인가": "공개 수율 모델이 어느 반응 묶음을 학습했는가"
+  },
+  {
+   "번호": 5,
+   "쓴 자리": "원자 경제성 축",
+   "서지": "Trost, B. M. The Atom Economy—A Search for Synthetic Efficiency. Science 1991, 254(5037), 1471-1477.",
+   "DOI": "10.1126/science.1962206",
+   "확인": "Crossref 서지 대조",
+   "무엇의 근거인가": "떨어져 나가는 원자 수를 효율의 척도로 삼는 근거"
+  },
+  {
+   "번호": 6,
+   "쓴 자리": "선택성 대리 지표",
+   "서지": "Ishida, S.; Terayama, K.; Kojima, R.; Takasu, K.; Okuno, Y. AI-Driven Synthetic Route Design Incorporated with Retrosynthesis Knowledge. J. Chem. Inf. Model. 2022, 62(6), 1357-1367.",
+   "DOI": "10.1021/acs.jcim.1c01074",
+   "확인": "Crossref 는 보조자료 DOI(.s001) 를 돌려줬다. 본문 DOI 는 doc2.md 의 서지와 같다",
+   "무엇의 근거인가": "STScore 의 정의. 우리 결과로는 이 지표가 경로를 가르지 못했다"
+  },
+  {
+   "번호": 7,
+   "쓴 자리": "공정 난이도 축",
+   "서지": "Van Aken, K.; Strekowski, L.; Patiny, L. EcoScale, a semi-quantitative tool to select an organic preparation based on economical and ecological parameters. Beilstein J. Org. Chem. 2006, 2, 3.",
+   "DOI": "10.1186/1860-5397-2-3",
+   "확인": "원문을 직접 읽어 벌점표와 기준선을 대조",
+   "무엇의 근거인가": "100 점에서 벌점을 빼는 방식과 온도 벌점표. 기준선은 >75 excellent, >50 acceptable, <50 inadequate"
+  },
+  {
+   "번호": 8,
+   "쓴 자리": "합성 비용 축",
+   "서지": "Badowski, T.; Molga, K.; Grzybowski, B. A. Selection of cost-effective yet chemically diverse pathways from the networks of computer-generated retrosynthetic plans. Chem. Sci. 2019, 10(17), 4640-4651.",
+   "DOI": "10.1039/c8sc05611k",
+   "확인": "Crossref 서지 대조",
+   "무엇의 근거인가": "경로 비용을 단계마다 거슬러 올라가며 더하는 식"
+  },
+  {
+   "번호": 9,
+   "쓴 자리": "비용 축의 한계",
+   "서지": "Fromer, J. C.; Coley, C. W. An algorithmic framework for synthetic cost-aware decision making in molecular design. Nat. Comput. Sci. 2024, 4(6), 440-450.",
+   "DOI": "10.1038/s43588-024-00639-y",
+   "확인": "Crossref 서지 대조. 제목에 SPARROW 가 붙지 않는다",
+   "무엇의 근거인가": "시약과 촉매와 용매 비용은 이 분야에서 아직 풀리지 않았다는 것"
+  },
+  {
+   "번호": 10,
+   "쓴 자리": "템플릿의 한계",
+   "서지": "Coley, C. W.; Rogers, L.; Green, W. H.; Jensen, K. F. Computer-Assisted Retrosynthesis Based on Molecular Similarity. ACS Cent. Sci. 2017, 3(12), 1237-1245.",
+   "DOI": "10.1021/acscentsci.7b00355",
+   "확인": "Crossref 서지 대조",
+   "무엇의 근거인가": "템플릿은 적용 대상이 그 템플릿이 나온 전례와 비슷할 때만 안전하다는 것"
+  }
+ ],
+ "확인하지 못해 쓰지 않기로 한 것": [
+  {
+   "무엇": "buyable 의 $100/g 기준",
+   "doc5 가 적은 출처": "Segler & Chen, 2019, self-play 논문",
+   "확인 결과": "확인하지 못했다. Segler 2018 Nature 555, 604-610 과 Schreck 2019 ACS Cent. Sci. 5(6), 970-981 은 본문을 열 수 없었고(403, 로그인 요구), 그 이름의 self-play 논문은 찾지 못했다",
+   "어떻게 할 것인가": "단가를 못 찾은 출발물질에 고정값을 넣는 처리를 문헌 관행이라고 쓰지 않는다. 우리가 정한 처리라고 쓰고, 고정값을 넣은 것과 비워 둔 것이 결과를 어떻게 바꾸는지 함께 적는다"
+  },
+  {
+   "무엇": "ASKCOS 조건 추천 모듈의 논문",
+   "확인 결과": "저장소 README 에 인용이 없다. Gao, H.; Struble, T. J.; Coley, C. W.; Wang, Y.; Green, W. H.; Jensen, K. F. ACS Cent. Sci. 2018, 4(11), 1465-1476 (DOI 10.1021/acscentsci.8b00357) 이 서지로는 실재하는 논문이나, 그 논문이 이 모듈을 설명한 것인지는 어느 출처도 말해 주지 않았다",
+   "어떻게 할 것인가": "ASKCOS 는 개발자가 공개한 저장소 주소로만 가리킨다. 논문을 끌어다 붙이지 않는다"
+  }
+ ],
+ "확인하며 바로잡은 것": [
+  "AiZynthFinder 4.0 의 제1개발자는 Genheden 이 아니라 Saigiridharan 이다. doc5.md 의 서지가 Genheden, S. et al. 로 적혀 있었다",
+  "SPARROW 논문의 제목에는 SPARROW 가 들어가지 않는다",
+  "Coley 2017 의 DOI 는 10.1021/acscentsci.7b00355 다. 제목이 비슷한 10.1021/acscentsci.7b00064 는 반응 결과를 예측하는 다른 논문이다"
+ ]
+}

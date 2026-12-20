@@ -1,0 +1,5 @@
+cas,name_en,density_g_per_ml,source
+108-24-7,Acetic anhydride,1.08,Sigma-Aldrich 제품 페이지 sial/320102 density (lit.)
+121-44-8,Triethylamine,0.7275,CRC Handbook of Chemistry and Physics 95th ed. p.3-526 (PubChem CID 8471 경유)
+7087-68-5,"N,N-Diisopropylethylamine",0.742,PubChem CID 81531 Density 0.742 @25 ℃
+64-19-7,Acetic acid,1.049,CRC Handbook 값 (25 ℃). Sigma 페이지의 density 칸을 읽지 못해 문헌값을 썼다

@@ -1,0 +1,30 @@
+{
+ "candidate": "acetaminophen",
+ "source": "results/acetaminophen/raw/aizynth_run.json",
+ "routes_considered": 3,
+ "top_route_steps": 1,
+ "n_reactions": 3,
+ "reactions": [
+  {
+   "candidate": "acetaminophen",
+   "route_rank": 0,
+   "depth": 1,
+   "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "acetaminophen",
+   "route_rank": 1,
+   "depth": 1,
+   "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "acetaminophen",
+   "route_rank": 2,
+   "depth": 1,
+   "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "n_reactants": 1
+  }
+ ]
+}

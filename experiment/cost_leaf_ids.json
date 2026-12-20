@@ -1,0 +1,149 @@
+[
+ {
+  "smiles": "CC(=O)OC(C)=O",
+  "candidates": [
+   "acetaminophen"
+  ],
+  "cid": 7918,
+  "name": "Acetic anhydride",
+  "cas": "108-24-7",
+  "name_pubchem": "ACETIC ANHYDRIDE",
+  "name_source": "공급자 카탈로그 제품 페이지의 제품명"
+ },
+ {
+  "smiles": "Nc1ccc(O)cc1",
+  "candidates": [
+   "acetaminophen"
+  ],
+  "cid": 403,
+  "name": "4-aminophenol",
+  "cas": "123-30-8"
+ },
+ {
+  "smiles": "Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1",
+  "candidates": [
+   "celecoxib"
+  ],
+  "cid": 550193,
+  "name": "4,4,4-Trifluoro-1-(4-methylphenyl)butane-1,3-dione",
+  "cas": "720-94-5",
+  "name_pubchem": "720-94-5",
+  "name_source": "공급자 카탈로그 제품 페이지의 제품명"
+ },
+ {
+  "smiles": "NNc1ccc(S(N)(=O)=O)cc1",
+  "candidates": [
+   "celecoxib"
+  ],
+  "cid": 78105,
+  "name": "4-Hydrazinylbenzenesulfonamide",
+  "cas": "4392-54-5",
+  "name_pubchem": "p-Hydrazinobenzenesulphonamide",
+  "name_source": "공급자 카탈로그 제품 페이지의 제품명"
+ },
+ {
+  "smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1",
+  "candidates": [
+   "imatinib"
+  ],
+  "cid": 4769782,
+  "name": "4-(4-Methyl-1-piperazinylmethyl)benzoic Acid",
+  "cas": "106261-48-7"
+ },
+ {
+  "smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1",
+  "candidates": [
+   "imatinib"
+  ],
+  "cid": 46909855,
+  "name": "2-(methylsulfonyl)-4-(pyridin-3-yl)pyrimidine",
+  "cas": "637354-25-7"
+ },
+ {
+  "smiles": "Cc1ccc(N)cc1N",
+  "candidates": [
+   "imatinib"
+  ],
+  "cid": 7261,
+  "name": "2,4-Diaminotoluene",
+  "cas": "95-80-7"
+ },
+ {
+  "smiles": "CS(=O)(=O)CCN",
+  "candidates": [
+   "lapatinib"
+  ],
+  "cid": 4340561,
+  "name": "2-(Methylsulfonyl)ethanamine",
+  "cas": "49773-20-8",
+  "name_pubchem": "49773-20-8",
+  "name_source": "공급자 카탈로그 제품 페이지의 제품명"
+ },
+ {
+  "smiles": "Fc1cccc(CBr)c1",
+  "candidates": [
+   "lapatinib"
+  ],
+  "cid": 68007,
+  "name": "3-Fluorobenzyl bromide",
+  "cas": "456-41-7"
+ },
+ {
+  "smiles": "Nc1ccc(O)c(Cl)c1",
+  "candidates": [
+   "lapatinib"
+  ],
+  "cid": 77578,
+  "name": "4-Amino-2-chlorophenol",
+  "cas": "3964-52-1"
+ },
+ {
+  "smiles": "O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1",
+  "candidates": [
+   "lapatinib"
+  ],
+  "cid": 136162616,
+  "name": "5-(4-oxo-3H-quinazolin-6-yl)furan-2-carbaldehyde",
+  "cas": "1334953-71-7",
+  "name_pubchem": "1334953-71-7",
+  "name_source": "공급자 카탈로그 제품 페이지의 제품명"
+ },
+ {
+  "smiles": "CC(C)C(=O)C(=O)O",
+  "candidates": [
+   "valsartan"
+  ],
+  "cid": 49,
+  "name": "3-Methyl-2-oxobutanoic acid",
+  "cas": "759-05-7"
+ },
+ {
+  "smiles": "CCCCC(=O)Cl",
+  "candidates": [
+   "valsartan"
+  ],
+  "cid": 61186,
+  "name": "Valeryl chloride",
+  "cas": "638-29-9"
+ },
+ {
+  "smiles": "C[Si](C)(C)N=[N+]=[N-]",
+  "candidates": [
+   "valsartan"
+  ],
+  "cid": 78378,
+  "name": "azidotrimethylsilane",
+  "cas": "4648-54-8"
+ },
+ {
+  "smiles": "N#Cc1ccccc1-c1ccc(CN)cc1",
+  "candidates": [
+   "valsartan"
+  ],
+  "cid": 1393341,
+  "name": "4'-(Aminomethyl)biphenyl-2-carbonitrile",
+  "cas": "133690-92-3",
+  "name_pubchem": "133690-92-3",
+  "name_source": "공급자 카탈로그 제품 페이지의 제품명"
+ }
+]

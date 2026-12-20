@@ -1,0 +1,14 @@
+{
+ "cas": "108-24-7",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "sial/320102",
+ "url": "https://www.sigmaaldrich.com/KR/ko/product/sial/320102",
+ "found": true,
+ "fetched_at": "2026-12-15T06:50:29+00:00",
+ "method": "browser_capture",
+ "note": "",
+ "raw_sha256": "567617464ecafc59fbd4fc6ffb7da3d7af4dece3cd82b2739c0d1ee6b2d11b32",
+ "raw_chars": 236,
+ "raw_text": "사이즈/SKU\t재고 정보\t가격 (VAT 별도)\n\n100 mL\n320102-100ML\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩83,636\n\n500 mL\n320102-500ML\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩148,190\n\n1 L\n320102-1L\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩250,705\n\n4 L\n320102-4L\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩508,211\n제품정보 (DICE 배송 시 비용 별도)\n",
+ "snapshot_file": "extra/cost/snapshots/108-24-7__sial_320102.json"
+}

@@ -1,0 +1,102 @@
+{
+  "format_version": "run-manifest-1.0",
+  "run_id": "95dee5e9aa399b78",
+  "target": "CC(=O)Nc1ccc(O)cc1",
+  "target_id": "acetaminophen",
+  "constraint": null,
+  "input_sha256": "02b2adba4c120ce80c4453d1989f1bde1376c4075a420e81cf7959a904178f4f",
+  "config": {
+    "format_version": "synthex-config-1.0",
+    "profile": "manuscript",
+    "llm": {
+      "provider": "gemini",
+      "model": "gemini-3.7-flash",
+      "use_vertex_ai": false,
+      "timeout_seconds": 600.0,
+      "max_attempts": 3,
+      "thinking_level": null
+    },
+    "agents": {
+      "strategy_count": 3,
+      "route_step_limit": 25,
+      "route_proposal_attempts": 3,
+      "edit_iteration_limit": 6,
+      "editor_turn_limit": 60,
+      "strategy_temperature": 0.1,
+      "route_temperature": 0.3,
+      "critic_temperature": 0.1,
+      "editor_temperature": 0.3,
+      "analyst_temperature": 0.3,
+      "strategy_thinking_level": null,
+      "route_thinking_level": "medium",
+      "critic_thinking_level": "medium",
+      "editor_thinking_level": "medium",
+      "analyst_thinking_level": null
+    },
+    "completion": {
+      "enabled": false,
+      "aizynthfinder_config": null,
+      "stocks": null,
+      "expansion_policies": null,
+      "filter_policies": null,
+      "budget": {
+        "max_transforms": 6,
+        "iteration_limit": 500,
+        "time_limit": 1200,
+        "return_first": true
+      }
+    },
+    "external_asset_manifest": null
+  },
+  "config_sha256": "2a7709a84525ed221b622bd1ea7c5dd4a977dd7580d35a5587cf7c9ab0efd41d",
+  "code_revision": "e4ff392ef0e9bdd58799922444901d6e76e5e6fd+dirty",
+  "dependency_versions": {
+    "synthex": "0.1.0",
+    "aizynthfinder": "not-installed",
+    "google-genai": "1.75.0",
+    "pydantic": "2.13.4",
+    "rdkit": "2023.9.6"
+  },
+  "dependency_lock_sha256": "73279d5062067ab4c36eeb665882128fac1351a0a43bba3b3accfc53c5d4fc3f",
+  "provider": "gemini",
+  "model": "gemini-3.7-flash",
+  "prompt_versions": {
+    "strategy_generator": "strategy-generator-v1",
+    "route_builder": "route-builder-reactionjson-v2",
+    "critic": "critic-v2-atom-accounting",
+    "editor": "editor-v1",
+    "analyst": "analyst-v1"
+  },
+  "prompt_sha256": {
+    "strategy_generator": "7d1576d28634c7ec5f2b6fa8965d3b0dcbb2f981a25674a0437ce73cc10370ec",
+    "route_builder": "30964ffc3e4e4f8012dc6dff32f538ba243c1a4b011f991014fa3627b142e48f",
+    "critic": "7a22d3f990d6973926d4daf6f0bffed06197a1c5ac72025c9ebd728c83513f9d",
+    "editor": "071f9055b023b0f2443f59d36ada60819841e923f1102a7710675059ed28b023",
+    "analyst": "66287e23f36fa03d13839cbd0a81046fb820f6772321a0105b141e0e03ea6d5d"
+  },
+  "external_assets": {},
+  "stage_configs": {},
+  "stage_config_sha256": {},
+  "llm_usage": {
+    "calls": 0,
+    "input_tokens": 0,
+    "cached_input_tokens": 0,
+    "output_tokens": 0,
+    "thought_tokens": 0,
+    "total_tokens": 0
+  },
+  "stage_durations_seconds": {
+    "strategies": 23.07651
+  },
+  "status": "failed",
+  "current_stage": "strategies",
+  "completed_stages": [],
+  "artifacts": {},
+  "failure": {
+    "stage": "strategies",
+    "category": "ServerError",
+    "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  },
+  "created_at": "2026-12-16T05:20:16.221172+00:00",
+  "updated_at": "2026-12-16T05:20:39.425816+00:00"
+}

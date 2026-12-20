@@ -1,0 +1,163 @@
+[
+ {
+  "candidate": "acetaminophen",
+  "route_rank": 0,
+  "depth": 1,
+  "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+  "n_reactants": 2
+ },
+ {
+  "candidate": "acetaminophen",
+  "route_rank": 1,
+  "depth": 1,
+  "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+  "n_reactants": 2
+ },
+ {
+  "candidate": "acetaminophen",
+  "route_rank": 2,
+  "depth": 1,
+  "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+  "n_reactants": 1
+ },
+ {
+  "candidate": "celecoxib",
+  "route_rank": 0,
+  "depth": 1,
+  "reaction_smiles": "Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+  "n_reactants": 2
+ },
+ {
+  "candidate": "celecoxib",
+  "route_rank": 1,
+  "depth": 1,
+  "reaction_smiles": "Cc1ccc(C(=O)C=C(O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+  "n_reactants": 2
+ },
+ {
+  "candidate": "celecoxib",
+  "route_rank": 2,
+  "depth": 1,
+  "reaction_smiles": "CC(=O)c1ccc(C)cc1.CCOC(=O)C(F)(F)F.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+  "n_reactants": 3
+ },
+ {
+  "candidate": "imatinib",
+  "route_rank": 0,
+  "depth": 1,
+  "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+  "n_reactants": 2
+ },
+ {
+  "candidate": "imatinib",
+  "route_rank": 0,
+  "depth": 3,
+  "reaction_smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1.Cc1ccc(N)cc1N>>Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1",
+  "n_reactants": 2
+ },
+ {
+  "candidate": "imatinib",
+  "route_rank": 1,
+  "depth": 1,
+  "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+  "n_reactants": 2
+ },
+ {
+  "candidate": "imatinib",
+  "route_rank": 1,
+  "depth": 3,
+  "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=S(Cl)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+  "n_reactants": 2
+ },
+ {
+  "candidate": "imatinib",
+  "route_rank": 2,
+  "depth": 3,
+  "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=C(Cl)C(=O)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+  "n_reactants": 2
+ },
+ {
+  "candidate": "lapatinib",
+  "route_rank": 0,
+  "depth": 1,
+  "reaction_smiles": "CS(=O)(=O)CCN.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1>>CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+  "n_reactants": 2
+ },
+ {
+  "candidate": "lapatinib",
+  "route_rank": 0,
+  "depth": 3,
+  "reaction_smiles": "Fc1cccc(CBr)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+  "n_reactants": 2
+ },
+ {
+  "candidate": "lapatinib",
+  "route_rank": 0,
+  "depth": 5,
+  "reaction_smiles": "Nc1ccc(O)c(Cl)c1.O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1",
+  "n_reactants": 2
+ },
+ {
+  "candidate": "lapatinib",
+  "route_rank": 1,
+  "depth": 3,
+  "reaction_smiles": "Fc1cccc(CCl)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+  "n_reactants": 2
+ },
+ {
+  "candidate": "lapatinib",
+  "route_rank": 2,
+  "depth": 3,
+  "reaction_smiles": "O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1.OCc1cccc(F)c1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+  "n_reactants": 2
+ },
+ {
+  "candidate": "valsartan",
+  "route_rank": 0,
+  "depth": 1,
+  "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O.CCCCC(=O)Cl>>CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(C(=O)O)C(C)C",
+  "n_reactants": 2
+ },
+ {
+  "candidate": "valsartan",
+  "route_rank": 0,
+  "depth": 3,
+  "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O.C[Si](C)(C)N=[N+]=[N-]>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+  "n_reactants": 2
+ },
+ {
+  "candidate": "valsartan",
+  "route_rank": 0,
+  "depth": 5,
+  "reaction_smiles": "CC(C)C(=O)C(=O)O.N#Cc1ccccc1-c1ccc(CN)cc1>>CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O",
+  "n_reactants": 2
+ },
+ {
+  "candidate": "valsartan",
+  "route_rank": 1,
+  "depth": 3,
+  "reaction_smiles": "CC(C)C(NCc1ccc(Br)cc1)C(=O)O.OB(O)c1ccccc1-c1nn[nH]n1>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+  "n_reactants": 2
+ },
+ {
+  "candidate": "valsartan",
+  "route_rank": 1,
+  "depth": 5,
+  "reaction_smiles": "CC(C)C(=O)C(=O)O.NCc1ccc(Br)cc1>>CC(C)C(NCc1ccc(Br)cc1)C(=O)O",
+  "n_reactants": 2
+ },
+ {
+  "candidate": "valsartan",
+  "route_rank": 2,
+  "depth": 3,
+  "reaction_smiles": "Brc1ccccc1-c1nn[nH]n1.CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+  "n_reactants": 2
+ },
+ {
+  "candidate": "valsartan",
+  "route_rank": 2,
+  "depth": 5,
+  "reaction_smiles": "CC(C)C(=O)C(=O)O.CC1(C)OB(c2ccc(CN)cc2)OC1(C)C>>CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O",
+  "n_reactants": 2
+ }
+]

@@ -1,0 +1,14 @@
+{
+ "cas": "818-08-6",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "aldrich/183083",
+ "url": "https://www.sigmaaldrich.com/KR/ko/product/aldrich/183083",
+ "found": true,
+ "fetched_at": "2026-12-15T06:51:40+00:00",
+ "method": "browser_capture",
+ "note": "",
+ "raw_sha256": "63cfb9a37801ffe7061866126778d08b357c3a0a983711e181c83eadadc6c86a",
+ "raw_chars": 144,
+ "raw_text": "사이즈/SKU\t재고 정보\t가격 (VAT 별도)\n\n100 g\n183083-100G\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩93,076\n\n500 g\n183083-500G\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩176,610\n제품정보 (DICE 배송 시 비용 별도)\n",
+ "snapshot_file": "extra/cost/snapshots/818-08-6__aldrich_183083.json"
+}

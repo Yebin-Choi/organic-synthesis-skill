@@ -1,0 +1,14 @@
+{
+ "cas": "10025-87-3",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "aldrich/201170",
+ "url": "https://www.sigmaaldrich.com/KR/ko/product/aldrich/201170",
+ "found": true,
+ "fetched_at": "2026-12-15T06:51:40+00:00",
+ "method": "browser_capture",
+ "note": "",
+ "raw_sha256": "b915fa18de8a571290db72e02a625633a13c01b4cf259733fc7bc07b030598da",
+ "raw_chars": 293,
+ "raw_text": "사이즈/SKU\t재고 정보\t가격 (VAT 별도)\n\n5 g\n201170-5G\t\n\n예상 입고일2027년 1월 21일재고 수량 조회Seoul Warehouse South Korea\n\n\t\n₩87,189\n\n250 g\n201170-250G\t\n\n예상 입고일2027년 1월 21일재고 수량 조회Seoul Warehouse South Korea\n\n\t\n₩109,417\n\n1 kg\n201170-1KG\t\n\n오늘 배송 가능재고 수량 조회Seoul Warehouse South Korea\n\n\t\n₩243,194\n제품정보 (DICE 배송 시 비용 별도)\n",
+ "snapshot_file": "extra/cost/snapshots/10025-87-3__aldrich_201170.json"
+}

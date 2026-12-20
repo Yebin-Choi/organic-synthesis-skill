@@ -1,0 +1,6076 @@
+{
+ "무엇을 한 것인가": "관문을 통과한 경로마다 그 경로가 쓰는 용매의 등급을 모았다",
+ "등급은 누가 매겼는가": "CHEM21 용매 지침이 매겼다. 우리가 매기지 않는다. results/route/solvent_chem21.json 을 보라",
+ "서지": "Prat, D.; Wells, A.; Hayler, J.; Sneddon, H.; McElroy, C. R.; Abou-Shehada, S.; Dunn, P. J. CHEM21 selection guide of classical- and less classical-solvents. Green Chem. 2016, 18, 288-296.",
+ "DOI": "10.1039/C5GC01008J",
+ "경로의 등급을 어떻게 정했는가": "그 경로가 쓰는 용매 가운데 가장 나쁜 것으로 본다. 단계마다 더하지 않는다. 한 단계라도 실험실에서 피해야 하는 용매를 쓰면 그 경로가 그만큼 나쁜 것이지 다른 단계가 안전하다고 상쇄되지 않는다. 지침이 안전과 건강과 환경 세 점수를 더하지 않고 가장 엄한 항목으로 등급을 정하는 것과 같은 방식이다",
+ "어느 용매를 보았는가": "단계마다 Parrot 이 1 순위로 내놓은 용매다. ASKCOS 가 같은 반응의 역방향과 정방향 표기를 한 줄에 담고 있어 그것으로 경로의 단계와 이었다",
+ "거르는 데 쓰는가": "쓰지 않는다. 점수 축으로 둔다. 경로를 자르는 것은 출발물질을 살 수 있는가와 변이원성 둘뿐이다. 다만 지침이 Highly hazardous 를 '실험실에서도 피해야 한다' 고 적으므로, 그 등급이 걸린 경로는 추천하지 않는다",
+ "채점한 경로 수": 467,
+ "가장 나쁜 등급별 경로 수": {
+  "Recommended": 363,
+  "Problematic": 67,
+  "Hazardous": 35,
+  "Highly hazardous": 2
+ },
+ "Highly hazardous 가 걸린 경로 수": 2,
+ "물질별": [
+  {
+   "물질": "acetaminophen",
+   "채점한 경로 수": 40,
+   "가장 나쁜 등급별 경로 수": {
+    "Recommended": 7,
+    "Problematic": 31,
+    "Hazardous": 2,
+    "Highly hazardous": 0
+   },
+   "가장 좋은 경로": {
+    "경로": "acetaminophen-R00001",
+    "단계 수": 1,
+    "가장 나쁜 용매 등급": "Recommended",
+    "등급별 단계 수": {
+     "Recommended": 1
+    },
+    "쓰는 용매": [
+     "Water"
+    ],
+    "등급을 못 붙인 자리 수": 0
+   },
+   "차례": [
+    {
+     "경로": "acetaminophen-R00001",
+     "단계 수": 1,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 1
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00002",
+     "단계 수": 1,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 1
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00004",
+     "단계 수": 1,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 1
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00008",
+     "단계 수": 1,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 1
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00011",
+     "단계 수": 1,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 1
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00013",
+     "단계 수": 1,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 1
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00014",
+     "단계 수": 1,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 1
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00000",
+     "단계 수": 1,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00003",
+     "단계 수": 1,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00006",
+     "단계 수": 1,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00007",
+     "단계 수": 1,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00009",
+     "단계 수": 1,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00010",
+     "단계 수": 1,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00012",
+     "단계 수": 1,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00015",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 1,
+      "Problematic": 2
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00016",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 1,
+      "Problematic": 2
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00018",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 1,
+      "Problematic": 2
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00021",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 2,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00023",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 2,
+      "Problematic": 2
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00024",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 2,
+      "Problematic": 2
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00025",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00029",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 2,
+      "Problematic": 2
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00030",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 2,
+      "Problematic": 2
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00031",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00037",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 2,
+      "Problematic": 2
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00038",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 2,
+      "Problematic": 2
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00039",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00046",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 2,
+      "Problematic": 2
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00047",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00048",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Problematic": 2
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00050",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Problematic": 2
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00051",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Problematic": 2
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00053",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Problematic": 2
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00054",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Problematic": 2
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00055",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Problematic": 2
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00056",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Problematic": 3
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00057",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Problematic": 3
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00058",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Problematic": 3
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00049",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Problematic": 1,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "1,4-Dioxane",
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "acetaminophen-R00052",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Problematic": 1,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "1,4-Dioxane",
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    }
+   ]
+  },
+  {
+   "물질": "celecoxib",
+   "채점한 경로 수": 83,
+   "가장 나쁜 등급별 경로 수": {
+    "Recommended": 65,
+    "Problematic": 7,
+    "Hazardous": 11,
+    "Highly hazardous": 0
+   },
+   "가장 좋은 경로": {
+    "경로": "celecoxib-R00003",
+    "단계 수": 1,
+    "가장 나쁜 용매 등급": "Recommended",
+    "등급별 단계 수": {
+     "Recommended": 1
+    },
+    "쓰는 용매": [
+     "Water"
+    ],
+    "등급을 못 붙인 자리 수": 0
+   },
+   "차례": [
+    {
+     "경로": "celecoxib-R00003",
+     "단계 수": 1,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 1
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00004",
+     "단계 수": 1,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 1
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00007",
+     "단계 수": 2,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 2
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00008",
+     "단계 수": 2,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 2
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00009",
+     "단계 수": 2,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 2
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00010",
+     "단계 수": 2,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 2
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00013",
+     "단계 수": 2,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 2
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00014",
+     "단계 수": 2,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 2
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00020",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00021",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00022",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00023",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00025",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00026",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00027",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00028",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00031",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00032",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00033",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00034",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00036",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00039",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00040",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00042",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00043",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00044",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00050",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00051",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00057",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00058",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00059",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00064",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00065",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00068",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00070",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00071",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00076",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00081",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00083",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00086",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00089",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00095",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00113",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00121",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00127",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00128",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00129",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00137",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00138",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00139",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00140",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00141",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00142",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00143",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00144",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00145",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00146",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00147",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00148",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00170",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00187",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00188",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00189",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00192",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00184",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00024",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 2,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "THF",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00035",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 2,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "THF",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00037",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 2,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00038",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 2,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00041",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 2,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "THF",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00069",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 2,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "THF",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00159",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00015",
+     "단계 수": 2,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 1,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "DME",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00017",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 2,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "DME",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00096",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "DME",
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00098",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "DME",
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00158",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 5,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "DME",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00176",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 5,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "DME",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00178",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 5,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "DME",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00194",
+     "단계 수": 7,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 6,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "DME",
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00195",
+     "단계 수": 7,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 6,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "DME",
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00196",
+     "단계 수": 7,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 6,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "DME",
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "celecoxib-R00204",
+     "단계 수": 7,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 6,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "DME",
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    }
+   ]
+  },
+  {
+   "물질": "imatinib",
+   "채점한 경로 수": 48,
+   "가장 나쁜 등급별 경로 수": {
+    "Recommended": 33,
+    "Problematic": 7,
+    "Hazardous": 8,
+    "Highly hazardous": 0
+   },
+   "가장 좋은 경로": {
+    "경로": "imatinib-R00154",
+    "단계 수": 3,
+    "가장 나쁜 용매 등급": "Recommended",
+    "등급별 단계 수": {
+     "Recommended": 3
+    },
+    "쓰는 용매": [
+     "Water"
+    ],
+    "등급을 못 붙인 자리 수": 0
+   },
+   "차례": [
+    {
+     "경로": "imatinib-R00154",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00157",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00158",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00167",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00168",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00263",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00264",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00273",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00274",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00292",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00190",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00192",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00200",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00201",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00562",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00564",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00722",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00724",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00582",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00585",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00705",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00818",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R01149",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R01379",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R01514",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R01519",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00541",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00743",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R01170",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R01516",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R01521",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R01128",
+     "단계 수": 7,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 7
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R01405",
+     "단계 수": 7,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 7
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00212",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00217",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00594",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00608",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00699",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 5,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00826",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 5,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R01366",
+     "단계 수": 7,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 6,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00254",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 1,
+      "Problematic": 1,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "DME",
+      "THF",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00255",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 1,
+      "Problematic": 1,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "DME",
+      "THF",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00191",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "Pyridine",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00214",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "Pyridine",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R01317",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Problematic": 1,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "DME",
+      "EtOH",
+      "THF",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00227",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 5,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "Pyridine",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00583",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 5,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "Pyridine",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "imatinib-R00598",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 5,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "Pyridine",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    }
+   ]
+  },
+  {
+   "물질": "lapatinib",
+   "채점한 경로 수": 271,
+   "가장 나쁜 등급별 경로 수": {
+    "Recommended": 243,
+    "Problematic": 14,
+    "Hazardous": 14,
+    "Highly hazardous": 0
+   },
+   "가장 좋은 경로": {
+    "경로": "lapatinib-R00031",
+    "단계 수": 3,
+    "가장 나쁜 용매 등급": "Recommended",
+    "등급별 단계 수": {
+     "Recommended": 3
+    },
+    "쓰는 용매": [
+     "Water"
+    ],
+    "등급을 못 붙인 자리 수": 0
+   },
+   "차례": [
+    {
+     "경로": "lapatinib-R00031",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00032",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00033",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00043",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00044",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00045",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00052",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00053",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00054",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00056",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00057",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00059",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00060",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00061",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00062",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00063",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00219",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00220",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00223",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00224",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00225",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00234",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Acetone",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00235",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00245",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00246",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00247",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00250",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00253",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00263",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00038",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00039",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00048",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00049",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00050",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00051",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00133",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00341",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00342",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00343",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00344",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00366",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00367",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00368",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00369",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00376",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00377",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00379",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00390",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00391",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00393",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00399",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00400",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00402",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00403",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00404",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00410",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Acetone",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00416",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00417",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00419",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00420",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00421",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00427",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Acetone",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00428",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00429",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00431",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00432",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00433",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00434",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00435",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00436",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00446",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00448",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00451",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00507",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00508",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00621",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00623",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00627",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00628",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00629",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00631",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00632",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00635",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00648",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00649",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00650",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00664",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00665",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00666",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00671",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00672",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00673",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00675",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00676",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00678",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00679",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00681",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00682",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00689",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00690",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00691",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00700",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00701",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00702",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00703",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00705",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00706",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00707",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00708",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00711",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00713",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00715",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00721",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00722",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00724",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00725",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00726",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00728",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00729",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00730",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00732",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00733",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00735",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00736",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00737",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00744",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00745",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00746",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00751",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00752",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00753",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00754",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00755",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00756",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00757",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00758",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00759",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00761",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00762",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00763",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00764",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00767",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00768",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00769",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00774",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00775",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00776",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00777",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00778",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00781",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00793",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00794",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00795",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00796",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00805",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00806",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00807",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00809",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00810",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00814",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00815",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00817",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00818",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00819",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00820",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00821",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00823",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00825",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00826",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00828",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00831",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00832",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00833",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00834",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00835",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00836",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00383",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00385",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00824",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00967",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00969",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00980",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00982",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00989",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00991",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00992",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01003",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01004",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01005",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01009",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01010",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01011",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01013",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01014",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01015",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01017",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01018",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01020",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01021",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01022",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01033",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01034",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01035",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01039",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01040",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01041",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01043",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01044",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01045",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01047",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01048",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01050",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01051",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01054",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01055",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01056",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01058",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01059",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01066",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01131",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01182",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01185",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01189",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01191",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01193",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01194",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01204",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01206",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01207",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01226",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01227",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01228",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01229",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01232",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01240",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01241",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01242",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01244",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01247",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01253",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01254",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01255",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01256",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 6
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00625",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "THF",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00677",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00680",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00683",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00685",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00686",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00687",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00765",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "THF",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00782",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01177",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 5,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01179",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 5,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01203",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 5,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01205",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 5,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01212",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 5,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetone",
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00524",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "DME",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00699",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "DME",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00704",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "DME",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00974",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 5,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "DME",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R00999",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 5,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "DME",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01000",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 5,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "DME",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01029",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 5,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "DME",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01030",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 5,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "DME",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01181",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 5,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "DME",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01184",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 5,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "Pyridine",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01197",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Problematic": 1,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Pyridine",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01199",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Problematic": 1,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Pyridine",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01214",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Problematic": 1,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Pyridine",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "lapatinib-R01215",
+     "단계 수": 6,
+     "가장 나쁜 용매 등급": "Hazardous",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Problematic": 1,
+      "Hazardous": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Pyridine",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    }
+   ]
+  },
+  {
+   "물질": "valsartan",
+   "채점한 경로 수": 25,
+   "가장 나쁜 등급별 경로 수": {
+    "Recommended": 15,
+    "Problematic": 8,
+    "Hazardous": 0,
+    "Highly hazardous": 2
+   },
+   "가장 좋은 경로": {
+    "경로": "valsartan-R00001",
+    "단계 수": 3,
+    "가장 나쁜 용매 등급": "Recommended",
+    "등급별 단계 수": {
+     "Recommended": 3
+    },
+    "쓰는 용매": [
+     "EtOH",
+     "Water"
+    ],
+    "등급을 못 붙인 자리 수": 0
+   },
+   "차례": [
+    {
+     "경로": "valsartan-R00001",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00003",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00011",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00013",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00017",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00024",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 3
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00029",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00037",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00038",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00039",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 4
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00040",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00042",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00043",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00046",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00047",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Recommended",
+     "등급별 단계 수": {
+      "Recommended": 5
+     },
+     "쓰는 용매": [
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00022",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 2,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00023",
+     "단계 수": 3,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 2,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00028",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00031",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00032",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00033",
+     "단계 수": 4,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 3,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00048",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00049",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Problematic",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Problematic": 1
+     },
+     "쓰는 용매": [
+      "Acetonitrile",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00041",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Highly hazardous",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Highly hazardous": 1
+     },
+     "쓰는 용매": [
+      "Diethyl ether",
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    },
+    {
+     "경로": "valsartan-R00045",
+     "단계 수": 5,
+     "가장 나쁜 용매 등급": "Highly hazardous",
+     "등급별 단계 수": {
+      "Recommended": 4,
+      "Highly hazardous": 1
+     },
+     "쓰는 용매": [
+      "Diethyl ether",
+      "EtOH",
+      "Water"
+     ],
+     "등급을 못 붙인 자리 수": 0
+    }
+   ]
+  }
+ ]
+}

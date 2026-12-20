@@ -1,0 +1,14 @@
+{
+ "cas": "383-63-1",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "sial/E50000",
+ "url": "https://www.sigmaaldrich.com/KR/ko/search/383-63-1?type=cas_number",
+ "found": true,
+ "fetched_at": "2026-12-16T05:51:22+00:00",
+ "method": "browser_capture",
+ "note": "E50000 99%. 25G 83129원, 100G 178437원. 재고 있음",
+ "raw_sha256": "e21fa65dc4a2334800e1509b90062082cac87cc0133626e3f887dd912751444a",
+ "raw_chars": 171,
+ "raw_text": "Ethyl trifluoroacetate\nCAS 번호: 383-63-1\nLinear Formula: CF3COOC2H5\nMolecular Weight: 142.08\nE50000\n99%\n크기 선택\n25 G\n₩83,129\n100 G\n₩178,437\nE50000-25G\n₩83,129\n재고 있음 오늘 배송 가능\n",
+ "snapshot_file": "extra/cost/snapshots/383-63-1__sial_E50000.json"
+}

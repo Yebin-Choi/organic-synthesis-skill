@@ -1,0 +1,14 @@
+{
+ "cas": "122-00-9",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "sial/M26615",
+ "url": "https://www.sigmaaldrich.com/KR/ko/search/122-00-9?type=cas_number",
+ "found": true,
+ "fetched_at": "2026-12-16T05:50:59+00:00",
+ "method": "browser_capture",
+ "note": "M26615 95%. 100G 104241원, 500G 171231원. 재고 있음",
+ "raw_sha256": "a0eb6125a34b05f999da5aeddd0f3ee8469283eb3dd306abacb35235265b6da1",
+ "raw_chars": 176,
+ "raw_text": "4′-Methylacetophenone\nCAS 번호: 122-00-9\nLinear Formula: CH3C6H4COCH3\nMolecular Weight: 134.18\nM26615\n95%\n크기 선택\n100 G\n₩104,241\n500 G\n₩171,231\nM26615-100G\n₩104,241\n재고 있음 오늘 배송 가능\n",
+ "snapshot_file": "extra/cost/snapshots/122-00-9__sial_M26615.json"
+}

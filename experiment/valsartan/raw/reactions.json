@@ -1,0 +1,72 @@
+{
+ "candidate": "valsartan",
+ "source": "results/valsartan/raw/aizynth_run.json",
+ "routes_considered": 3,
+ "top_route_steps": 3,
+ "n_reactions": 9,
+ "reactions": [
+  {
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 1,
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O.CCCCC(=O)Cl>>CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(C(=O)O)C(C)C",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 3,
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O.C[Si](C)(C)N=[N+]=[N-]>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 5,
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.N#Cc1ccccc1-c1ccc(CN)cc1>>CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 1,
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O.CCCCC(=O)Cl>>CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(C(=O)O)C(C)C",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 3,
+   "reaction_smiles": "CC(C)C(NCc1ccc(Br)cc1)C(=O)O.OB(O)c1ccccc1-c1nn[nH]n1>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 5,
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.NCc1ccc(Br)cc1>>CC(C)C(NCc1ccc(Br)cc1)C(=O)O",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 1,
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O.CCCCC(=O)Cl>>CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(C(=O)O)C(C)C",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 3,
+   "reaction_smiles": "Brc1ccccc1-c1nn[nH]n1.CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 5,
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.CC1(C)OB(c2ccc(CN)cc2)OC1(C)C>>CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O",
+   "n_reactants": 2
+  }
+ ]
+}

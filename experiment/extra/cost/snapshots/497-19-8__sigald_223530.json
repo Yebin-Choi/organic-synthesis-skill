@@ -1,0 +1,14 @@
+{
+ "cas": "497-19-8",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "sigald/223530",
+ "url": "https://www.sigmaaldrich.com/KR/ko/product/sigald/223530",
+ "found": true,
+ "fetched_at": "2026-12-15T06:54:39+00:00",
+ "method": "browser_capture",
+ "note": "",
+ "raw_sha256": "e74eb49dc798737c165c0c06bc01eadc87038112f726e9b1748badc2903b9f1d",
+ "raw_chars": 241,
+ "raw_text": "사이즈/SKU\t재고 정보\t가격 (VAT 별도)\n\n500 g\n223530-500G\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩180,975\n\n1 kg\n223530-1KG\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩224,924\n\n2.5 kg\n223530-2.5KG\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩472,178\n\n12 kg\n223530-12KG\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩836,056\n제품정보 (DICE 배송 시 비용 별도)\n",
+ "snapshot_file": "extra/cost/snapshots/497-19-8__sigald_223530.json"
+}

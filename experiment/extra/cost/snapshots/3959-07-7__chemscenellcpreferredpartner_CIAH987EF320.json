@@ -1,0 +1,14 @@
+{
+ "cas": "3959-07-7",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "chemscenellcpreferredpartner/CIAH987EF320",
+ "url": "https://www.sigmaaldrich.com/KR/ko/search/3959-07-7?type=cas_number",
+ "found": true,
+ "fetched_at": "2026-12-16T05:52:50+00:00",
+ "method": "browser_capture",
+ "note": "ChemScene 제휴 품목. 1G 178300원부터 500G 1070200원까지. 12일 내 출하",
+ "raw_sha256": "69b0118973ea5478a868c2e834e82ebc21d89d1dbb076a8cc9ecc4e9a8df9261",
+ "raw_chars": 269,
+ "raw_text": "4-Bromobenzylamine\nCAS 번호: 3959-07-7\nLinear Formula: C7H8N1Br1\nMolecular Weight: 186.05\nCIAH987EF320\n크기 선택\n1 G\n₩178,300\n5 G\n₩181,700\n10 G\n₩191,700\n25 G\n₩216,700\n100 G\n₩431,600\n500 G\n₩1,070,200\nCIAH987EF320-1G\nVendor SKU: CS-W007375-1G\n₩178,300\nAldrich 제휴사로부터 12일 내에 출하\n",
+ "snapshot_file": "extra/cost/snapshots/3959-07-7__chemscenellcpreferredpartner_CIAH987EF320.json"
+}

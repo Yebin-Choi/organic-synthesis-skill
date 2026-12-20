@@ -1,0 +1,14 @@
+{
+ "cas": "3964-52-1",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "chemscenellcpreferredpartner/CIAH987F018C",
+ "url": "https://www.sigmaaldrich.com/KR/ko/product/chemscenellcpreferredpartner/CIAH987F018C",
+ "found": true,
+ "fetched_at": "2026-12-15T06:53:04+00:00",
+ "method": "browser_capture",
+ "note": "",
+ "raw_sha256": "514496324d7674a31f33c2f0489049ee49389dd690da7c65c000b5c11c8d50c2",
+ "raw_chars": 289,
+ "raw_text": "사이즈/SKU\t재고 정보\t가격 (VAT 별도)\n\n5 g\nCIAH987F018C-5G\t\nAldrich 제휴사로부터 12일 내에 출하\n\t\n₩191,700\n\n10 g\nCIAH987F018C-10G\t\nAldrich 제휴사로부터 12일 내에 출하\n\t\n₩200,000\n\n25 g\nCIAH987F018C-25G\t\nAldrich 제휴사로부터 12일 내에 출하\n\t\n₩231,700\n\n100 g\nCIAH987F018C-100G\t\nAldrich 제휴사로부터 12일 내에 출하\n\t\n₩486,600\n제품정보 (DICE 배송 시 비용 별도)\n",
+ "snapshot_file": "extra/cost/snapshots/3964-52-1__chemscenellcpreferredpartner_CIAH987F018C.json"
+}

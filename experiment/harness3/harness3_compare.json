@@ -1,0 +1,160 @@
+{
+ "question": "같은 스킬·같은 모델에서 하네스만 바꾸면 0~4절 결과물이 같은가",
+ "모델": "solar-pro-4 (OpenCode·Feynman 은 id 표기 solar-pro4)",
+ "모델 id 표기가 갈린 까닭": "Feynman 의 거부 규칙이 모델 스펙에서 구분자로 둘러싸인 pro 를 막아 solar-pro-4 는 거부되고 공식 id solar-pro4 는 통과한다. OpenCode 도 solar-pro4 를 쓴다. 같은 모델이다.",
+ "회차": 1,
+ "runs": [
+  {
+   "하네스 이름": "opencode",
+   "회차": 1,
+   "끝까지 갔는가": true,
+   "걸린 시간(초)": 74.1,
+   "프롬프트 토큰": 308851,
+   "완성 토큰": 7481,
+   "모델 호출 횟수": 4,
+   "절 제목 수": 5,
+   "제자리 그림·표 수": 8,
+   "제자리 목록": [
+    "Figure 1",
+    "Figure 2",
+    "Figure 3",
+    "Figure 4",
+    "Figure 5",
+    "Figure 6",
+    "Table 1",
+    "Table 2"
+   ],
+   "문장 상한을 넘은 절": [
+    {
+     "section": "1 Introduction",
+     "sentences": 27,
+     "cap": 25
+    }
+   ],
+   "절별 문장 수": {
+    "0 Abstract": 6,
+    "1 Introduction": 27,
+    "2 Tools and Benchmarks": 19,
+    "3 Materials and Methods": 27,
+    "4 Results": 54
+   },
+   "금지어 수": 1,
+   "금지어 목록": [
+    "매긴"
+   ],
+   "금지어 출현 횟수": 1,
+   "글자 수": 8566,
+   "쪽수 추정": 6.8,
+   "결과 파일 경로": "experiment/harness3/opencode_1.md",
+   "sha256 앞 16자": "d4e630e4bc7e8add"
+  },
+  {
+   "하네스 이름": "pi",
+   "회차": 1,
+   "끝까지 갔는가": false,
+   "걸린 시간(초)": 112.0,
+   "프롬프트 토큰": 1000586,
+   "완성 토큰": 8561,
+   "모델 호출 횟수": 24,
+   "비고": "모델이 추론만 하고 본문 없이 stop 으로 끝났다 (추론 약 6,900 토큰, 앞서 도구 호출 23회). 하네스 오류가 아니라 응답이 비었다."
+  },
+  {
+   "하네스 이름": "pi",
+   "회차": 2,
+   "끝까지 갔는가": true,
+   "걸린 시간(초)": 504.8,
+   "프롬프트 토큰": 624698,
+   "완성 토큰": 105675,
+   "모델 호출 횟수": 9,
+   "절 제목 수": 5,
+   "제자리 그림·표 수": 8,
+   "제자리 목록": [
+    "Figure 1",
+    "Figure 2",
+    "Figure 3",
+    "Figure 4",
+    "Figure 5",
+    "Figure 6",
+    "Table 1",
+    "Table 2"
+   ],
+   "문장 상한을 넘은 절": [
+    {
+     "section": "4 Results",
+     "sentences": 88,
+     "cap": 72
+    }
+   ],
+   "절별 문장 수": {
+    "0 Abstract": 6,
+    "1 Introduction": 25,
+    "2 Tools and Benchmarks": 21,
+    "3 Materials and Methods": 23,
+    "4 Results": 88
+   },
+   "금지어 수": 1,
+   "금지어 목록": [
+    "매긴"
+   ],
+   "금지어 출현 횟수": 1,
+   "글자 수": 9730,
+   "쪽수 추정": 7.3,
+   "결과 파일 경로": "experiment/harness3/pi_2.md",
+   "sha256 앞 16자": "da40fc64ad4a3ac4",
+   "비고": "pi_1 이 본문 없이 끝나 같은 명령으로 한 번 더 돌린 기록이다."
+  },
+  {
+   "하네스 이름": "feynman",
+   "회차": 1,
+   "끝까지 갔는가": true,
+   "걸린 시간(초)": 348.1,
+   "프롬프트 토큰": 1120594,
+   "완성 토큰": 31308,
+   "모델 호출 횟수": 18,
+   "절 제목 수": 5,
+   "제자리 그림·표 수": 8,
+   "제자리 목록": [
+    "Figure 1",
+    "Figure 2",
+    "Figure 3",
+    "Figure 4",
+    "Figure 5",
+    "Figure 6",
+    "Table 1",
+    "Table 2"
+   ],
+   "문장 상한을 넘은 절": [
+    {
+     "section": "3 Materials and Methods",
+     "sentences": 42,
+     "cap": 41
+    }
+   ],
+   "절별 문장 수": {
+    "0 Abstract": 6,
+    "1 Introduction": 25,
+    "2 Tools and Benchmarks": 21,
+    "3 Materials and Methods": 42,
+    "4 Results": 54
+   },
+   "금지어 수": 3,
+   "금지어 목록": [
+    "1단계짜리",
+    "매긴",
+    "조회되며"
+   ],
+   "금지어 출현 횟수": 5,
+   "글자 수": 12004,
+   "쪽수 추정": 9.2,
+   "결과 파일 경로": "experiment/harness3/feynman_1.md",
+   "sha256 앞 16자": "e891a927e9c1ec29",
+   "비고": "모델 id 는 solar-pro4. Feynman 은 구분자로 둘러싸인 pro 가 든 모델 이름을 거부해 solar-pro-4 가 막힌다. solar-pro4 는 Upstage /v1/models 의 공식 id 다. 추론은 --thinking high 를 줬으나 모델 설정에서 reasoning_effort 전송을 꺼 둬 (켜면 400) 실제로 전달됐는지 확인하지 못했다."
+  }
+ ],
+ "줄 단위 유사도": {
+  "feynman-opencode": 0.37,
+  "feynman-pi": 0.38,
+  "opencode-pi": 0.68
+ },
+ "줄 단위 유사도를 잰 방법": "끝까지 간 글 셋을 줄 단위로 맞대어 겹치는 비율을 0 에서 1 로 쟀다. difflib.SequenceMatcher 다"
+}

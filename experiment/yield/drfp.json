@@ -1,0 +1,204 @@
+{
+ "model": "drfp_randomforest_az_eln",
+ "stage": "yield",
+ "encoder": {
+  "n_folded_length": 2048,
+  "radius": 3,
+  "rings": true
+ },
+ "regressor": {
+  "type": "RandomForestRegressor",
+  "n_estimators": 100,
+  "n_jobs": -1,
+  "random_state": 42
+ },
+ "split_used": 0,
+ "n_train": 525,
+ "n_test": 225,
+ "in_domain": {
+  "mae": 20.783484406512006,
+  "r2": 0.23159411234848248,
+  "y_test_mean": 33.81133333333333,
+  "y_test_std": 29.3107029909115,
+  "pred_std": 18.692724938334102
+ },
+ "status": "ok",
+ "reportable": true,
+ "attribution": "none",
+ "our_routes": {
+  "n": 23,
+  "reportable": false,
+  "attribution": "model",
+  "error_category": "out_of_training_distribution",
+  "error_message": "AstraZeneca 사내 전자연구노트 반응 분포에서 학습됐다. DRFP는 어휘가 없어 어떤 반응도 인코딩되므로 범위 밖 입력이 거부되지 않는다. 숫자는 보고하지 않는다.",
+  "pred_mean": 34.96490505348516,
+  "pred_std": 6.732927980573974,
+  "rows": [
+   {
+    "candidate": "acetaminophen",
+    "route_rank": 0,
+    "depth": 1,
+    "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+    "yield_pred_percent": 47.05329416666667
+   },
+   {
+    "candidate": "acetaminophen",
+    "route_rank": 1,
+    "depth": 1,
+    "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+    "yield_pred_percent": 38.074623333333335
+   },
+   {
+    "candidate": "acetaminophen",
+    "route_rank": 2,
+    "depth": 1,
+    "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+    "yield_pred_percent": 39.987271428571425
+   },
+   {
+    "candidate": "celecoxib",
+    "route_rank": 0,
+    "depth": 1,
+    "reaction_smiles": "Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+    "yield_pred_percent": 34.861872500000004
+   },
+   {
+    "candidate": "celecoxib",
+    "route_rank": 1,
+    "depth": 1,
+    "reaction_smiles": "Cc1ccc(C(=O)C=C(O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+    "yield_pred_percent": 37.7243725
+   },
+   {
+    "candidate": "celecoxib",
+    "route_rank": 2,
+    "depth": 1,
+    "reaction_smiles": "CC(=O)c1ccc(C)cc1.CCOC(=O)C(F)(F)F.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+    "yield_pred_percent": 28.134719642857135
+   },
+   {
+    "candidate": "imatinib",
+    "route_rank": 0,
+    "depth": 1,
+    "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+    "yield_pred_percent": 29.740958928571423
+   },
+   {
+    "candidate": "imatinib",
+    "route_rank": 0,
+    "depth": 3,
+    "reaction_smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1.Cc1ccc(N)cc1N>>Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1",
+    "yield_pred_percent": 34.94934999999999
+   },
+   {
+    "candidate": "imatinib",
+    "route_rank": 1,
+    "depth": 1,
+    "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+    "yield_pred_percent": 37.155245833333325
+   },
+   {
+    "candidate": "imatinib",
+    "route_rank": 1,
+    "depth": 3,
+    "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=S(Cl)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+    "yield_pred_percent": 26.01022797619047
+   },
+   {
+    "candidate": "imatinib",
+    "route_rank": 2,
+    "depth": 3,
+    "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=C(Cl)C(=O)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+    "yield_pred_percent": 26.017916309523795
+   },
+   {
+    "candidate": "lapatinib",
+    "route_rank": 0,
+    "depth": 1,
+    "reaction_smiles": "CS(=O)(=O)CCN.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1>>CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+    "yield_pred_percent": 37.69245416666668
+   },
+   {
+    "candidate": "lapatinib",
+    "route_rank": 0,
+    "depth": 3,
+    "reaction_smiles": "Fc1cccc(CBr)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+    "yield_pred_percent": 44.004684722222215
+   },
+   {
+    "candidate": "lapatinib",
+    "route_rank": 0,
+    "depth": 5,
+    "reaction_smiles": "Nc1ccc(O)c(Cl)c1.O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1",
+    "yield_pred_percent": 43.651244166666665
+   },
+   {
+    "candidate": "lapatinib",
+    "route_rank": 1,
+    "depth": 3,
+    "reaction_smiles": "Fc1cccc(CCl)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+    "yield_pred_percent": 45.513995833333325
+   },
+   {
+    "candidate": "lapatinib",
+    "route_rank": 2,
+    "depth": 3,
+    "reaction_smiles": "O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1.OCc1cccc(F)c1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+    "yield_pred_percent": 41.76626805555555
+   },
+   {
+    "candidate": "valsartan",
+    "route_rank": 0,
+    "depth": 1,
+    "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O.CCCCC(=O)Cl>>CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(C(=O)O)C(C)C",
+    "yield_pred_percent": 34.37867000000001
+   },
+   {
+    "candidate": "valsartan",
+    "route_rank": 0,
+    "depth": 3,
+    "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O.C[Si](C)(C)N=[N+]=[N-]>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+    "yield_pred_percent": 30.675406309523822
+   },
+   {
+    "candidate": "valsartan",
+    "route_rank": 0,
+    "depth": 5,
+    "reaction_smiles": "CC(C)C(=O)C(=O)O.N#Cc1ccccc1-c1ccc(CN)cc1>>CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O",
+    "yield_pred_percent": 32.45130178571429
+   },
+   {
+    "candidate": "valsartan",
+    "route_rank": 1,
+    "depth": 3,
+    "reaction_smiles": "CC(C)C(NCc1ccc(Br)cc1)C(=O)O.OB(O)c1ccccc1-c1nn[nH]n1>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+    "yield_pred_percent": 24.561274166666667
+   },
+   {
+    "candidate": "valsartan",
+    "route_rank": 1,
+    "depth": 5,
+    "reaction_smiles": "CC(C)C(=O)C(=O)O.NCc1ccc(Br)cc1>>CC(C)C(NCc1ccc(Br)cc1)C(=O)O",
+    "yield_pred_percent": 32.45130178571429
+   },
+   {
+    "candidate": "valsartan",
+    "route_rank": 2,
+    "depth": 3,
+    "reaction_smiles": "Brc1ccccc1-c1nn[nH]n1.CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+    "yield_pred_percent": 24.88506083333334
+   },
+   {
+    "candidate": "valsartan",
+    "route_rank": 2,
+    "depth": 5,
+    "reaction_smiles": "CC(C)C(=O)C(=O)O.CC1(C)OB(c2ccc(CN)cc2)OC1(C)C>>CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O",
+    "yield_pred_percent": 32.45130178571429
+   }
+  ]
+ },
+ "nonzero_bits": {
+  "az_train_mean": 98.10285714285715,
+  "our_routes_mean": 38.82608695652174
+ }
+}

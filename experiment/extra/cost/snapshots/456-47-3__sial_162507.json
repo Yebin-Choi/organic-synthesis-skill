@@ -1,0 +1,14 @@
+{
+ "cas": "456-47-3",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "sial/162507",
+ "url": "https://www.sigmaaldrich.com/KR/ko/search/456-47-3?type=cas_number",
+ "found": true,
+ "fetched_at": "2026-12-16T05:52:11+00:00",
+ "method": "browser_capture",
+ "note": "162507 98%. 5G 47401원. 재고 없음, 2027-01-15 입고 예정",
+ "raw_sha256": "b015022a2d1084f1f6004103c7f70fab1fc9d4bb5154780a912c6bcd80274a4c",
+ "raw_chars": 159,
+ "raw_text": "3-Fluorobenzyl alcohol\nCAS 번호: 456-47-3\nLinear Formula: FC6H4CH2OH\nMolecular Weight: 126.13\n162507\n98%\n크기 선택\n5 G\n₩47,401\n162507-5G\n₩47,401\n예상 입고일 2027년 1월 15일\n",
+ "snapshot_file": "extra/cost/snapshots/456-47-3__sial_162507.json"
+}

@@ -1,0 +1,76 @@
+{
+ "measured_at": "2026-12-13",
+ "note": "버전은 각 환경에서 importlib.metadata.version 으로, 커밋은 git rev-parse 로 읽은 값이다. 손으로 적지 않았다.",
+ "tools": [
+  {
+   "name": "AiZynthFinder",
+   "stage": "route",
+   "version": "4.4.1",
+   "repo": "pip 설치 (PyPI)",
+   "commit": null,
+   "runtime": "envs/aizynth (python 3.12.10, rdkit 2023.9.6, torch 2.5.1)",
+   "assets": "USPTO 로 학습한 확장 모델 + USPTO 로 학습한 거르개 + 구매 가능 물질 목록",
+   "status": "ok"
+  },
+  {
+   "name": "ASKCOS context_recommender",
+   "stage": "condition",
+   "version": "v2 FP 엔드포인트",
+   "repo": "github.com/ASKCOS/context_recommender",
+   "commit": "d3422bf",
+   "runtime": "Docker askcos/context_recommender:1.0-cpu (4.65 GB), localhost:9901",
+   "assets": "저자 배포 모델 가중치 (이미지 내장)",
+   "status": "ok"
+  },
+  {
+   "name": "Parrot",
+   "stage": "condition",
+   "version": "개발자가 공개한 저장소 master",
+   "repo": "github.com/wangxr0526/Parrot",
+   "commit": "0fb2325",
+   "runtime": "Docker parrot:cpu (3.74 GB), --gpu -1, --shm-size 2g",
+   "assets": "Parrot_train_in_USPTO_Condition_enhance 체크포인트, USPTO_condition_final 라벨 집합",
+   "status": "ok"
+  },
+  {
+   "name": "Yield-BERT (rxn_yields)",
+   "stage": "yield",
+   "version": "개발자가 공개한 저장소 master",
+   "repo": "github.com/rxn4chemistry/rxn_yields",
+   "commit": "d9e6b87",
+   "runtime": "envs/yield (python 3.12.10, torch 2.15.0+cpu, transformers 5.24.1)",
+   "assets": "buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10",
+   "status": "ok"
+  },
+  {
+   "name": "DRFP + RandomForest",
+   "stage": "yield",
+   "version": "drfp 0.3.7",
+   "repo": "github.com/reymond-group/drfp",
+   "commit": "f3b7134",
+   "runtime": "envs/main (python 3.12.10, scikit-learn 1.9.1)",
+   "assets": "AZ ELN 공개 분할 az-2048-3-true.pkl.gz",
+   "status": "ok"
+  },
+  {
+   "name": "SynthEx",
+   "stage": "route",
+   "version": "submission 브랜치",
+   "repo": "SynthEx",
+   "commit": "e4ff392",
+   "runtime": "envs/synthex (python 3.12.10, rdkit 2026.3.6), Gemini API",
+   "assets": "외부 LLM 호출",
+   "status": "test_only"
+  },
+  {
+   "name": "ReRx Ames (xgboost_balanced)",
+   "stage": "tox",
+   "version": "xgboost 3.4.1",
+   "repo": "ReRx",
+   "commit": "e92f791",
+   "runtime": "tools/rerx/external_tools/ames-env (python 3.12.10, rdkit 2026.3.4)",
+   "assets": "ames_xgboost_balanced 저장 모델, 임계값 0.5",
+   "status": "ok"
+  }
+ ]
+}

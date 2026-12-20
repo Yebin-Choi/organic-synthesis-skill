@@ -1,0 +1,14 @@
+{
+ "cas": "7719-09-7",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "sial/808154",
+ "url": "https://www.sigmaaldrich.com/KR/ko/search/7719-09-7?type=cas_number",
+ "found": true,
+ "fetched_at": "2026-12-16T05:54:28+00:00",
+ "method": "browser_capture",
+ "note": "8.08154 for synthesis. SKU 8081541000 은 1 L, 8081542500 은 2.5 L 다. 액체라 포장 단위는 mL 다. 2026-12-18 입고 예정",
+ "raw_sha256": "3ddc041923b31efae50107df7c1c1061e5645750a778d3542338442befed6f68",
+ "raw_chars": 165,
+ "raw_text": "Thionyl chloride\nCAS 번호: 7719-09-7\nLinear Formula: SOCl2\nMolecular Weight: 118.97\n8.08154\nfor synthesis\n크기 선택\n1000 mL\n₩182,599\n2500 mL\n₩283,693\n예상 입고일 2026년 12월 18일\n",
+ "snapshot_file": "extra/cost/snapshots/7719-09-7__sial_808154.json"
+}

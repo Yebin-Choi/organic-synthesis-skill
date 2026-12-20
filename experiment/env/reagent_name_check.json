@@ -1,0 +1,709 @@
+{
+ "n": 51,
+ "matched": 50,
+ "unmatched": 1,
+ "exact": 42,
+ "fragment": 0,
+ "rows": [
+  {
+   "smiles": "CN(C)C=O",
+   "ko": "N,N-dimethylformamide",
+   "en": "N,N-dimethylformamide",
+   "kind": "용매",
+   "our_canonical": "CN(C)C=O",
+   "pubchem": [
+    "CN(C)C=O"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "O",
+   "ko": "물",
+   "en": "water",
+   "kind": "용매",
+   "our_canonical": "O",
+   "pubchem": [
+    "O"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "CO",
+   "ko": "methanol",
+   "en": "methanol",
+   "kind": "용매",
+   "our_canonical": "CO",
+   "pubchem": [
+    "CO"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "ClCCl",
+   "ko": "다이클로로메테인",
+   "en": "dichloromethane",
+   "kind": "용매",
+   "our_canonical": "ClCCl",
+   "pubchem": [
+    "ClCCl"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "O=C(O[Na])O[Na]",
+   "ko": "탄산나트륨",
+   "en": "sodium carbonate",
+   "kind": "염기",
+   "our_canonical": "O=C([O][Na])[O][Na]",
+   "pubchem": [
+    "O=C([O-])[O-].[Na+].[Na+]"
+   ],
+   "match": true,
+   "match_mode": "formula",
+   "error": null,
+   "our_formula": "CNa2O3",
+   "pubchem_formula": [
+    "CNa2O3"
+   ]
+  },
+  {
+   "smiles": "O=C(O[K])O[K]",
+   "ko": "탄산칼륨",
+   "en": "potassium carbonate",
+   "kind": "염기",
+   "our_canonical": "O=C([O][K])[O][K]",
+   "pubchem": [
+    "O=C([O-])[O-].[K+].[K+]"
+   ],
+   "match": true,
+   "match_mode": "formula",
+   "error": null,
+   "our_formula": "CK2O3",
+   "pubchem_formula": [
+    "CK2O3"
+   ]
+  },
+  {
+   "smiles": "C1CCOC1",
+   "ko": "테트라하이드로퓨란",
+   "en": "tetrahydrofuran",
+   "kind": "용매",
+   "our_canonical": "C1CCOC1",
+   "pubchem": [
+    "C1CCOC1"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "CCN(CC)CC",
+   "ko": "트라이에틸아민",
+   "en": "triethylamine",
+   "kind": "염기",
+   "our_canonical": "CCN(CC)CC",
+   "pubchem": [
+    "CCN(CC)CC"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "CCO",
+   "ko": "ethanol",
+   "en": "ethanol",
+   "kind": "용매",
+   "our_canonical": "CCO",
+   "pubchem": [
+    "CCO"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "Cc1ccccc1",
+   "ko": "toluene",
+   "en": "toluene",
+   "kind": "용매",
+   "our_canonical": "Cc1ccccc1",
+   "pubchem": [
+    "Cc1ccccc1"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "[Pd]",
+   "ko": "팔라듐",
+   "en": "palladium",
+   "kind": "촉매",
+   "our_canonical": "[Pd]",
+   "pubchem": [
+    "[Pd]"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "CC(=O)O",
+   "ko": "아세트산",
+   "en": "acetic acid",
+   "kind": "산",
+   "our_canonical": "CC(=O)O",
+   "pubchem": [
+    "CC(=O)O"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "Cl",
+   "ko": "염화수소",
+   "en": "hydrogen chloride",
+   "kind": "산",
+   "our_canonical": "Cl",
+   "pubchem": [
+    "Cl"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "CCN(C(C)C)C(C)C",
+   "ko": "다이아이소프로필에틸아민",
+   "en": "N,N-diisopropylethylamine",
+   "kind": "염기",
+   "our_canonical": "CCN(C(C)C)C(C)C",
+   "pubchem": [
+    "CCN(C(C)C)C(C)C"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "CN(C)[P+](On1nnc2ccccc21)(N(C)C)N(C)C.F[P-](F)(F)(F)(F)F",
+   "ko": "BOP",
+   "en": "benzotriazol-1-yloxytris(dimethylamino)phosphonium hexafluorophosphate",
+   "kind": "커플링 시약",
+   "our_canonical": "CN(C)[P+](On1nnc2ccccc21)(N(C)C)N(C)C.F[P-](F)(F)(F)(F)F",
+   "pubchem": [
+    "CN(C)[P+](On1nnc2ccccc21)(N(C)C)N(C)C.F[P-](F)(F)(F)(F)F"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "[NaH]",
+   "ko": "수소화나트륨",
+   "en": "sodium hydride",
+   "kind": "염기",
+   "our_canonical": "[NaH]",
+   "pubchem": [
+    "[H-].[Na+]"
+   ],
+   "match": true,
+   "match_mode": "formula",
+   "error": null,
+   "our_formula": "HNa",
+   "pubchem_formula": [
+    "HNa"
+   ]
+  },
+  {
+   "smiles": "CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+]",
+   "ko": "트라이아세톡시수소화붕소나트륨",
+   "en": "sodium triacetoxyborohydride",
+   "kind": "환원제",
+   "our_canonical": "CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+]",
+   "pubchem": [
+    "CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+]"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "O=P(Cl)(Cl)Cl",
+   "ko": "옥시염화인",
+   "en": "phosphoryl chloride",
+   "kind": "할로젠화 시약",
+   "our_canonical": "O=P(Cl)(Cl)Cl",
+   "pubchem": [
+    "O=P(Cl)(Cl)Cl"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "[BH3-]C#N.[Na+]",
+   "ko": "사이아노수소화붕소나트륨",
+   "en": "sodium cyanoborohydride",
+   "kind": "환원제",
+   "our_canonical": "[BH3-]C#N.[Na+]",
+   "pubchem": [
+    "[BH3-]C#N.[Na+]"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "c1ccc([PH](c2ccccc2)(c2ccccc2)[Pd]([PH](c2ccccc2)(c2ccccc2)c2ccccc2)([PH](c2ccccc2)(c2ccccc2)c2ccccc2)[PH](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+   "ko": "트라이페닐포스핀 팔라듐 착물",
+   "en": "tetrakis(triphenylphosphine)palladium(0)",
+   "kind": "촉매",
+   "our_canonical": "c1ccc([PH](c2ccccc2)(c2ccccc2)[Pd]([PH](c2ccccc2)(c2ccccc2)c2ccccc2)([PH](c2ccccc2)(c2ccccc2)c2ccccc2)[PH](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+   "pubchem": [
+    "[Pd].c1ccc(P(c2ccccc2)c2ccccc2)cc1.c1ccc(P(c2ccccc2)c2ccccc2)cc1.c1ccc(P(c2ccccc2)c2ccccc2)cc1.c1ccc(P(c2ccccc2)c2ccccc2)cc1"
+   ],
+   "match": false,
+   "match_mode": "none",
+   "error": null,
+   "our_formula": "C72H64P4Pd",
+   "pubchem_formula": [
+    "C72H60P4Pd"
+   ]
+  },
+  {
+   "smiles": "BrB(Br)Br",
+   "ko": "삼브로민화붕소",
+   "en": "boron tribromide",
+   "kind": "탈보호 시약",
+   "our_canonical": "BrB(Br)Br",
+   "pubchem": [
+    "BrB(Br)Br"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "c1ccncc1",
+   "ko": "pyridine",
+   "en": "pyridine",
+   "kind": "염기",
+   "our_canonical": "c1ccncc1",
+   "pubchem": [
+    "c1ccncc1"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "O=S(Cl)Cl",
+   "ko": "염화싸이오닐",
+   "en": "thionyl chloride",
+   "kind": "할로젠화 시약",
+   "our_canonical": "O=S(Cl)Cl",
+   "pubchem": [
+    "O=S(Cl)Cl"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "CC(C)=O",
+   "ko": "acetone",
+   "en": "acetone",
+   "kind": "용매",
+   "our_canonical": "CC(C)=O",
+   "pubchem": [
+    "CC(C)=O"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "CCCC[Sn](=O)CCCC",
+   "ko": "다이뷰틸주석 산화물",
+   "en": "dibutyltin oxide",
+   "kind": "촉매",
+   "our_canonical": "CCC[CH2][Sn](=[O])[CH2]CCC",
+   "pubchem": [
+    "CCC[CH2][Sn](=[O])[CH2]CCC"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "O[Na]",
+   "ko": "수산화나트륨",
+   "en": "sodium hydroxide",
+   "kind": "염기",
+   "our_canonical": "[OH][Na]",
+   "pubchem": [
+    "[Na+].[OH-]"
+   ],
+   "match": true,
+   "match_mode": "formula",
+   "error": null,
+   "our_formula": "HNaO",
+   "pubchem_formula": [
+    "HNaO"
+   ]
+  },
+  {
+   "smiles": "CCOC(C)=O",
+   "ko": "아세트산에틸",
+   "en": "ethyl acetate",
+   "kind": "용매",
+   "our_canonical": "CCOC(C)=O",
+   "pubchem": [
+    "CCOC(C)=O"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "Br",
+   "ko": "브로민화수소",
+   "en": "hydrogen bromide",
+   "kind": "산",
+   "our_canonical": "Br",
+   "pubchem": [
+    "Br"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "CCCCO",
+   "ko": "1-뷰탄올",
+   "en": "1-butanol",
+   "kind": "용매",
+   "our_canonical": "CCCCO",
+   "pubchem": [
+    "CCCCO"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "CC#N",
+   "ko": "acetonitrile",
+   "en": "acetonitrile",
+   "kind": "용매",
+   "our_canonical": "CC#N",
+   "pubchem": [
+    "CC#N"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "[K]I",
+   "ko": "아이오딘화칼륨",
+   "en": "potassium iodide",
+   "kind": "첨가제",
+   "our_canonical": "[K][I]",
+   "pubchem": [
+    "[I-].[K+]"
+   ],
+   "match": true,
+   "match_mode": "formula",
+   "error": null,
+   "our_formula": "IK",
+   "pubchem_formula": [
+    "IK"
+   ]
+  },
+  {
+   "smiles": "CC(C)(C)O[K]",
+   "ko": "칼륨 tert-부톡사이드",
+   "en": "potassium tert-butoxide",
+   "kind": "염기",
+   "our_canonical": "CC(C)(C)[O][K]",
+   "pubchem": [
+    "CC(C)(C)[O-].[K+]"
+   ],
+   "match": true,
+   "match_mode": "formula",
+   "error": null,
+   "our_formula": "C4H9KO",
+   "pubchem_formula": [
+    "C4H9KO"
+   ]
+  },
+  {
+   "smiles": "Cc1ccccc1C",
+   "ko": "o-자일렌",
+   "en": "o-xylene",
+   "kind": "용매",
+   "our_canonical": "Cc1ccccc1C",
+   "pubchem": [
+    "Cc1ccccc1C"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "CS(C)=O",
+   "ko": "다이메틸설폭사이드",
+   "en": "dimethyl sulfoxide",
+   "kind": "용매",
+   "our_canonical": "CS(C)=O",
+   "pubchem": [
+    "CS(C)=O"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "C(=NC1CCCCC1)=NC1CCCCC1",
+   "ko": "다이사이클로헥실카보다이이미드",
+   "en": "N,N'-dicyclohexylcarbodiimide",
+   "kind": "커플링 시약",
+   "our_canonical": "C(=NC1CCCCC1)=NC1CCCCC1",
+   "pubchem": [
+    "C(=NC1CCCCC1)=NC1CCCCC1"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "C1COCCO1",
+   "ko": "1,4-다이옥세인",
+   "en": "1,4-dioxane",
+   "kind": "용매",
+   "our_canonical": "C1COCCO1",
+   "pubchem": [
+    "C1COCCO1"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "CC(C)(C)OC(=O)N=NC(=O)OC(C)(C)C",
+   "ko": "다이-tert-뷰틸 아조다이카복실레이트",
+   "en": "di-tert-butyl azodicarboxylate",
+   "kind": "미츠노부 시약",
+   "our_canonical": "CC(C)(C)OC(=O)N=NC(=O)OC(C)(C)C",
+   "pubchem": [
+    "CC(C)(C)OC(=O)N=NC(=O)OC(C)(C)C"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "CC(C)O",
+   "ko": "2-프로판올",
+   "en": "2-propanol",
+   "kind": "용매",
+   "our_canonical": "CC(C)O",
+   "pubchem": [
+    "CC(C)O"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "CCCCP(CCCC)CCCC",
+   "ko": "트라이뷰틸포스핀",
+   "en": "tributylphosphine",
+   "kind": "포스핀",
+   "our_canonical": "CCCCP(CCCC)CCCC",
+   "pubchem": [
+    "CCCCP(CCCC)CCCC"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "CN1CCCC1=O",
+   "ko": "N-메틸-2-피롤리돈",
+   "en": "N-methyl-2-pyrrolidone",
+   "kind": "용매",
+   "our_canonical": "CN1CCCC1=O",
+   "pubchem": [
+    "CN1CCCC1=O"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "COCCOC",
+   "ko": "1,2-다이메톡시에테인",
+   "en": "1,2-dimethoxyethane",
+   "kind": "용매",
+   "our_canonical": "COCCOC",
+   "pubchem": [
+    "COCCOC"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "C[Al](C)C",
+   "ko": "트라이메틸알루미늄",
+   "en": "trimethylaluminium",
+   "kind": "루이스 산",
+   "our_canonical": "[CH3][Al]([CH3])[CH3]",
+   "pubchem": [
+    "[CH3][Al]([CH3])[CH3]"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "ClC(Cl)Cl",
+   "ko": "클로로폼",
+   "en": "chloroform",
+   "kind": "용매",
+   "our_canonical": "ClC(Cl)Cl",
+   "pubchem": [
+    "ClC(Cl)Cl"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "ClCCCl",
+   "ko": "1,2-다이클로로에테인",
+   "en": "1,2-dichloroethane",
+   "kind": "용매",
+   "our_canonical": "ClCCCl",
+   "pubchem": [
+    "ClCCCl"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "O=C(N=NC(=O)N1CCCCC1)N1CCCCC1",
+   "ko": "아조다이카보닐다이피페리딘",
+   "en": "1,1'-(azodicarbonyl)dipiperidine",
+   "kind": "미츠노부 시약",
+   "our_canonical": "O=C(N=NC(=O)N1CCCCC1)N1CCCCC1",
+   "pubchem": [
+    "O=C(/N=N/C(=O)N1CCCCC1)N1CCCCC1",
+    "O=C(N=NC(=O)N1CCCCC1)N1CCCCC1"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "O=C([O-])[O-].[Cs+].[Cs+]",
+   "ko": "탄산세슘",
+   "en": "cesium carbonate",
+   "kind": "염기",
+   "our_canonical": "O=C([O-])[O-].[Cs+].[Cs+]",
+   "pubchem": [
+    "O=C([O-])[O-].[Cs+].[Cs+]"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "O=C([O-])[O-].[K+].[K+]",
+   "ko": "탄산칼륨",
+   "en": "potassium carbonate",
+   "kind": "염기",
+   "our_canonical": "O=C([O-])[O-].[K+].[K+]",
+   "pubchem": [
+    "O=C([O-])[O-].[K+].[K+]"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "O=C([O-])[O-].[Na+].[Na+]",
+   "ko": "탄산나트륨",
+   "en": "sodium carbonate",
+   "kind": "염기",
+   "our_canonical": "O=C([O-])[O-].[Na+].[Na+]",
+   "pubchem": [
+    "O=C([O-])[O-].[Na+].[Na+]"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "[H][H]",
+   "ko": "수소",
+   "en": "hydrogen",
+   "kind": "기체 시약",
+   "our_canonical": "[H][H]",
+   "pubchem": [
+    "[HH]"
+   ],
+   "match": true,
+   "match_mode": "formula",
+   "error": null,
+   "our_formula": "H2",
+   "pubchem_formula": [
+    "H2"
+   ]
+  },
+  {
+   "smiles": "c1ccc(P(c2ccccc2)c2ccccc2)cc1",
+   "ko": "트라이페닐포스핀",
+   "en": "triphenylphosphine",
+   "kind": "포스핀",
+   "our_canonical": "c1ccc(P(c2ccccc2)c2ccccc2)cc1",
+   "pubchem": [
+    "c1ccc(P(c2ccccc2)c2ccccc2)cc1"
+   ],
+   "match": true,
+   "match_mode": "exact",
+   "error": null
+  },
+  {
+   "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+   "ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+   "en": "tetrakis(triphenylphosphine)palladium(0)",
+   "kind": "촉매",
+   "our_canonical": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+   "pubchem": [
+    "[Pd].c1ccc(P(c2ccccc2)c2ccccc2)cc1.c1ccc(P(c2ccccc2)c2ccccc2)cc1.c1ccc(P(c2ccccc2)c2ccccc2)cc1.c1ccc(P(c2ccccc2)c2ccccc2)cc1"
+   ],
+   "match": true,
+   "match_mode": "formula",
+   "error": null,
+   "our_formula": "C72H60P4Pd",
+   "pubchem_formula": [
+    "C72H60P4Pd"
+   ]
+  }
+ ]
+}

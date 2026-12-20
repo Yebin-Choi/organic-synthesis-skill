@@ -1,0 +1,14 @@
+{
+ "cas": "79-37-8",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "sial/O8801",
+ "url": "https://www.sigmaaldrich.com/KR/ko/search/79-37-8?type=cas_number",
+ "found": true,
+ "fetched_at": "2026-12-16T05:50:09+00:00",
+ "method": "browser_capture",
+ "note": "O8801 reagent grade 98%. 25G 95512원, 100G 184730원, 1KG 717199원. 재고 있음",
+ "raw_sha256": "4a94c0c6cf70fe2d647aa87f36cfa820295f4f7a2b299cc52565870911ed924b",
+ "raw_chars": 188,
+ "raw_text": "Oxalyl chloride\nCAS 번호: 79-37-8\nLinear Formula: ClCOCOCl\nMolecular Weight: 126.93\nO8801\nreagent grade, 98%\n크기 선택\n25 G\n₩95,512\n100 G\n₩184,730\n1 KG\n₩717,199\nO8801-25G\n₩95,512\n재고 있음 오늘 배송 가능\n",
+ "snapshot_file": "extra/cost/snapshots/79-37-8__sial_O8801.json"
+}

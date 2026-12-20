@@ -1,0 +1,14 @@
+{
+ "cas": "7087-68-5",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "sial/D125806",
+ "url": "https://www.sigmaaldrich.com/KR/ko/product/sial/D125806",
+ "found": true,
+ "fetched_at": "2026-12-15T06:53:51+00:00",
+ "method": "browser_capture",
+ "note": "",
+ "raw_sha256": "2596243f231eb29c59a6da2990527d8e1a17eab2aeb633b5723c407399fcef02",
+ "raw_chars": 302,
+ "raw_text": "사이즈/SKU\t재고 정보\t가격 (VAT 별도)\n\n100 mL\nD125806-100ML\t\n\n예상 입고일2027년 1월 21일재고 수량 조회Seoul Warehouse South Korea\n\n\t\n₩83,027\n\n500 mL\nD125806-500ML\t\n\n오늘 배송 가능재고 수량 조회Seoul Warehouse South Korea\n\n\t\n₩343,882\n\n1 L\nD125806-1L\t\n\n예상 입고일2027년 8월 20일재고 수량 조회Seoul Warehouse South Korea\n\n\t\n₩584,539\n제품정보 (DICE 배송 시 비용 별도)\n",
+ "snapshot_file": "extra/cost/snapshots/7087-68-5__sial_D125806.json"
+}

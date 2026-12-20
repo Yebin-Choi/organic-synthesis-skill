@@ -1,0 +1,8672 @@
+{
+ "model": "parrot_uspto_condition_enhance",
+ "stage": "condition",
+ "commit": "0fb2325",
+ "created_at": "2026-12-13T15:19:14.419286+00:00",
+ "runtime": "Docker parrot:cpu, --gpu -1, 병렬 처리 해제",
+ "operator_parameters": {
+  "beam": {
+   "c1": 2,
+   "s1": 3,
+   "s2": 1,
+   "r1": 3,
+   "r2": 1
+  },
+  "use_temperature": false,
+  "inference_batch_size": 8,
+  "dataloader_num_workers": 0
+ },
+ "status": "ok",
+ "reportable": true,
+ "attribution": "none",
+ "n_reactions": 23,
+ "n_failed": 0,
+ "candidates_per_reaction": 15,
+ "score_meaning": "빔 탐색의 로그 확률이다. 음수이며 수율이 아니다. ASKCOS 의 점수와는 단위가 달라 나란히 놓고 비교할 수 없다.",
+ "output_shape_note": "조건은 catalyst1 / solvent1 / solvent2 / reagent1 / reagent2 라는 고정된 칸으로 나온다. 라벨 집합에 없는 물질은 어느 칸에도 들어오지 못한다. 수소 기체 같은 기체 시약이 여기에 해당한다.",
+ "temperature_note": "use_temperature 가 false 라 온도를 돌려주지 않는다. ASKCOS 는 온도를 돌려준다.",
+ "top3_conditions": 69,
+ "top3_with_no_agent": 0,
+ "agent_names_unmapped": [],
+ "overlap_with_askcos": {
+  "parrot_top3_agents": 38,
+  "askcos_top3_agents": 34,
+  "shared": 21,
+  "shared_names": [
+   "BOP",
+   "다이메틸설폭사이드",
+   "N,N-dimethylformamide",
+   "다이뷰틸주석 산화물",
+   "다이아이소프로필에틸아민",
+   "다이클로로메테인",
+   "methanol",
+   "물",
+   "브로민화수소",
+   "사이아노수소화붕소나트륨",
+   "삼브로민화붕소",
+   "아세트산",
+   "ethanol",
+   "염화수소",
+   "염화싸이오닐",
+   "테트라하이드로퓨란",
+   "toluene",
+   "트라이아세톡시수소화붕소나트륨",
+   "트라이에틸아민",
+   "팔라듐",
+   "pyridine"
+  ]
+ },
+ "rows": [
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 1,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -0.8904,
+   "candidate": "acetaminophen",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 2,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -2.5844,
+   "candidate": "acetaminophen",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 3,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -2.8837,
+   "candidate": "acetaminophen",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 4,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -4.5317,
+   "candidate": "acetaminophen",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 5,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -4.6215,
+   "candidate": "acetaminophen",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 6,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -5.26,
+   "candidate": "acetaminophen",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 7,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(CC)CC",
+     "name_ko": "트라이에틸아민",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -5.563,
+   "candidate": "acetaminophen",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 8,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -5.6182,
+   "candidate": "acetaminophen",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 9,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -7.2542,
+   "candidate": "acetaminophen",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 10,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -7.2857,
+   "candidate": "acetaminophen",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 11,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -7.3626,
+   "candidate": "acetaminophen",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 12,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -7.4478,
+   "candidate": "acetaminophen",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 13,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(CC)CC",
+     "name_ko": "트라이에틸아민",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -7.6425,
+   "candidate": "acetaminophen",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 14,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(CC)CC",
+     "name_ko": "트라이에틸아민",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -7.9412,
+   "candidate": "acetaminophen",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 15,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(CC)CC",
+     "name_ko": "트라이에틸아민",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -8.4149,
+   "candidate": "acetaminophen",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 1,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Pd]",
+     "name_ko": "팔라듐",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -2.7655,
+   "candidate": "acetaminophen",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 2,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Pd]",
+     "name_ko": "팔라듐",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[H][H]",
+     "name_ko": "수소",
+     "kind": "기체 시약"
+    }
+   ],
+   "score_log_prob": -2.9737,
+   "candidate": "acetaminophen",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 3,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Pd]",
+     "name_ko": "팔라듐",
+     "kind": "촉매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[H][H]",
+     "name_ko": "수소",
+     "kind": "기체 시약"
+    }
+   ],
+   "score_log_prob": -3.1061,
+   "candidate": "acetaminophen",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 4,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Pd]",
+     "name_ko": "팔라듐",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCOC(C)=O",
+     "name_ko": "아세트산에틸",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[H][H]",
+     "name_ko": "수소",
+     "kind": "기체 시약"
+    }
+   ],
+   "score_log_prob": -3.1263,
+   "candidate": "acetaminophen",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 5,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Pd]",
+     "name_ko": "팔라듐",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCOC(C)=O",
+     "name_ko": "아세트산에틸",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -3.1508,
+   "candidate": "acetaminophen",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 6,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Pd]",
+     "name_ko": "팔라듐",
+     "kind": "촉매"
+    }
+   ],
+   "score_log_prob": -3.2124,
+   "candidate": "acetaminophen",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 7,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -5.2155,
+   "candidate": "acetaminophen",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 8,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[NH4+].[OH-]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -5.4072,
+   "candidate": "acetaminophen",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 9,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -5.4773,
+   "candidate": "acetaminophen",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 10,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Pd]",
+     "name_ko": "팔라듐",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(CC)CC",
+     "name_ko": "트라이에틸아민",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -5.5252,
+   "candidate": "acetaminophen",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 11,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Pd]",
+     "name_ko": "팔라듐",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCOC(C)=O",
+     "name_ko": "아세트산에틸",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(CC)CC",
+     "name_ko": "트라이에틸아민",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -5.5929,
+   "candidate": "acetaminophen",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 12,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCOC(C)=O",
+     "name_ko": "아세트산에틸",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -5.6211,
+   "candidate": "acetaminophen",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 13,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Pd]",
+     "name_ko": "팔라듐",
+     "kind": "촉매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -5.9176,
+   "candidate": "acetaminophen",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 14,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[H][H]",
+     "name_ko": "수소",
+     "kind": "기체 시약"
+    }
+   ],
+   "score_log_prob": -6.0806,
+   "candidate": "acetaminophen",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 15,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCOC(C)=O",
+     "name_ko": "아세트산에틸",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[H][H]",
+     "name_ko": "수소",
+     "kind": "기체 시약"
+    }
+   ],
+   "score_log_prob": -6.0915,
+   "candidate": "acetaminophen",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 1,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "BrB(Br)Br",
+     "name_ko": "삼브로민화붕소",
+     "kind": "탈보호 시약"
+    }
+   ],
+   "score_log_prob": -0.6693,
+   "candidate": "acetaminophen",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 2,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "Br",
+     "name_ko": "브로민화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -3.5689,
+   "candidate": "acetaminophen",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 3,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -4.0189,
+   "candidate": "acetaminophen",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 4,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Br",
+     "name_ko": "브로민화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -4.6186,
+   "candidate": "acetaminophen",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 5,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "[Al+3].[Cl-].[Cl-].[Cl-]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -4.8198,
+   "candidate": "acetaminophen",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 6,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "c1ccncc1",
+     "name_ko": "pyridine",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -5.0892,
+   "candidate": "acetaminophen",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 7,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "Br",
+     "name_ko": "브로민화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])O.[Na+]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -5.5128,
+   "candidate": "acetaminophen",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 8,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "Br",
+     "name_ko": "브로민화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -5.7678,
+   "candidate": "acetaminophen",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 9,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "BrB(Br)Br",
+     "name_ko": "삼브로민화붕소",
+     "kind": "탈보호 시약"
+    }
+   ],
+   "score_log_prob": -6.1986,
+   "candidate": "acetaminophen",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 10,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "BrB(Br)Br",
+     "name_ko": "삼브로민화붕소",
+     "kind": "탈보호 시약"
+    }
+   ],
+   "score_log_prob": -8.662,
+   "candidate": "acetaminophen",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 11,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "c1ccncc1",
+     "name_ko": "pyridine",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -11.4092,
+   "candidate": "acetaminophen",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 12,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Br",
+     "name_ko": "브로민화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -11.4909,
+   "candidate": "acetaminophen",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 13,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -11.574,
+   "candidate": "acetaminophen",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 14,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -11.9932,
+   "candidate": "acetaminophen",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "rank": 15,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[Al+3].[Cl-].[Cl-].[Cl-]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -12.1337,
+   "candidate": "acetaminophen",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 1,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -0.9058,
+   "candidate": "celecoxib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 2,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -3.2196,
+   "candidate": "celecoxib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 3,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -3.5001,
+   "candidate": "celecoxib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 4,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -3.6319,
+   "candidate": "celecoxib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 5,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -3.6929,
+   "candidate": "celecoxib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 6,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(CC)CC",
+     "name_ko": "트라이에틸아민",
+     "kind": "염기"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -4.5825,
+   "candidate": "celecoxib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 7,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -4.6297,
+   "candidate": "celecoxib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 8,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -4.7888,
+   "candidate": "celecoxib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 9,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -5.47,
+   "candidate": "celecoxib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 10,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -6.5849,
+   "candidate": "celecoxib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 11,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -6.8992,
+   "candidate": "celecoxib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 12,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -7.0476,
+   "candidate": "celecoxib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 13,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(CC)CC",
+     "name_ko": "트라이에틸아민",
+     "kind": "염기"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -7.1,
+   "candidate": "celecoxib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 14,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CC(C)O",
+     "name_ko": "2-프로판올",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -7.5473,
+   "candidate": "celecoxib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 15,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CC(C)O",
+     "name_ko": "2-프로판올",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -8.0655,
+   "candidate": "celecoxib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)C=C(O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 1,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -0.9565,
+   "candidate": "celecoxib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)C=C(O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 2,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(CC)CC",
+     "name_ko": "트라이에틸아민",
+     "kind": "염기"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -3.1032,
+   "candidate": "celecoxib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)C=C(O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 3,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -3.1951,
+   "candidate": "celecoxib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)C=C(O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 4,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -3.6434,
+   "candidate": "celecoxib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)C=C(O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 5,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -5.162,
+   "candidate": "celecoxib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)C=C(O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 6,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -5.1866,
+   "candidate": "celecoxib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)C=C(O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 7,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -5.4777,
+   "candidate": "celecoxib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)C=C(O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 8,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -5.689,
+   "candidate": "celecoxib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)C=C(O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 9,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(CC)CC",
+     "name_ko": "트라이에틸아민",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -5.842,
+   "candidate": "celecoxib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)C=C(O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 10,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -6.61,
+   "candidate": "celecoxib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)C=C(O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 11,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -6.9366,
+   "candidate": "celecoxib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)C=C(O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 12,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -7.0408,
+   "candidate": "celecoxib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)C=C(O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 13,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -8.8055,
+   "candidate": "celecoxib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)C=C(O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 14,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -10.2477,
+   "candidate": "celecoxib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Cc1ccc(C(=O)C=C(O)C(F)(F)F)cc1.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 15,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CC(C)O",
+     "name_ko": "2-프로판올",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -10.2547,
+   "candidate": "celecoxib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)c1ccc(C)cc1.CCOC(=O)C(F)(F)F.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 1,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -1.8092,
+   "candidate": "celecoxib",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)c1ccc(C)cc1.CCOC(=O)C(F)(F)F.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 2,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -1.8333,
+   "candidate": "celecoxib",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)c1ccc(C)cc1.CCOC(=O)C(F)(F)F.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 3,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -3.2676,
+   "candidate": "celecoxib",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)c1ccc(C)cc1.CCOC(=O)C(F)(F)F.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 4,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -3.8511,
+   "candidate": "celecoxib",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)c1ccc(C)cc1.CCOC(=O)C(F)(F)F.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 5,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -3.8632,
+   "candidate": "celecoxib",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)c1ccc(C)cc1.CCOC(=O)C(F)(F)F.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 6,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -4.818,
+   "candidate": "celecoxib",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)c1ccc(C)cc1.CCOC(=O)C(F)(F)F.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 7,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "C[O-].[Na+]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -4.9659,
+   "candidate": "celecoxib",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)c1ccc(C)cc1.CCOC(=O)C(F)(F)F.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 8,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -5.5867,
+   "candidate": "celecoxib",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)c1ccc(C)cc1.CCOC(=O)C(F)(F)F.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 9,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -5.7234,
+   "candidate": "celecoxib",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)c1ccc(C)cc1.CCOC(=O)C(F)(F)F.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 10,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -6.0284,
+   "candidate": "celecoxib",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)c1ccc(C)cc1.CCOC(=O)C(F)(F)F.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 11,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -7.2753,
+   "candidate": "celecoxib",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)c1ccc(C)cc1.CCOC(=O)C(F)(F)F.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 12,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -8.6582,
+   "candidate": "celecoxib",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)c1ccc(C)cc1.CCOC(=O)C(F)(F)F.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 13,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -9.2066,
+   "candidate": "celecoxib",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)c1ccc(C)cc1.CCOC(=O)C(F)(F)F.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 14,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -9.9325,
+   "candidate": "celecoxib",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(=O)c1ccc(C)cc1.CCOC(=O)C(F)(F)F.NNc1ccc(S(N)(=O)=O)cc1>>Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+   "rank": 15,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "C[O-].[Na+]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -10.787,
+   "candidate": "celecoxib",
+   "route_rank": 2,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 1,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(C(C)C)C(C)C",
+     "name_ko": "다이아이소프로필에틸아민",
+     "kind": "염기"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "CN(C)[P+](On1nnc2ccccc21)(N(C)C)N(C)C.F[P-](F)(F)(F)(F)F",
+     "name_ko": "BOP",
+     "kind": "커플링 시약"
+    }
+   ],
+   "score_log_prob": -2.2093,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 2,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "C(=NC1CCCCC1)=NC1CCCCC1",
+     "name_ko": "다이사이클로헥실카보다이이미드",
+     "kind": "커플링 시약"
+    }
+   ],
+   "score_log_prob": -2.9629,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 3,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(CC)CC",
+     "name_ko": "트라이에틸아민",
+     "kind": "염기"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "CN(C)[P+](On1nnc2ccccc21)(N(C)C)N(C)C.F[P-](F)(F)(F)(F)F",
+     "name_ko": "BOP",
+     "kind": "커플링 시약"
+    }
+   ],
+   "score_log_prob": -3.0919,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 4,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "C(=NC1CCCCC1)=NC1CCCCC1",
+     "name_ko": "다이사이클로헥실카보다이이미드",
+     "kind": "커플링 시약"
+    }
+   ],
+   "score_log_prob": -3.5388,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 5,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(CC)CC",
+     "name_ko": "트라이에틸아민",
+     "kind": "염기"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "CN(C)[P+](On1nnc2ccccc21)(N(C)C)N(C)C.F[P-](F)(F)(F)(F)F",
+     "name_ko": "BOP",
+     "kind": "커플링 시약"
+    }
+   ],
+   "score_log_prob": -3.9166,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 6,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCOC(C)=O",
+     "name_ko": "아세트산에틸",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(C(C)C)C(C)C",
+     "name_ko": "다이아이소프로필에틸아민",
+     "kind": "염기"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "CN(C)[P+](On1nnc2ccccc21)(N(C)C)N(C)C.F[P-](F)(F)(F)(F)F",
+     "name_ko": "BOP",
+     "kind": "커플링 시약"
+    }
+   ],
+   "score_log_prob": -4.321,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 7,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(C(C)C)C(C)C",
+     "name_ko": "다이아이소프로필에틸아민",
+     "kind": "염기"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "CN(C)[P+](On1nnc2ccccc21)(N(C)C)N(C)C.F[P-](F)(F)(F)(F)F",
+     "name_ko": "BOP",
+     "kind": "커플링 시약"
+    }
+   ],
+   "score_log_prob": -4.5645,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 8,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCOC(C)=O",
+     "name_ko": "아세트산에틸",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(CC)CC",
+     "name_ko": "트라이에틸아민",
+     "kind": "염기"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "CN(C)[P+](On1nnc2ccccc21)(N(C)C)N(C)C.F[P-](F)(F)(F)(F)F",
+     "name_ko": "BOP",
+     "kind": "커플링 시약"
+    }
+   ],
+   "score_log_prob": -5.4542,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 9,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCOC(C)=O",
+     "name_ko": "아세트산에틸",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CN(C)[P+](On1nnc2ccccc21)(N(C)C)N(C)C.F[P-](F)(F)(F)(F)F",
+     "name_ko": "BOP",
+     "kind": "커플링 시약"
+    }
+   ],
+   "score_log_prob": -5.6835,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 10,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "C(=NC1CCCCC1)=NC1CCCCC1",
+     "name_ko": "다이사이클로헥실카보다이이미드",
+     "kind": "커플링 시약"
+    }
+   ],
+   "score_log_prob": -6.4264,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 11,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN=C=NCCCN(C)C",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -6.9193,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 12,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CN(C)[P+](On1nnc2ccccc21)(N(C)C)N(C)C.F[P-](F)(F)(F)(F)F",
+     "name_ko": "BOP",
+     "kind": "커플링 시약"
+    }
+   ],
+   "score_log_prob": -7.0142,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 13,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "C(=NC1CCCCC1)=NC1CCCCC1",
+     "name_ko": "다이사이클로헥실카보다이이미드",
+     "kind": "커플링 시약"
+    }
+   ],
+   "score_log_prob": -7.0352,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 14,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN=C=NCCCN(C)C",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -7.1182,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 15,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "c1ccncc1",
+     "name_ko": "pyridine",
+     "kind": "염기"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "C(=NC1CCCCC1)=NC1CCCCC1",
+     "name_ko": "다이사이클로헥실카보다이이미드",
+     "kind": "커플링 시약"
+    }
+   ],
+   "score_log_prob": -7.1556,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1.Cc1ccc(N)cc1N>>Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 1,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CS(C)=O",
+     "name_ko": "다이메틸설폭사이드",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -2.478,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1.Cc1ccc(N)cc1N>>Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 2,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CC(C)O",
+     "name_ko": "2-프로판올",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -2.5584,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1.Cc1ccc(N)cc1N>>Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 3,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN1CCCC1=O",
+     "name_ko": "N-메틸-2-피롤리돈",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -3.2189,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1.Cc1ccc(N)cc1N>>Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 4,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CC(C)O",
+     "name_ko": "2-프로판올",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(C(C)C)C(C)C",
+     "name_ko": "다이아이소프로필에틸아민",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -3.3936,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1.Cc1ccc(N)cc1N>>Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 5,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CS(C)=O",
+     "name_ko": "다이메틸설폭사이드",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[H-].[Na+]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -3.4536,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1.Cc1ccc(N)cc1N>>Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 6,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CS(C)=O",
+     "name_ko": "다이메틸설폭사이드",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -3.9022,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1.Cc1ccc(N)cc1N>>Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 7,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN1CCCC1=O",
+     "name_ko": "N-메틸-2-피롤리돈",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -4.3824,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1.Cc1ccc(N)cc1N>>Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 8,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN1CCCC1=O",
+     "name_ko": "N-메틸-2-피롤리돈",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(C(C)C)C(C)C",
+     "name_ko": "다이아이소프로필에틸아민",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -4.45,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1.Cc1ccc(N)cc1N>>Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 9,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CC(C)O",
+     "name_ko": "2-프로판올",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -5.1388,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1.Cc1ccc(N)cc1N>>Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 10,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CC(C)O",
+     "name_ko": "2-프로판올",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -8.7447,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1.Cc1ccc(N)cc1N>>Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 11,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CC#N",
+     "name_ko": "acetonitrile",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(C)O",
+     "name_ko": "2-프로판올",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -11.235,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1.Cc1ccc(N)cc1N>>Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 12,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CC#N",
+     "name_ko": "acetonitrile",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -11.3094,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1.Cc1ccc(N)cc1N>>Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 13,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CS(C)=O",
+     "name_ko": "다이메틸설폭사이드",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -11.3833,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1.Cc1ccc(N)cc1N>>Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 14,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CC(C)O",
+     "name_ko": "2-프로판올",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -12.7152,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1.Cc1ccc(N)cc1N>>Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 15,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CS(C)=O",
+     "name_ko": "다이메틸설폭사이드",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -12.805,
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 1,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "c1ccncc1",
+     "name_ko": "pyridine",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -2.309,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 2,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "c1ccncc1",
+     "name_ko": "pyridine",
+     "kind": "염기"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -2.7031,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 3,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "c1ccncc1",
+     "name_ko": "pyridine",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -3.0983,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 4,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(C(C)C)C(C)C",
+     "name_ko": "다이아이소프로필에틸아민",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -3.1423,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 5,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(CC)CC",
+     "name_ko": "트라이에틸아민",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -3.3192,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 6,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "c1ccncc1",
+     "name_ko": "pyridine",
+     "kind": "염기"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])O.[Na+]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -3.493,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 7,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(C(C)C)C(C)C",
+     "name_ko": "다이아이소프로필에틸아민",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -4.3358,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 8,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(CC)CC",
+     "name_ko": "트라이에틸아민",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -4.4504,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 9,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "c1ccncc1",
+     "name_ko": "pyridine",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -5.0226,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 10,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "c1ccncc1",
+     "name_ko": "pyridine",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -6.6007,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 11,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "c1ccncc1",
+     "name_ko": "pyridine",
+     "kind": "염기"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -6.8772,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 12,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(C(C)C)C(C)C",
+     "name_ko": "다이아이소프로필에틸아민",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -7.118,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 13,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(CC)CC",
+     "name_ko": "트라이에틸아민",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -7.4114,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 14,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(C(C)C)C(C)C",
+     "name_ko": "다이아이소프로필에틸아민",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -7.5345,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "rank": 15,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -7.6294,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=S(Cl)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 1,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -1.1533,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=S(Cl)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 2,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClC(Cl)Cl",
+     "name_ko": "클로로폼",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -2.5124,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=S(Cl)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 3,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -2.8822,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=S(Cl)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 4,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -3.0362,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=S(Cl)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 5,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[Na+].[OH-]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -3.4205,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=S(Cl)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 6,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -3.6738,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=S(Cl)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 7,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -4.1133,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=S(Cl)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 8,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cc1ccccc1",
+     "name_ko": "toluene",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -4.6837,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=S(Cl)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 9,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "Cc1ccccc1",
+     "name_ko": "toluene",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -4.88,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=S(Cl)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 10,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[Na+].[OH-]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -4.9626,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=S(Cl)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 11,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClC(Cl)Cl",
+     "name_ko": "클로로폼",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -5.6346,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=S(Cl)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 12,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClC(Cl)Cl",
+     "name_ko": "클로로폼",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[Na+].[OH-]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -5.8182,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=S(Cl)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 13,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[Na+].[OH-]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -6.5293,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=S(Cl)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 14,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "Cc1ccccc1",
+     "name_ko": "toluene",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[Na+].[OH-]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -7.1288,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=S(Cl)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 15,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -7.7934,
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=C(Cl)C(=O)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 1,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -0.8484,
+   "candidate": "imatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=C(Cl)C(=O)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 2,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -1.3861,
+   "candidate": "imatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=C(Cl)C(=O)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 3,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -2.9532,
+   "candidate": "imatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=C(Cl)C(=O)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 4,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -3.1893,
+   "candidate": "imatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=C(Cl)C(=O)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 5,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -3.5346,
+   "candidate": "imatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=C(Cl)C(=O)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 6,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -3.6935,
+   "candidate": "imatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=C(Cl)C(=O)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 7,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClC(Cl)Cl",
+     "name_ko": "클로로폼",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -4.2452,
+   "candidate": "imatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=C(Cl)C(=O)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 8,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -5.383,
+   "candidate": "imatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=C(Cl)C(=O)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 9,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cc1ccccc1",
+     "name_ko": "toluene",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -6.5362,
+   "candidate": "imatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=C(Cl)C(=O)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 10,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -6.7292,
+   "candidate": "imatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=C(Cl)C(=O)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 11,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -7.1538,
+   "candidate": "imatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=C(Cl)C(=O)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 12,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CN1CCCC1=O",
+     "name_ko": "N-메틸-2-피롤리돈",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -7.9769,
+   "candidate": "imatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=C(Cl)C(=O)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 13,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -8.6086,
+   "candidate": "imatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=C(Cl)C(=O)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 14,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CS(C)=O",
+     "name_ko": "다이메틸설폭사이드",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -8.95,
+   "candidate": "imatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=C(Cl)C(=O)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "rank": 15,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cc1ccccc1",
+     "name_ko": "toluene",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -9.0663,
+   "candidate": "imatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)CCN.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1>>CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 1,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[Na+].[Na+]",
+     "name_ko": "탄산나트륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -0.7963,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)CCN.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1>>CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 2,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[Na+].[Na+]",
+     "name_ko": "탄산나트륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -1.8551,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)CCN.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1>>CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 3,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN1CCCC1=O",
+     "name_ko": "N-메틸-2-피롤리돈",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[Na+].[Na+]",
+     "name_ko": "탄산나트륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -3.8099,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)CCN.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1>>CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 4,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -3.9871,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)CCN.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1>>CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 5,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -4.02,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)CCN.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1>>CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 6,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -4.4355,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)CCN.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1>>CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 7,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=C([O-])[O-].[Na+].[Na+]",
+     "name_ko": "탄산나트륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -4.5958,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)CCN.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1>>CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 8,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=C([O-])[O-].[Na+].[Na+]",
+     "name_ko": "탄산나트륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -4.6031,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)CCN.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1>>CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 9,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])O.[Na+]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -4.9154,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)CCN.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1>>CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 10,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[Na+].[Na+]",
+     "name_ko": "탄산나트륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -5.0043,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)CCN.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1>>CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 11,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CC(=O)N(C)C",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[Na+].[Na+]",
+     "name_ko": "탄산나트륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -5.3354,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)CCN.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1>>CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 12,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN1CCCC1=O",
+     "name_ko": "N-메틸-2-피롤리돈",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])O.[Na+]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -5.5037,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)CCN.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1>>CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 13,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])O.[Na+]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -5.5459,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)CCN.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1>>CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 14,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CC(=O)N(C)C",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -6.5118,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CS(=O)(=O)CCN.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1>>CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 15,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN1CCCC1=O",
+     "name_ko": "N-메틸-2-피롤리돈",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=C([O-])[O-].[Na+].[Na+]",
+     "name_ko": "탄산나트륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -6.6513,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CBr)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 1,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -1.6461,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CBr)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 2,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -1.853,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CBr)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 3,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[Cs+].[Cs+]",
+     "name_ko": "탄산세슘",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -2.5885,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CBr)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 4,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[Cs+].[Cs+]",
+     "name_ko": "탄산세슘",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -2.7288,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CBr)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 5,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCOC(C)=O",
+     "name_ko": "아세트산에틸",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -2.8987,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CBr)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 6,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[Na+].[OH-]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -3.0671,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CBr)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 7,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -4.0457,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CBr)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 8,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCOC(C)=O",
+     "name_ko": "아세트산에틸",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[Cs+].[Cs+]",
+     "name_ko": "탄산세슘",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -4.1288,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CBr)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 9,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCOC(C)=O",
+     "name_ko": "아세트산에틸",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -5.6762,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CBr)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 10,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -6.8775,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CBr)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 11,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCOC(C)=O",
+     "name_ko": "아세트산에틸",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -7.8178,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CBr)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 12,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -8.2063,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CBr)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 13,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[Cs+].[Cs+]",
+     "name_ko": "탄산세슘",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -8.2495,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CBr)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 14,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -8.62,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CBr)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 15,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCOC(C)=O",
+     "name_ko": "아세트산에틸",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -9.061,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Nc1ccc(O)c(Cl)c1.O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1",
+   "rank": 1,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=S(Cl)Cl",
+     "name_ko": "염화싸이오닐",
+     "kind": "할로젠화 시약"
+    }
+   ],
+   "score_log_prob": -1.6868,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "Nc1ccc(O)c(Cl)c1.O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1",
+   "rank": 2,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CN(C)[P+](On1nnc2ccccc21)(N(C)C)N(C)C.F[P-](F)(F)(F)(F)F",
+     "name_ko": "BOP",
+     "kind": "커플링 시약"
+    }
+   ],
+   "score_log_prob": -2.1769,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "Nc1ccc(O)c(Cl)c1.O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1",
+   "rank": 3,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -2.8896,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "Nc1ccc(O)c(Cl)c1.O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1",
+   "rank": 4,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CC(=O)N(C)C",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=S(Cl)Cl",
+     "name_ko": "염화싸이오닐",
+     "kind": "할로젠화 시약"
+    }
+   ],
+   "score_log_prob": -3.0054,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "Nc1ccc(O)c(Cl)c1.O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1",
+   "rank": 5,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CC(=O)N(C)C",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=S(Cl)Cl",
+     "name_ko": "염화싸이오닐",
+     "kind": "할로젠화 시약"
+    }
+   ],
+   "score_log_prob": -3.7384,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "Nc1ccc(O)c(Cl)c1.O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1",
+   "rank": 6,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CC(=O)N(C)C",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -4.0523,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "Nc1ccc(O)c(Cl)c1.O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1",
+   "rank": 7,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1COCCO1",
+     "name_ko": "1,4-다이옥세인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=P(Cl)(Cl)Cl",
+     "name_ko": "옥시염화인",
+     "kind": "할로젠화 시약"
+    }
+   ],
+   "score_log_prob": -4.0876,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "Nc1ccc(O)c(Cl)c1.O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1",
+   "rank": 8,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "CC(=O)N(C)C",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=S(Cl)Cl",
+     "name_ko": "염화싸이오닐",
+     "kind": "할로젠화 시약"
+    }
+   ],
+   "score_log_prob": -4.3411,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "Nc1ccc(O)c(Cl)c1.O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1",
+   "rank": 9,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CS(C)=O",
+     "name_ko": "다이메틸설폭사이드",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=S(Cl)Cl",
+     "name_ko": "염화싸이오닐",
+     "kind": "할로젠화 시약"
+    }
+   ],
+   "score_log_prob": -4.3681,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "Nc1ccc(O)c(Cl)c1.O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1",
+   "rank": 10,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1COCCO1",
+     "name_ko": "1,4-다이옥세인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=S(Cl)Cl",
+     "name_ko": "염화싸이오닐",
+     "kind": "할로젠화 시약"
+    }
+   ],
+   "score_log_prob": -5.0536,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "Nc1ccc(O)c(Cl)c1.O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1",
+   "rank": 11,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1COCCO1",
+     "name_ko": "1,4-다이옥세인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "ClP(Cl)(Cl)(Cl)Cl",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -5.5522,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "Nc1ccc(O)c(Cl)c1.O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1",
+   "rank": 12,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CC(=O)N(C)C",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=S(Cl)Cl",
+     "name_ko": "염화싸이오닐",
+     "kind": "할로젠화 시약"
+    }
+   ],
+   "score_log_prob": -6.187,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "Nc1ccc(O)c(Cl)c1.O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1",
+   "rank": 13,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CS(C)=O",
+     "name_ko": "다이메틸설폭사이드",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C(Cl)C(=O)Cl",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -7.8779,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "Nc1ccc(O)c(Cl)c1.O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1",
+   "rank": 14,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "CC(=O)N(C)C",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=S(Cl)Cl",
+     "name_ko": "염화싸이오닐",
+     "kind": "할로젠화 시약"
+    }
+   ],
+   "score_log_prob": -8.4896,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "Nc1ccc(O)c(Cl)c1.O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1",
+   "rank": 15,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CS(C)=O",
+     "name_ko": "다이메틸설폭사이드",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -9.0902,
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CCl)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 1,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -1.6651,
+   "candidate": "lapatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CCl)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 2,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[Cs+].[Cs+]",
+     "name_ko": "탄산세슘",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -2.4329,
+   "candidate": "lapatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CCl)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 3,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -2.4392,
+   "candidate": "lapatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CCl)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 4,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCOC(C)=O",
+     "name_ko": "아세트산에틸",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -2.5977,
+   "candidate": "lapatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CCl)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 5,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCOC(C)=O",
+     "name_ko": "아세트산에틸",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[Cs+].[Cs+]",
+     "name_ko": "탄산세슘",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -2.9941,
+   "candidate": "lapatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CCl)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 6,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -3.1508,
+   "candidate": "lapatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CCl)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 7,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[Cs+].[Cs+]",
+     "name_ko": "탄산세슘",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -3.9004,
+   "candidate": "lapatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CCl)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 8,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCOC(C)=O",
+     "name_ko": "아세트산에틸",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -4.6981,
+   "candidate": "lapatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CCl)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 9,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[Na+].[OH-]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -5.1649,
+   "candidate": "lapatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CCl)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 10,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[Cs+].[Cs+]",
+     "name_ko": "탄산세슘",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -8.3381,
+   "candidate": "lapatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CCl)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 11,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -8.6312,
+   "candidate": "lapatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CCl)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 12,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCOC(C)=O",
+     "name_ko": "아세트산에틸",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[Cs+].[Cs+]",
+     "name_ko": "탄산세슘",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -10.9312,
+   "candidate": "lapatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CCl)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 13,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -10.9905,
+   "candidate": "lapatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CCl)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 14,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCOC(C)=O",
+     "name_ko": "아세트산에틸",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -11.7423,
+   "candidate": "lapatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Fc1cccc(CCl)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 15,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[Cs+].[Cs+]",
+     "name_ko": "탄산세슘",
+     "kind": "염기"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "[EOS]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -12.0162,
+   "candidate": "lapatinib",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1.OCc1cccc(F)c1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 1,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCCCP(CCCC)CCCC",
+     "name_ko": "트라이뷰틸포스핀",
+     "kind": "포스핀"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=C(N=NC(=O)N1CCCCC1)N1CCCCC1",
+     "name_ko": "아조다이카보닐다이피페리딘",
+     "kind": "미츠노부 시약"
+    }
+   ],
+   "score_log_prob": -2.1164,
+   "candidate": "lapatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1.OCc1cccc(F)c1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 2,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -2.6516,
+   "candidate": "lapatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1.OCc1cccc(F)c1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 3,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(C)(C)OC(=O)N=NC(=O)OC(C)(C)C",
+     "name_ko": "다이-tert-뷰틸 아조다이카복실레이트",
+     "kind": "미츠노부 시약"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "c1ccc(P(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "트라이페닐포스핀",
+     "kind": "포스핀"
+    }
+   ],
+   "score_log_prob": -2.8592,
+   "candidate": "lapatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1.OCc1cccc(F)c1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 4,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "c1ccc(P(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "트라이페닐포스핀",
+     "kind": "포스핀"
+    }
+   ],
+   "score_log_prob": -2.9226,
+   "candidate": "lapatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1.OCc1cccc(F)c1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 5,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -3.1138,
+   "candidate": "lapatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1.OCc1cccc(F)c1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 6,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "C1COCCO1",
+     "name_ko": "1,4-다이옥세인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -3.8105,
+   "candidate": "lapatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1.OCc1cccc(F)c1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 7,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1COCCO1",
+     "name_ko": "1,4-다이옥세인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "[Na+].[OH-]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -4.8374,
+   "candidate": "lapatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1.OCc1cccc(F)c1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 8,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1COCCO1",
+     "name_ko": "1,4-다이옥세인",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -5.1897,
+   "candidate": "lapatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1.OCc1cccc(F)c1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 9,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1COCCO1",
+     "name_ko": "1,4-다이옥세인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCCCP(CCCC)CCCC",
+     "name_ko": "트라이뷰틸포스핀",
+     "kind": "포스핀"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=C(N=NC(=O)N1CCCCC1)N1CCCCC1",
+     "name_ko": "아조다이카보닐다이피페리딘",
+     "kind": "미츠노부 시약"
+    }
+   ],
+   "score_log_prob": -5.7256,
+   "candidate": "lapatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1.OCc1cccc(F)c1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 10,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "[Na+].[OH-]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -10.1954,
+   "candidate": "lapatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1.OCc1cccc(F)c1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 11,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "c1ccc(P(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "트라이페닐포스핀",
+     "kind": "포스핀"
+    }
+   ],
+   "score_log_prob": -10.1959,
+   "candidate": "lapatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1.OCc1cccc(F)c1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 12,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C(N=NC(=O)N1CCCCC1)N1CCCCC1",
+     "name_ko": "아조다이카보닐다이피페리딘",
+     "kind": "미츠노부 시약"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "[EOS]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -10.2004,
+   "candidate": "lapatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1.OCc1cccc(F)c1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 13,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "c1ccc(P(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "트라이페닐포스핀",
+     "kind": "포스핀"
+    }
+   ],
+   "score_log_prob": -10.634,
+   "candidate": "lapatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1.OCc1cccc(F)c1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 14,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C(O)C(F)(F)F",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -10.7262,
+   "candidate": "lapatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1.OCc1cccc(F)c1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "rank": 15,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "[Na+].[OH-]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -10.9848,
+   "candidate": "lapatinib",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O.CCCCC(=O)Cl>>CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(C(=O)O)C(C)C",
+   "rank": 1,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "c1ccncc1",
+     "name_ko": "pyridine",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -2.3192,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O.CCCCC(=O)Cl>>CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(C(=O)O)C(C)C",
+   "rank": 2,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "c1ccncc1",
+     "name_ko": "pyridine",
+     "kind": "염기"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -3.122,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O.CCCCC(=O)Cl>>CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(C(=O)O)C(C)C",
+   "rank": 3,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(CC)CC",
+     "name_ko": "트라이에틸아민",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -3.2847,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O.CCCCC(=O)Cl>>CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(C(=O)O)C(C)C",
+   "rank": 4,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(CC)CC",
+     "name_ko": "트라이에틸아민",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -3.9422,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O.CCCCC(=O)Cl>>CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(C(=O)O)C(C)C",
+   "rank": 5,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(C(C)C)C(C)C",
+     "name_ko": "다이아이소프로필에틸아민",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -3.9838,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O.CCCCC(=O)Cl>>CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(C(=O)O)C(C)C",
+   "rank": 6,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -4.1158,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O.CCCCC(=O)Cl>>CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(C(=O)O)C(C)C",
+   "rank": 7,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[Na+].[OH-]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -4.4397,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O.CCCCC(=O)Cl>>CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(C(=O)O)C(C)C",
+   "rank": 8,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(C(C)C)C(C)C",
+     "name_ko": "다이아이소프로필에틸아민",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -4.543,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O.CCCCC(=O)Cl>>CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(C(=O)O)C(C)C",
+   "rank": 9,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "c1ccncc1",
+     "name_ko": "pyridine",
+     "kind": "염기"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -4.8194,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O.CCCCC(=O)Cl>>CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(C(=O)O)C(C)C",
+   "rank": 10,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(CC)CC",
+     "name_ko": "트라이에틸아민",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -8.9844,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O.CCCCC(=O)Cl>>CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(C(=O)O)C(C)C",
+   "rank": 11,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "c1ccncc1",
+     "name_ko": "pyridine",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -9.2193,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O.CCCCC(=O)Cl>>CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(C(=O)O)C(C)C",
+   "rank": 12,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(CC)CC",
+     "name_ko": "트라이에틸아민",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -9.5089,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O.CCCCC(=O)Cl>>CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(C(=O)O)C(C)C",
+   "rank": 13,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -9.8271,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O.CCCCC(=O)Cl>>CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(C(=O)O)C(C)C",
+   "rank": 14,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "c1ccncc1",
+     "name_ko": "pyridine",
+     "kind": "염기"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -10.108,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O.CCCCC(=O)Cl>>CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(C(=O)O)C(C)C",
+   "rank": 15,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CN(C)c1ccncc1",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCN(C(C)C)C(C)C",
+     "name_ko": "다이아이소프로필에틸아민",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -10.211,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 1
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O.C[Si](C)(C)N=[N+]=[N-]>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 1,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "Cc1ccccc1",
+     "name_ko": "toluene",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCCC[Sn](=O)CCCC",
+     "name_ko": "다이뷰틸주석 산화물",
+     "kind": "촉매"
+    }
+   ],
+   "score_log_prob": -0.4042,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O.C[Si](C)(C)N=[N+]=[N-]>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 2,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "Cc1ccccc1",
+     "name_ko": "toluene",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "C[Al](C)C",
+     "name_ko": "트라이메틸알루미늄",
+     "kind": "루이스 산"
+    }
+   ],
+   "score_log_prob": -1.5577,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O.C[Si](C)(C)N=[N+]=[N-]>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 3,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "Cc1ccccc1",
+     "name_ko": "toluene",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -4.2425,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O.C[Si](C)(C)N=[N+]=[N-]>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 4,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCOC(C)=O",
+     "name_ko": "아세트산에틸",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "Cc1ccccc1",
+     "name_ko": "toluene",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "C[Al](C)C",
+     "name_ko": "트라이메틸알루미늄",
+     "kind": "루이스 산"
+    }
+   ],
+   "score_log_prob": -4.3191,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O.C[Si](C)(C)N=[N+]=[N-]>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 5,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCCC[Sn](=O)CCCC",
+     "name_ko": "다이뷰틸주석 산화물",
+     "kind": "촉매"
+    }
+   ],
+   "score_log_prob": -4.6866,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O.C[Si](C)(C)N=[N+]=[N-]>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 6,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCOC(C)=O",
+     "name_ko": "아세트산에틸",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "Cc1ccccc1",
+     "name_ko": "toluene",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCCC[Sn](=O)CCCC",
+     "name_ko": "다이뷰틸주석 산화물",
+     "kind": "촉매"
+    }
+   ],
+   "score_log_prob": -6.4892,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O.C[Si](C)(C)N=[N+]=[N-]>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 7,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -7.8123,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O.C[Si](C)(C)N=[N+]=[N-]>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 8,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "C[Al](C)C",
+     "name_ko": "트라이메틸알루미늄",
+     "kind": "루이스 산"
+    }
+   ],
+   "score_log_prob": -7.8422,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O.C[Si](C)(C)N=[N+]=[N-]>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 9,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CCOC(C)=O",
+     "name_ko": "아세트산에틸",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "Cc1ccccc1",
+     "name_ko": "toluene",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -9.4989,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O.C[Si](C)(C)N=[N+]=[N-]>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 10,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Cu]I",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "Cc1ccccc1",
+     "name_ko": "toluene",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "C[Al](C)C",
+     "name_ko": "트라이메틸알루미늄",
+     "kind": "루이스 산"
+    }
+   ],
+   "score_log_prob": -9.938,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O.C[Si](C)(C)N=[N+]=[N-]>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 11,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Cu]I",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "Cc1ccccc1",
+     "name_ko": "toluene",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCCC[Sn](=O)CCCC",
+     "name_ko": "다이뷰틸주석 산화물",
+     "kind": "촉매"
+    }
+   ],
+   "score_log_prob": -10.0057,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O.C[Si](C)(C)N=[N+]=[N-]>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 12,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Cu]I",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "Cc1ccccc1",
+     "name_ko": "toluene",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CCCC[Sn](=O)CCCC",
+     "name_ko": "다이뷰틸주석 산화물",
+     "kind": "촉매"
+    }
+   ],
+   "score_log_prob": -11.6105,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O.C[Si](C)(C)N=[N+]=[N-]>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 13,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Cu]I",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[Cs+].[F-]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -11.9861,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O.C[Si](C)(C)N=[N+]=[N-]>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 14,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Cu]I",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "Cc1ccccc1",
+     "name_ko": "toluene",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -12.162,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O.C[Si](C)(C)N=[N+]=[N-]>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 15,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Cu]I",
+     "name_ko": null,
+     "kind": null
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "Cc1ccccc1",
+     "name_ko": "toluene",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "[Na+].[OH-]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -12.5011,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.N#Cc1ccccc1-c1ccc(CN)cc1>>CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O",
+   "rank": 1,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[BH3-]C#N.[Na+]",
+     "name_ko": "사이아노수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -2.352,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.N#Cc1ccccc1-c1ccc(CN)cc1>>CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O",
+   "rank": 2,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[BH3-]C#N.[Na+]",
+     "name_ko": "사이아노수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -2.9994,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.N#Cc1ccccc1-c1ccc(CN)cc1>>CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O",
+   "rank": 3,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "[BH3-]C#N.[Na+]",
+     "name_ko": "사이아노수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -3.2753,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.N#Cc1ccccc1-c1ccc(CN)cc1>>CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O",
+   "rank": 4,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "[BH3-]C#N.[Na+]",
+     "name_ko": "사이아노수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -3.3065,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.N#Cc1ccccc1-c1ccc(CN)cc1>>CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O",
+   "rank": 5,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+]",
+     "name_ko": "트라이아세톡시수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -3.5986,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.N#Cc1ccccc1-c1ccc(CN)cc1>>CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O",
+   "rank": 6,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Pd]",
+     "name_ko": "팔라듐",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -3.966,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.N#Cc1ccccc1-c1ccc(CN)cc1>>CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O",
+   "rank": 7,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+]",
+     "name_ko": "트라이아세톡시수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -4.5022,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.N#Cc1ccccc1-c1ccc(CN)cc1>>CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O",
+   "rank": 8,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Pd]",
+     "name_ko": "팔라듐",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[H][H]",
+     "name_ko": "수소",
+     "kind": "기체 시약"
+    }
+   ],
+   "score_log_prob": -4.5233,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.N#Cc1ccccc1-c1ccc(CN)cc1>>CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O",
+   "rank": 9,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "[BH3-]C#N.[Na+]",
+     "name_ko": "사이아노수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -4.5882,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.N#Cc1ccccc1-c1ccc(CN)cc1>>CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O",
+   "rank": 10,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+]",
+     "name_ko": "트라이아세톡시수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -4.6658,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.N#Cc1ccccc1-c1ccc(CN)cc1>>CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O",
+   "rank": 11,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Pd]",
+     "name_ko": "팔라듐",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -5.4237,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.N#Cc1ccccc1-c1ccc(CN)cc1>>CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O",
+   "rank": 12,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Pd]",
+     "name_ko": "팔라듐",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[H][H]",
+     "name_ko": "수소",
+     "kind": "기체 시약"
+    }
+   ],
+   "score_log_prob": -6.0665,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.N#Cc1ccccc1-c1ccc(CN)cc1>>CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O",
+   "rank": 13,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Pd]",
+     "name_ko": "팔라듐",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -6.5081,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.N#Cc1ccccc1-c1ccc(CN)cc1>>CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O",
+   "rank": 14,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+]",
+     "name_ko": "트라이아세톡시수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -6.641,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.N#Cc1ccccc1-c1ccc(CN)cc1>>CC(C)C(NCc1ccc(-c2ccccc2C#N)cc1)C(=O)O",
+   "rank": 15,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Pd]",
+     "name_ko": "팔라듐",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -7.1801,
+   "candidate": "valsartan",
+   "route_rank": 0,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(Br)cc1)C(=O)O.OB(O)c1ccccc1-c1nn[nH]n1>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 1,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "C1COCCO1",
+     "name_ko": "1,4-다이옥세인",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -2.0493,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(Br)cc1)C(=O)O.OB(O)c1ccccc1-c1nn[nH]n1>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 2,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "C1COCCO1",
+     "name_ko": "1,4-다이옥세인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=C([O-])[O-].[Cs+].[Cs+]",
+     "name_ko": "탄산세슘",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -3.0729,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(Br)cc1)C(=O)O.OB(O)c1ccccc1-c1nn[nH]n1>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 3,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -3.4181,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(Br)cc1)C(=O)O.OB(O)c1ccccc1-c1nn[nH]n1>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 4,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "C1COCCO1",
+     "name_ko": "1,4-다이옥세인",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -3.6586,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(Br)cc1)C(=O)O.OB(O)c1ccccc1-c1nn[nH]n1>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 5,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "C1COCCO1",
+     "name_ko": "1,4-다이옥세인",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[Cs+].[Cs+]",
+     "name_ko": "탄산세슘",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -3.6977,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(Br)cc1)C(=O)O.OB(O)c1ccccc1-c1nn[nH]n1>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 6,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "COCCOC",
+     "name_ko": "1,2-다이메톡시에테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=C([O-])[O-].[Cs+].[Cs+]",
+     "name_ko": "탄산세슘",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -3.8228,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(Br)cc1)C(=O)O.OB(O)c1ccccc1-c1nn[nH]n1>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 7,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -4.0299,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(Br)cc1)C(=O)O.OB(O)c1ccccc1-c1nn[nH]n1>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 8,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -4.1063,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(Br)cc1)C(=O)O.OB(O)c1ccccc1-c1nn[nH]n1>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 9,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1COCCO1",
+     "name_ko": "1,4-다이옥세인",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -4.1203,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(Br)cc1)C(=O)O.OB(O)c1ccccc1-c1nn[nH]n1>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 10,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1COCCO1",
+     "name_ko": "1,4-다이옥세인",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -4.2185,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(Br)cc1)C(=O)O.OB(O)c1ccccc1-c1nn[nH]n1>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 11,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CN(C)C=O",
+     "name_ko": "N,N-dimethylformamide",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[Cs+].[Cs+]",
+     "name_ko": "탄산세슘",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -4.6042,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(Br)cc1)C(=O)O.OB(O)c1ccccc1-c1nn[nH]n1>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 12,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1COCCO1",
+     "name_ko": "1,4-다이옥세인",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[Cs+].[Cs+]",
+     "name_ko": "탄산세슘",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -4.8652,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(Br)cc1)C(=O)O.OB(O)c1ccccc1-c1nn[nH]n1>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 13,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -5.1628,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(Br)cc1)C(=O)O.OB(O)c1ccccc1-c1nn[nH]n1>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 14,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "COCCOC",
+     "name_ko": "1,2-다이메톡시에테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -5.3312,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(NCc1ccc(Br)cc1)C(=O)O.OB(O)c1ccccc1-c1nn[nH]n1>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 15,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "C1COCCO1",
+     "name_ko": "1,4-다이옥세인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=C([O-])[O-].[Cs+].[Cs+]",
+     "name_ko": "탄산세슘",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -5.3458,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.NCc1ccc(Br)cc1>>CC(C)C(NCc1ccc(Br)cc1)C(=O)O",
+   "rank": 1,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[BH3-]C#N.[Na+]",
+     "name_ko": "사이아노수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -2.3726,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.NCc1ccc(Br)cc1>>CC(C)C(NCc1ccc(Br)cc1)C(=O)O",
+   "rank": 2,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+]",
+     "name_ko": "트라이아세톡시수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -2.7229,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.NCc1ccc(Br)cc1>>CC(C)C(NCc1ccc(Br)cc1)C(=O)O",
+   "rank": 3,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "[BH3-]C#N.[Na+]",
+     "name_ko": "사이아노수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -2.9443,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.NCc1ccc(Br)cc1>>CC(C)C(NCc1ccc(Br)cc1)C(=O)O",
+   "rank": 4,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+]",
+     "name_ko": "트라이아세톡시수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -3.3433,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.NCc1ccc(Br)cc1>>CC(C)C(NCc1ccc(Br)cc1)C(=O)O",
+   "rank": 5,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[BH4-].[Na+]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -3.5421,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.NCc1ccc(Br)cc1>>CC(C)C(NCc1ccc(Br)cc1)C(=O)O",
+   "rank": 6,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[BH3-]C#N.[Na+]",
+     "name_ko": "사이아노수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -4.047,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.NCc1ccc(Br)cc1>>CC(C)C(NCc1ccc(Br)cc1)C(=O)O",
+   "rank": 7,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])O.[Na+]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -4.6909,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.NCc1ccc(Br)cc1>>CC(C)C(NCc1ccc(Br)cc1)C(=O)O",
+   "rank": 8,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+]",
+     "name_ko": "트라이아세톡시수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -4.6986,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.NCc1ccc(Br)cc1>>CC(C)C(NCc1ccc(Br)cc1)C(=O)O",
+   "rank": 9,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[BH3-]C#N.[Na+]",
+     "name_ko": "사이아노수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -4.8956,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.NCc1ccc(Br)cc1>>CC(C)C(NCc1ccc(Br)cc1)C(=O)O",
+   "rank": 10,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+]",
+     "name_ko": "트라이아세톡시수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -4.9351,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.NCc1ccc(Br)cc1>>CC(C)C(NCc1ccc(Br)cc1)C(=O)O",
+   "rank": 11,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+]",
+     "name_ko": "트라이아세톡시수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -5.9195,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.NCc1ccc(Br)cc1>>CC(C)C(NCc1ccc(Br)cc1)C(=O)O",
+   "rank": 12,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[BH3-]C#N.[Na+]",
+     "name_ko": "사이아노수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -6.232,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.NCc1ccc(Br)cc1>>CC(C)C(NCc1ccc(Br)cc1)C(=O)O",
+   "rank": 13,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[BH4-].[Na+]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -6.7613,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.NCc1ccc(Br)cc1>>CC(C)C(NCc1ccc(Br)cc1)C(=O)O",
+   "rank": 14,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[BH3-]C#N.[Na+]",
+     "name_ko": "사이아노수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -7.6005,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.NCc1ccc(Br)cc1>>CC(C)C(NCc1ccc(Br)cc1)C(=O)O",
+   "rank": 15,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+]",
+     "name_ko": "트라이아세톡시수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -7.879,
+   "candidate": "valsartan",
+   "route_rank": 1,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "Brc1ccccc1-c1nn[nH]n1.CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 1,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "C1COCCO1",
+     "name_ko": "1,4-다이옥세인",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -1.8437,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Brc1ccccc1-c1nn[nH]n1.CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 2,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "COCCOC",
+     "name_ko": "1,2-다이메톡시에테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -2.9779,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Brc1ccccc1-c1nn[nH]n1.CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 3,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "COCCOC",
+     "name_ko": "1,2-다이메톡시에테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -2.9864,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Brc1ccccc1-c1nn[nH]n1.CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 4,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "C1COCCO1",
+     "name_ko": "1,4-다이옥세인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -3.5287,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Brc1ccccc1-c1nn[nH]n1.CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 5,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1COCCO1",
+     "name_ko": "1,4-다이옥세인",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -3.6649,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Brc1ccccc1-c1nn[nH]n1.CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 6,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -3.8596,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Brc1ccccc1-c1nn[nH]n1.CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 7,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "C1COCCO1",
+     "name_ko": "1,4-다이옥세인",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -3.9237,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Brc1ccccc1-c1nn[nH]n1.CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 8,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "COCCOC",
+     "name_ko": "1,2-다이메톡시에테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -4.236,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Brc1ccccc1-c1nn[nH]n1.CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 9,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "C1COCCO1",
+     "name_ko": "1,4-다이옥세인",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[Na+].[Na+]",
+     "name_ko": "탄산나트륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -4.4877,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Brc1ccccc1-c1nn[nH]n1.CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 10,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "COCCOC",
+     "name_ko": "1,2-다이메톡시에테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[Na+].[Na+]",
+     "name_ko": "탄산나트륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -4.7525,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Brc1ccccc1-c1nn[nH]n1.CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 11,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1COCCO1",
+     "name_ko": "1,4-다이옥세인",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -5.2479,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Brc1ccccc1-c1nn[nH]n1.CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 12,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "COCCOC",
+     "name_ko": "1,2-다이메톡시에테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -5.352,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Brc1ccccc1-c1nn[nH]n1.CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 13,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "COCCOC",
+     "name_ko": "1,2-다이메톡시에테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "Cl",
+     "name_ko": "염화수소",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -5.5032,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Brc1ccccc1-c1nn[nH]n1.CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 14,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+     "name_ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC#N",
+     "name_ko": "acetonitrile",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "O=C([O-])[O-].[K+].[K+]",
+     "name_ko": "탄산칼륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -5.6398,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "Brc1ccccc1-c1nn[nH]n1.CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O>>CC(C)C(NCc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(=O)O",
+   "rank": 15,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "COCCOC",
+     "name_ko": "1,2-다이메톡시에테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "solvent2",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])[O-].[Na+].[Na+]",
+     "name_ko": "탄산나트륨",
+     "kind": "염기"
+    }
+   ],
+   "score_log_prob": -5.8738,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 3
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.CC1(C)OB(c2ccc(CN)cc2)OC1(C)C>>CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O",
+   "rank": 1,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+]",
+     "name_ko": "트라이아세톡시수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -1.6584,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.CC1(C)OB(c2ccc(CN)cc2)OC1(C)C>>CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O",
+   "rank": 2,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCCl",
+     "name_ko": "1,2-다이클로로에테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+]",
+     "name_ko": "트라이아세톡시수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -2.5101,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.CC1(C)OB(c2ccc(CN)cc2)OC1(C)C>>CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O",
+   "rank": 3,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+]",
+     "name_ko": "트라이아세톡시수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -2.7747,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.CC1(C)OB(c2ccc(CN)cc2)OC1(C)C>>CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O",
+   "rank": 4,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCCl",
+     "name_ko": "1,2-다이클로로에테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+]",
+     "name_ko": "트라이아세톡시수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -2.8311,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.CC1(C)OB(c2ccc(CN)cc2)OC1(C)C>>CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O",
+   "rank": 5,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+]",
+     "name_ko": "트라이아세톡시수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -3.4921,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.CC1(C)OB(c2ccc(CN)cc2)OC1(C)C>>CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O",
+   "rank": 6,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+]",
+     "name_ko": "트라이아세톡시수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -3.9485,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.CC1(C)OB(c2ccc(CN)cc2)OC1(C)C>>CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O",
+   "rank": 7,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Pd]",
+     "name_ko": "팔라듐",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -4.0484,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.CC1(C)OB(c2ccc(CN)cc2)OC1(C)C>>CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O",
+   "rank": 8,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Pd]",
+     "name_ko": "팔라듐",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -4.0776,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.CC1(C)OB(c2ccc(CN)cc2)OC1(C)C>>CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O",
+   "rank": 9,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCCl",
+     "name_ko": "1,2-다이클로로에테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])O.[Na+]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -4.6069,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.CC1(C)OB(c2ccc(CN)cc2)OC1(C)C>>CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O",
+   "rank": 10,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "ClCCl",
+     "name_ko": "다이클로로메테인",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O=C([O-])O.[Na+]",
+     "name_ko": null,
+     "kind": null
+    }
+   ],
+   "score_log_prob": -4.6613,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.CC1(C)OB(c2ccc(CN)cc2)OC1(C)C>>CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O",
+   "rank": 11,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Pd]",
+     "name_ko": "팔라듐",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCO",
+     "name_ko": "ethanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[H][H]",
+     "name_ko": "수소",
+     "kind": "기체 시약"
+    }
+   ],
+   "score_log_prob": -5.1396,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.CC1(C)OB(c2ccc(CN)cc2)OC1(C)C>>CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O",
+   "rank": 12,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Pd]",
+     "name_ko": "팔라듐",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "[H][H]",
+     "name_ko": "수소",
+     "kind": "기체 시약"
+    }
+   ],
+   "score_log_prob": -5.3064,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.CC1(C)OB(c2ccc(CN)cc2)OC1(C)C>>CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O",
+   "rank": 13,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Pd]",
+     "name_ko": "팔라듐",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CO",
+     "name_ko": "methanol",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "CC(=O)O",
+     "name_ko": "아세트산",
+     "kind": "산"
+    }
+   ],
+   "score_log_prob": -6.0904,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.CC1(C)OB(c2ccc(CN)cc2)OC1(C)C>>CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O",
+   "rank": 14,
+   "agents": [
+    {
+     "slot": "solvent1",
+     "smiles": "C1CCOC1",
+     "name_ko": "테트라하이드로퓨란",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent1",
+     "smiles": "O",
+     "name_ko": "물",
+     "kind": "용매"
+    },
+    {
+     "slot": "reagent2",
+     "smiles": "CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+]",
+     "name_ko": "트라이아세톡시수소화붕소나트륨",
+     "kind": "환원제"
+    }
+   ],
+   "score_log_prob": -6.1051,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 5
+  },
+  {
+   "reaction_smiles": "CC(C)C(=O)C(=O)O.CC1(C)OB(c2ccc(CN)cc2)OC1(C)C>>CC(C)C(NCc1ccc(B2OC(C)(C)C(C)(C)O2)cc1)C(=O)O",
+   "rank": 15,
+   "agents": [
+    {
+     "slot": "catalyst1",
+     "smiles": "[Pd]",
+     "name_ko": "팔라듐",
+     "kind": "촉매"
+    },
+    {
+     "slot": "solvent1",
+     "smiles": "CCOC(C)=O",
+     "name_ko": "아세트산에틸",
+     "kind": "용매"
+    }
+   ],
+   "score_log_prob": -6.3478,
+   "candidate": "valsartan",
+   "route_rank": 2,
+   "depth": 5
+  }
+ ],
+ "code_sha256": "3258631c720939b7dbc34a8aee917c8f8dce95a0fa734281b5186e5ab1d36d03"
+}

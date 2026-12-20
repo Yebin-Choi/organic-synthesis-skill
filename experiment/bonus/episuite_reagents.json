@@ -1,0 +1,1001 @@
+{
+ "model": "EPI Suite 4.11 물성 데이터베이스 (EPI_PHYS.DB, EXP_MBVP.DB)",
+ "stage": "bonus",
+ "created_at": "2026-12-19T16:27:30.839084+00:00",
+ "question": "출발물질과 시약과 용매가 반응 온도에서 고체로 남거나 끓어 날아가는가",
+ "rule": "반응 온도는 ASKCOS 1순위 조건. 끓는점 이상이면 끓어 날아감, 녹는점 미만이면 고체, 그 사이면 액체",
+ "n_targets": 36,
+ "n_found_in_epi_suite": 23,
+ "n_with_boiling_point": 20,
+ "n_boils_off": 1,
+ "n_solvents": 11,
+ "n_solvents_with_cas": 11,
+ "rows": [
+  {
+   "name_en": "Acetic anhydride",
+   "cas": "108-24-7",
+   "kind": "출발물질",
+   "used_by": [
+    "acetaminophen"
+   ],
+   "molecular_weight_rdkit": 102.09,
+   "found_in_epi_suite": true,
+   "melting_point_c": -73.0,
+   "boiling_point_c": 139.5,
+   "vapour_pressure_mmhg": 5.1,
+   "source": {
+    "EPI_PHYS": {
+     "NAME": "ACETIC ANHYDRIDE",
+     "VP_TYPE": "EXP",
+     "VP_REF": "LIDE,DR (1996)",
+     "VP_TEMP": "25",
+     "BP_PRESS": "",
+     "TYPE": "D1F-D1F-FDD"
+    },
+    "EXP_MBVP": {
+     "NAME": "ACETIC ANHYDRIDE",
+     "EXP_BPPR": "",
+     "EXP_VPTYPE": "EXP",
+     "EXP_VPREF": "LIDE,DR (1996)",
+     "EXP_VPTEMP": "25",
+     "TYPE": "D1F-D1F-FDD"
+    }
+   },
+   "reaction_temp_c": 43.65,
+   "반응 온도에서의 상태": "액체",
+   "state_reason": "녹는점 -73.0 도 이상, 끓는점 139.5 도 아래다",
+   "temp_taken_from": "acetaminophen 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "4-aminophenol",
+   "cas": "123-30-8",
+   "kind": "출발물질",
+   "used_by": [
+    "acetaminophen"
+   ],
+   "molecular_weight_rdkit": 109.13,
+   "found_in_epi_suite": true,
+   "melting_point_c": 187.5,
+   "boiling_point_c": 284.0,
+   "vapour_pressure_mmhg": 4e-05,
+   "source": {
+    "EPI_PHYS": {
+     "NAME": "PHENOL, 4-AMINO-",
+     "VP_TYPE": "EXT",
+     "VP_REF": "DUNN,SA (1954)",
+     "VP_TEMP": "25",
+     "BP_PRESS": "",
+     "TYPE": "Bz{E~~I}"
+    },
+    "EXP_MBVP": {
+     "NAME": "PHENOL, 4-AMINO-",
+     "EXP_BPPR": "",
+     "EXP_VPTYPE": "EXT",
+     "EXP_VPREF": "DUNN,SA (1954)",
+     "EXP_VPTEMP": "25",
+     "TYPE": "Bz{E~~I}"
+    }
+   },
+   "reaction_temp_c": 43.65,
+   "반응 온도에서의 상태": "고체",
+   "state_reason": "반응 온도 43.65 도가 녹는점 187.5 도보다 낮다",
+   "temp_taken_from": "acetaminophen 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "4,4,4-Trifluoro-1-(4-methylphenyl)butane-1,3-dione",
+   "cas": "720-94-5",
+   "kind": "출발물질",
+   "used_by": [
+    "celecoxib"
+   ],
+   "molecular_weight_rdkit": 230.18,
+   "found_in_epi_suite": false,
+   "why": "EPI Suite 물성 데이터베이스에 이 CAS 가 없다",
+   "reaction_temp_c": 26.7,
+   "반응 온도에서의 상태": "판단 못 함",
+   "state_reason": "EPI Suite 에 없어 녹는점과 끓는점을 모른다",
+   "temp_taken_from": "celecoxib 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "4-Hydrazinylbenzenesulfonamide",
+   "cas": "4392-54-5",
+   "kind": "출발물질",
+   "used_by": [
+    "celecoxib"
+   ],
+   "molecular_weight_rdkit": 187.22,
+   "found_in_epi_suite": false,
+   "why": "EPI Suite 물성 데이터베이스에 이 CAS 가 없다",
+   "reaction_temp_c": 31.75,
+   "반응 온도에서의 상태": "판단 못 함",
+   "state_reason": "EPI Suite 에 없어 녹는점과 끓는점을 모른다",
+   "temp_taken_from": "celecoxib 후보 3의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "4-(4-Methyl-1-piperazinylmethyl)benzoic Acid",
+   "cas": "106261-48-7",
+   "kind": "출발물질",
+   "used_by": [
+    "imatinib"
+   ],
+   "molecular_weight_rdkit": 234.3,
+   "found_in_epi_suite": false,
+   "why": "EPI Suite 물성 데이터베이스에 이 CAS 가 없다",
+   "reaction_temp_c": 7.82,
+   "반응 온도에서의 상태": "판단 못 함",
+   "state_reason": "EPI Suite 에 없어 녹는점과 끓는점을 모른다",
+   "temp_taken_from": "imatinib 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "2-(methylsulfonyl)-4-(pyridin-3-yl)pyrimidine",
+   "cas": "637354-25-7",
+   "kind": "출발물질",
+   "used_by": [
+    "imatinib"
+   ],
+   "molecular_weight_rdkit": 235.27,
+   "found_in_epi_suite": false,
+   "why": "EPI Suite 물성 데이터베이스에 이 CAS 가 없다",
+   "reaction_temp_c": 88.22,
+   "반응 온도에서의 상태": "판단 못 함",
+   "state_reason": "EPI Suite 에 없어 녹는점과 끓는점을 모른다",
+   "temp_taken_from": "imatinib 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "2,4-Diaminotoluene",
+   "cas": "95-80-7",
+   "kind": "출발물질",
+   "used_by": [
+    "imatinib"
+   ],
+   "molecular_weight_rdkit": 122.17,
+   "found_in_epi_suite": true,
+   "melting_point_c": 99.0,
+   "boiling_point_c": 292.0,
+   "vapour_pressure_mmhg": 0.00017,
+   "source": {
+    "EPI_PHYS": {
+     "NAME": "2,4-TOLUENEDIAMINE",
+     "VP_TYPE": "EXP",
+     "VP_REF": "DAUBERT,TE & DANNER,RP (1987)",
+     "VP_TEMP": "25",
+     "BP_PRESS": "",
+     "TYPE": "Bz{1I~I}"
+    },
+    "EXP_MBVP": {
+     "NAME": "2,4-TOLUENEDIAMINE",
+     "EXP_BPPR": "",
+     "EXP_VPTYPE": "EXP",
+     "EXP_VPREF": "DAUBERT,TE & DANNER,RP (1987)",
+     "EXP_VPTEMP": "25",
+     "TYPE": "Bz{1I~I}"
+    }
+   },
+   "reaction_temp_c": 88.22,
+   "반응 온도에서의 상태": "고체",
+   "state_reason": "반응 온도 88.22 도가 녹는점 99.0 도보다 낮다",
+   "temp_taken_from": "imatinib 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "2-(Methylsulfonyl)ethanamine",
+   "cas": "49773-20-8",
+   "kind": "출발물질",
+   "used_by": [
+    "lapatinib"
+   ],
+   "molecular_weight_rdkit": 123.18,
+   "found_in_epi_suite": false,
+   "why": "EPI Suite 물성 데이터베이스에 이 CAS 가 없다",
+   "reaction_temp_c": 17.28,
+   "반응 온도에서의 상태": "판단 못 함",
+   "state_reason": "EPI Suite 에 없어 녹는점과 끓는점을 모른다",
+   "temp_taken_from": "lapatinib 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "3-Fluorobenzyl bromide",
+   "cas": "456-41-7",
+   "kind": "출발물질",
+   "used_by": [
+    "lapatinib"
+   ],
+   "molecular_weight_rdkit": 189.03,
+   "found_in_epi_suite": false,
+   "why": "EPI Suite 물성 데이터베이스에 이 CAS 가 없다",
+   "reaction_temp_c": 36.32,
+   "반응 온도에서의 상태": "판단 못 함",
+   "state_reason": "EPI Suite 에 없어 녹는점과 끓는점을 모른다",
+   "temp_taken_from": "lapatinib 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "4-Amino-2-chlorophenol",
+   "cas": "3964-52-1",
+   "kind": "출발물질",
+   "used_by": [
+    "lapatinib"
+   ],
+   "molecular_weight_rdkit": 143.57,
+   "found_in_epi_suite": false,
+   "why": "EPI Suite 물성 데이터베이스에 이 CAS 가 없다",
+   "reaction_temp_c": 29.0,
+   "반응 온도에서의 상태": "판단 못 함",
+   "state_reason": "EPI Suite 에 없어 녹는점과 끓는점을 모른다",
+   "temp_taken_from": "lapatinib 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "5-(4-oxo-3H-quinazolin-6-yl)furan-2-carbaldehyde",
+   "cas": "1334953-71-7",
+   "kind": "출발물질",
+   "used_by": [
+    "lapatinib"
+   ],
+   "molecular_weight_rdkit": 240.22,
+   "found_in_epi_suite": false,
+   "why": "EPI Suite 물성 데이터베이스에 이 CAS 가 없다",
+   "reaction_temp_c": 29.0,
+   "반응 온도에서의 상태": "판단 못 함",
+   "state_reason": "EPI Suite 에 없어 녹는점과 끓는점을 모른다",
+   "temp_taken_from": "lapatinib 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "3-Methyl-2-oxobutanoic acid",
+   "cas": "759-05-7",
+   "kind": "출발물질",
+   "used_by": [
+    "valsartan"
+   ],
+   "molecular_weight_rdkit": 116.12,
+   "found_in_epi_suite": true,
+   "melting_point_c": 31.5,
+   "boiling_point_c": 170.5,
+   "vapour_pressure_mmhg": 1.21,
+   "source": {
+    "EPI_PHYS": {
+     "NAME": "Butanoic acid, 3-methyl-2-oxo-",
+     "VP_TYPE": "EST",
+     "VP_REF": "NEELY,WB & BLAU,GE (1985)",
+     "VP_TEMP": "25",
+     "BP_PRESS": "",
+     "TYPE": "311D-D3D-DDE"
+    },
+    "EXP_MBVP": {
+     "NAME": "Butanoic acid, 3-methyl-2-oxo-",
+     "EXP_BPPR": "",
+     "EXP_VPTYPE": "EST",
+     "EXP_VPREF": "",
+     "EXP_VPTEMP": "25",
+     "TYPE": "311D-D3D-DDE"
+    }
+   },
+   "reaction_temp_c": 35.8,
+   "반응 온도에서의 상태": "액체",
+   "state_reason": "녹는점 31.5 도 이상, 끓는점 170.5 도 아래다",
+   "temp_taken_from": "valsartan 후보 2의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "Valeryl chloride",
+   "cas": "638-29-9",
+   "kind": "출발물질",
+   "used_by": [
+    "valsartan"
+   ],
+   "molecular_weight_rdkit": 120.58,
+   "found_in_epi_suite": true,
+   "melting_point_c": -110.0,
+   "boiling_point_c": 109.0,
+   "vapour_pressure_mmhg": 29.8,
+   "source": {
+    "EPI_PHYS": {
+     "NAME": "Pentanoyl chloride",
+     "VP_TYPE": "EST",
+     "VP_REF": "NEELY,WB & BLAU,GE (1985)",
+     "VP_TEMP": "25",
+     "BP_PRESS": "",
+     "TYPE": "212-222-22D-D2l"
+    },
+    "EXP_MBVP": {
+     "NAME": "Pentanoyl chloride",
+     "EXP_BPPR": "",
+     "EXP_VPTYPE": "EST",
+     "EXP_VPREF": "",
+     "EXP_VPTEMP": "25",
+     "TYPE": "212-222-22D-D2l"
+    }
+   },
+   "reaction_temp_c": 9.61,
+   "반응 온도에서의 상태": "액체",
+   "state_reason": "녹는점 -110.0 도 이상, 끓는점 109.0 도 아래다",
+   "temp_taken_from": "valsartan 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "azidotrimethylsilane",
+   "cas": "4648-54-8",
+   "kind": "출발물질",
+   "used_by": [
+    "valsartan"
+   ],
+   "molecular_weight_rdkit": 115.21,
+   "found_in_epi_suite": false,
+   "why": "EPI Suite 물성 데이터베이스에 이 CAS 가 없다",
+   "reaction_temp_c": 138.53,
+   "반응 온도에서의 상태": "판단 못 함",
+   "state_reason": "EPI Suite 에 없어 녹는점과 끓는점을 모른다",
+   "temp_taken_from": "valsartan 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "4'-(Aminomethyl)biphenyl-2-carbonitrile",
+   "cas": "133690-92-3",
+   "kind": "출발물질",
+   "used_by": [
+    "valsartan"
+   ],
+   "molecular_weight_rdkit": 208.26,
+   "found_in_epi_suite": false,
+   "why": "EPI Suite 물성 데이터베이스에 이 CAS 가 없다",
+   "reaction_temp_c": 33.95,
+   "반응 온도에서의 상태": "판단 못 함",
+   "state_reason": "EPI Suite 에 없어 녹는점과 끓는점을 모른다",
+   "temp_taken_from": "valsartan 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "N,N-diisopropylethylamine",
+   "cas": "7087-68-5",
+   "kind": "시약",
+   "used_by": [
+    "imatinib"
+   ],
+   "molecular_weight_rdkit": 129.25,
+   "found_in_epi_suite": true,
+   "melting_point_c": null,
+   "boiling_point_c": 126.5,
+   "vapour_pressure_mmhg": 11.7,
+   "source": {
+    "EPI_PHYS": {
+     "NAME": "2-Propanamine, N-ethyl-N-(1-methylethyl)-",
+     "VP_TYPE": "EST",
+     "VP_REF": "NEELY,WB & BLAU,GE (1985)",
+     "VP_TEMP": "25",
+     "BP_PRESS": "",
+     "TYPE": "21K-311K-311K-K233"
+    },
+    "EXP_MBVP": {
+     "NAME": "2-Propanamine, N-ethyl-N-(1-methylethyl)-",
+     "EXP_BPPR": "",
+     "EXP_VPTYPE": "EST",
+     "EXP_VPREF": "",
+     "EXP_VPTEMP": "25",
+     "TYPE": "21K-311K-311K-K233"
+    }
+   },
+   "reaction_temp_c": 7.82,
+   "반응 온도에서의 상태": "판단 못 함",
+   "state_reason": "녹는점이 데이터베이스에 없다",
+   "temp_taken_from": "imatinib 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "benzotriazol-1-yloxytris(dimethylamino)phosphonium hexafluorophosphate",
+   "cas": "56602-33-6",
+   "kind": "시약",
+   "used_by": [
+    "imatinib"
+   ],
+   "molecular_weight_rdkit": 442.28,
+   "found_in_epi_suite": false,
+   "why": "EPI Suite 물성 데이터베이스에 이 CAS 가 없다",
+   "reaction_temp_c": 7.82,
+   "반응 온도에서의 상태": "판단 못 함",
+   "state_reason": "EPI Suite 에 없어 녹는점과 끓는점을 모른다",
+   "temp_taken_from": "imatinib 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "sodium carbonate",
+   "cas": "497-19-8",
+   "kind": "시약",
+   "used_by": [
+    "lapatinib",
+    "valsartan"
+   ],
+   "molecular_weight_rdkit": 105.99,
+   "found_in_epi_suite": true,
+   "melting_point_c": 851.0,
+   "boiling_point_c": null,
+   "vapour_pressure_mmhg": 9.92e-17,
+   "source": {
+    "EPI_PHYS": {
+     "NAME": "Sodium Carbonate",
+     "VP_TYPE": "EST",
+     "VP_REF": "NEELY,WB & BLAU,GE (1985)",
+     "VP_TEMP": "25",
+     "BP_PRESS": "",
+     "TYPE": "DFF-FDm-FDm-mF-mF"
+    },
+    "EXP_MBVP": {
+     "NAME": "Sodium Carbonate",
+     "EXP_BPPR": "",
+     "EXP_VPTYPE": "EST",
+     "EXP_VPREF": "",
+     "EXP_VPTEMP": "25",
+     "TYPE": "DFF-FDm-FDm-mF-mF"
+    }
+   },
+   "reaction_temp_c": 87.9,
+   "반응 온도에서의 상태": "고체",
+   "state_reason": "반응 온도 87.9 도가 녹는점 851.0 도보다 낮다",
+   "temp_taken_from": "valsartan 후보 2의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "sodium triacetoxyborohydride",
+   "cas": "56553-60-7",
+   "kind": "시약",
+   "used_by": [
+    "lapatinib"
+   ],
+   "molecular_weight_rdkit": 211.94,
+   "found_in_epi_suite": false,
+   "why": "EPI Suite 물성 데이터베이스에 이 CAS 가 없다",
+   "reaction_temp_c": 17.28,
+   "반응 온도에서의 상태": "판단 못 함",
+   "state_reason": "EPI Suite 에 없어 녹는점과 끓는점을 모른다",
+   "temp_taken_from": "lapatinib 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "potassium carbonate",
+   "cas": "584-08-7",
+   "kind": "시약",
+   "used_by": [
+    "lapatinib"
+   ],
+   "molecular_weight_rdkit": 138.2,
+   "found_in_epi_suite": true,
+   "melting_point_c": 891.0,
+   "boiling_point_c": null,
+   "vapour_pressure_mmhg": 2.44e-17,
+   "source": {
+    "EPI_PHYS": {
+     "NAME": "Potassium Carbonate",
+     "VP_TYPE": "EST",
+     "VP_REF": "NEELY,WB & BLAU,GE (1985)",
+     "VP_TEMP": "25",
+     "BP_PRESS": "",
+     "TYPE": "DFF-FDk-FDk-kF-kF"
+    },
+    "EXP_MBVP": {
+     "NAME": "Potassium Carbonate",
+     "EXP_BPPR": "",
+     "EXP_VPTYPE": "EST",
+     "EXP_VPREF": "",
+     "EXP_VPTEMP": "25",
+     "TYPE": "DFF-FDk-FDk-kF-kF"
+    }
+   },
+   "reaction_temp_c": 36.32,
+   "반응 온도에서의 상태": "고체",
+   "state_reason": "반응 온도 36.32 도가 녹는점 891.0 도보다 낮다",
+   "temp_taken_from": "lapatinib 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "triethylamine",
+   "cas": "121-44-8",
+   "kind": "시약",
+   "used_by": [
+    "lapatinib"
+   ],
+   "molecular_weight_rdkit": 101.19,
+   "found_in_epi_suite": true,
+   "melting_point_c": -114.7,
+   "boiling_point_c": 89.3,
+   "vapour_pressure_mmhg": 57.1,
+   "source": {
+    "EPI_PHYS": {
+     "NAME": "TRIETHYLAMINE",
+     "VP_TYPE": "EXP",
+     "VP_REF": "RIDDICK,JA ET AL. (1986)",
+     "VP_TEMP": "25",
+     "BP_PRESS": "",
+     "TYPE": "21K-21K-21K-K222"
+    },
+    "EXP_MBVP": {
+     "NAME": "TRIETHYLAMINE",
+     "EXP_BPPR": "",
+     "EXP_VPTYPE": "EXP",
+     "EXP_VPREF": "RIDDICK,JA ET AL. (1986)",
+     "EXP_VPTEMP": "25",
+     "TYPE": "21K-21K-21K-K222"
+    }
+   },
+   "reaction_temp_c": 29.0,
+   "반응 온도에서의 상태": "액체",
+   "state_reason": "녹는점 -114.7 도 이상, 끓는점 89.3 도 아래다",
+   "temp_taken_from": "lapatinib 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "phosphoryl chloride",
+   "cas": "10025-87-3",
+   "kind": "시약",
+   "used_by": [
+    "lapatinib"
+   ],
+   "molecular_weight_rdkit": 153.33,
+   "found_in_epi_suite": true,
+   "melting_point_c": 1.25,
+   "boiling_point_c": 105.8,
+   "vapour_pressure_mmhg": 40.0,
+   "source": {
+    "EPI_PHYS": {
+     "NAME": "Phosphorus oxychloride",
+     "VP_TYPE": "EXP",
+     "VP_REF": "SAX'S (2000)",
+     "VP_TEMP": "27",
+     "BP_PRESS": "",
+     "TYPE": "Wlllt"
+    },
+    "EXP_MBVP": null
+   },
+   "reaction_temp_c": 29.0,
+   "반응 온도에서의 상태": "액체",
+   "state_reason": "녹는점 1.25 도 이상, 끓는점 105.8 도 아래다",
+   "temp_taken_from": "lapatinib 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "sodium cyanoborohydride",
+   "cas": "25895-60-7",
+   "kind": "시약",
+   "used_by": [
+    "valsartan"
+   ],
+   "molecular_weight_rdkit": 62.84,
+   "found_in_epi_suite": false,
+   "why": "EPI Suite 물성 데이터베이스에 이 CAS 가 없다",
+   "reaction_temp_c": 33.95,
+   "반응 온도에서의 상태": "판단 못 함",
+   "state_reason": "EPI Suite 에 없어 녹는점과 끓는점을 모른다",
+   "temp_taken_from": "valsartan 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "acetic acid",
+   "cas": "64-19-7",
+   "kind": "시약",
+   "used_by": [
+    "valsartan"
+   ],
+   "molecular_weight_rdkit": 60.05,
+   "found_in_epi_suite": true,
+   "melting_point_c": 16.6,
+   "boiling_point_c": 117.9,
+   "vapour_pressure_mmhg": 15.7,
+   "source": {
+    "EPI_PHYS": {
+     "NAME": "ACETIC ACID",
+     "VP_TYPE": "EXP",
+     "VP_REF": "DAUBERT,TE & DANNER,RP (1985)",
+     "VP_TEMP": "25",
+     "BP_PRESS": "",
+     "TYPE": "D1E"
+    },
+    "EXP_MBVP": {
+     "NAME": "ACETIC ACID",
+     "EXP_BPPR": "",
+     "EXP_VPTYPE": "EXP",
+     "EXP_VPREF": "DAUBERT,TE & DANNER,RP (1985)",
+     "EXP_VPTEMP": "25",
+     "TYPE": "D1E"
+    }
+   },
+   "reaction_temp_c": 33.95,
+   "반응 온도에서의 상태": "액체",
+   "state_reason": "녹는점 16.6 도 이상, 끓는점 117.9 도 아래다",
+   "temp_taken_from": "valsartan 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "dibutyltin oxide",
+   "cas": "818-08-6",
+   "kind": "시약",
+   "used_by": [
+    "valsartan"
+   ],
+   "molecular_weight_rdkit": 248.94,
+   "found_in_epi_suite": true,
+   "melting_point_c": null,
+   "boiling_point_c": null,
+   "vapour_pressure_mmhg": 1.68,
+   "source": {
+    "EPI_PHYS": {
+     "NAME": "Dibutyltin oxide",
+     "VP_TYPE": "EST",
+     "VP_REF": "NEELY,WB & BLAU,GE (1985)",
+     "VP_TEMP": "25",
+     "BP_PRESS": "",
+     "TYPE": "212-212-222-222-22T-22T-T22t"
+    },
+    "EXP_MBVP": null
+   },
+   "reaction_temp_c": 138.53,
+   "반응 온도에서의 상태": "판단 못 함",
+   "state_reason": "녹는점이 데이터베이스에 없다",
+   "temp_taken_from": "valsartan 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "water",
+   "cas": "7732-18-5",
+   "kind": "용매",
+   "used_by": [
+    "acetaminophen",
+    "valsartan"
+   ],
+   "molecular_weight_rdkit": 18.02,
+   "found_in_epi_suite": true,
+   "melting_point_c": 0.0,
+   "boiling_point_c": 100.0,
+   "vapour_pressure_mmhg": 23.8,
+   "source": {
+    "EPI_PHYS": {
+     "NAME": "WATER",
+     "VP_TYPE": "EXP",
+     "VP_REF": "DAUBERT,TE & DANNER,RP (1989)",
+     "VP_TEMP": "25",
+     "BP_PRESS": "",
+     "TYPE": "K"
+    },
+    "EXP_MBVP": null
+   },
+   "reaction_temp_c": 43.65,
+   "반응 온도에서의 상태": "액체",
+   "state_reason": "녹는점 0.0 도 이상, 끓는점 100.0 도 아래다",
+   "temp_taken_from": "acetaminophen 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "methanol",
+   "cas": "67-56-1",
+   "kind": "용매",
+   "used_by": [
+    "acetaminophen",
+    "valsartan"
+   ],
+   "molecular_weight_rdkit": 32.04,
+   "found_in_epi_suite": true,
+   "melting_point_c": -97.6,
+   "boiling_point_c": 64.7,
+   "vapour_pressure_mmhg": 127.0,
+   "source": {
+    "EPI_PHYS": {
+     "NAME": "METHANOL",
+     "VP_TYPE": "EXP",
+     "VP_REF": "BOUBLIK,T ET AL. (1984)",
+     "VP_TEMP": "25",
+     "BP_PRESS": "",
+     "TYPE": "1E-E1"
+    },
+    "EXP_MBVP": {
+     "NAME": "METHANOL",
+     "EXP_BPPR": "",
+     "EXP_VPTYPE": "EXP",
+     "EXP_VPREF": "BOUBLIK,T ET AL. (1984)",
+     "EXP_VPTEMP": "25",
+     "TYPE": "1E-E1"
+    }
+   },
+   "reaction_temp_c": 35.8,
+   "반응 온도에서의 상태": "액체",
+   "state_reason": "녹는점 -97.6 도 이상, 끓는점 64.7 도 아래다",
+   "temp_taken_from": "valsartan 후보 2의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "dichloromethane",
+   "cas": "75-09-2",
+   "kind": "용매",
+   "used_by": [
+    "acetaminophen",
+    "imatinib",
+    "valsartan"
+   ],
+   "molecular_weight_rdkit": 84.93,
+   "found_in_epi_suite": true,
+   "melting_point_c": -95.1,
+   "boiling_point_c": 40.0,
+   "vapour_pressure_mmhg": 435.0,
+   "source": {
+    "EPI_PHYS": {
+     "NAME": "DICHLOROMETHANE",
+     "VP_TYPE": "EXP",
+     "VP_REF": "BOUBLIK,T ET AL. (1984)",
+     "VP_TEMP": "25",
+     "BP_PRESS": "",
+     "TYPE": "2ll"
+    },
+    "EXP_MBVP": {
+     "NAME": "DICHLOROMETHANE",
+     "EXP_BPPR": "",
+     "EXP_VPTYPE": "EXP",
+     "EXP_VPREF": "BOUBLIK,T ET AL. (1984)",
+     "EXP_VPTEMP": "25",
+     "TYPE": "2ll"
+    }
+   },
+   "reaction_temp_c": 37.34,
+   "반응 온도에서의 상태": "액체",
+   "state_reason": "녹는점 -95.1 도 이상, 끓는점 40.0 도 아래다",
+   "temp_taken_from": "imatinib 후보 2의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "ethanol",
+   "cas": "64-17-5",
+   "kind": "용매",
+   "used_by": [
+    "celecoxib"
+   ],
+   "molecular_weight_rdkit": 46.07,
+   "found_in_epi_suite": true,
+   "melting_point_c": -114.1,
+   "boiling_point_c": 78.2,
+   "vapour_pressure_mmhg": 59.3,
+   "source": {
+    "EPI_PHYS": {
+     "NAME": "ETHANOL",
+     "VP_TYPE": "EXP",
+     "VP_REF": "DAUBERT,TE & DANNER,RP (1985)",
+     "VP_TEMP": "25",
+     "BP_PRESS": "",
+     "TYPE": "21E"
+    },
+    "EXP_MBVP": {
+     "NAME": "ETHANOL",
+     "EXP_BPPR": "",
+     "EXP_VPTYPE": "EXP",
+     "EXP_VPREF": "DAUBERT,TE & DANNER,RP (1985)",
+     "EXP_VPTEMP": "25",
+     "TYPE": "21E"
+    }
+   },
+   "reaction_temp_c": 26.7,
+   "반응 온도에서의 상태": "액체",
+   "state_reason": "녹는점 -114.1 도 이상, 끓는점 78.2 도 아래다",
+   "temp_taken_from": "celecoxib 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "acetic acid",
+   "cas": "64-19-7",
+   "kind": "용매",
+   "used_by": [
+    "celecoxib"
+   ],
+   "molecular_weight_rdkit": 60.05,
+   "found_in_epi_suite": true,
+   "melting_point_c": 16.6,
+   "boiling_point_c": 117.9,
+   "vapour_pressure_mmhg": 15.7,
+   "source": {
+    "EPI_PHYS": {
+     "NAME": "ACETIC ACID",
+     "VP_TYPE": "EXP",
+     "VP_REF": "DAUBERT,TE & DANNER,RP (1985)",
+     "VP_TEMP": "25",
+     "BP_PRESS": "",
+     "TYPE": "D1E"
+    },
+    "EXP_MBVP": {
+     "NAME": "ACETIC ACID",
+     "EXP_BPPR": "",
+     "EXP_VPTYPE": "EXP",
+     "EXP_VPREF": "DAUBERT,TE & DANNER,RP (1985)",
+     "EXP_VPTEMP": "25",
+     "TYPE": "D1E"
+    }
+   },
+   "reaction_temp_c": 31.75,
+   "반응 온도에서의 상태": "액체",
+   "state_reason": "녹는점 16.6 도 이상, 끓는점 117.9 도 아래다",
+   "temp_taken_from": "celecoxib 후보 3의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "N,N-dimethylformamide",
+   "cas": "68-12-2",
+   "kind": "용매",
+   "used_by": [
+    "imatinib",
+    "lapatinib"
+   ],
+   "molecular_weight_rdkit": 73.09,
+   "found_in_epi_suite": true,
+   "melting_point_c": -60.4,
+   "boiling_point_c": 153.0,
+   "vapour_pressure_mmhg": 3.87,
+   "source": {
+    "EPI_PHYS": {
+     "NAME": "N,N'-DIMETHYLFORMAMIDE",
+     "VP_TYPE": "EXP",
+     "VP_REF": "DAUBERT,TE & DANNER,RP (1985)",
+     "VP_TEMP": "25",
+     "BP_PRESS": "",
+     "TYPE": "K11C"
+    },
+    "EXP_MBVP": {
+     "NAME": "N,N'-DIMETHYLFORMAMIDE",
+     "EXP_BPPR": "",
+     "EXP_VPTYPE": "EXP",
+     "EXP_VPREF": "DAUBERT,TE & DANNER,RP (1985)",
+     "EXP_VPTEMP": "25",
+     "TYPE": "K11C"
+    }
+   },
+   "reaction_temp_c": 7.82,
+   "반응 온도에서의 상태": "액체",
+   "state_reason": "녹는점 -60.4 도 이상, 끓는점 153.0 도 아래다",
+   "temp_taken_from": "imatinib 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "dimethyl sulfoxide",
+   "cas": "67-68-5",
+   "kind": "용매",
+   "used_by": [
+    "imatinib"
+   ],
+   "molecular_weight_rdkit": 78.14,
+   "found_in_epi_suite": true,
+   "melting_point_c": 18.5,
+   "boiling_point_c": 189.0,
+   "vapour_pressure_mmhg": 0.61,
+   "source": {
+    "EPI_PHYS": {
+     "NAME": "DIMETHYL SULFOXIDE",
+     "VP_TYPE": "EXP",
+     "VP_REF": "DAUBERT,TE & DANNER,RP (1989)",
+     "VP_TEMP": "25",
+     "BP_PRESS": "",
+     "TYPE": "S11t"
+    },
+    "EXP_MBVP": {
+     "NAME": "DIMETHYL SULFOXIDE",
+     "EXP_BPPR": "",
+     "EXP_VPTYPE": "EXP",
+     "EXP_VPREF": "DAUBERT,TE & DANNER,RP (1989)",
+     "EXP_VPTEMP": "25",
+     "TYPE": "S11t"
+    }
+   },
+   "reaction_temp_c": 88.22,
+   "반응 온도에서의 상태": "액체",
+   "state_reason": "녹는점 18.5 도 이상, 끓는점 189.0 도 아래다",
+   "temp_taken_from": "imatinib 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "pyridine",
+   "cas": "110-86-1",
+   "kind": "용매",
+   "used_by": [
+    "imatinib",
+    "valsartan"
+   ],
+   "molecular_weight_rdkit": 79.1,
+   "found_in_epi_suite": true,
+   "melting_point_c": -41.6,
+   "boiling_point_c": 115.2,
+   "vapour_pressure_mmhg": 20.8,
+   "source": {
+    "EPI_PHYS": {
+     "NAME": "PYRIDINE",
+     "VP_TYPE": "EXP",
+     "VP_REF": "DAUBERT,TE & DANNER,RP (1989)",
+     "VP_TEMP": "25",
+     "BP_PRESS": "",
+     "TYPE": "Py{#}"
+    },
+    "EXP_MBVP": {
+     "NAME": "PYRIDINE",
+     "EXP_BPPR": "",
+     "EXP_VPTYPE": "EXP",
+     "EXP_VPREF": "DAUBERT,TE & DANNER,RP (1989)",
+     "EXP_VPTEMP": "25",
+     "TYPE": "Py{#}"
+    }
+   },
+   "reaction_temp_c": 9.61,
+   "반응 온도에서의 상태": "액체",
+   "state_reason": "녹는점 -41.6 도 이상, 끓는점 115.2 도 아래다",
+   "temp_taken_from": "valsartan 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "tetrahydrofuran",
+   "cas": "109-99-9",
+   "kind": "용매",
+   "used_by": [
+    "lapatinib"
+   ],
+   "molecular_weight_rdkit": 72.11,
+   "found_in_epi_suite": true,
+   "melting_point_c": -108.44,
+   "boiling_point_c": 65.0,
+   "vapour_pressure_mmhg": 162.0,
+   "source": {
+    "EPI_PHYS": {
+     "NAME": "TETRAHYDROFURAN",
+     "VP_TYPE": "EXP",
+     "VP_REF": "DAUBERT,TE & DANNER,RP (1989)",
+     "VP_TEMP": "25",
+     "BP_PRESS": "",
+     "TYPE": "222R-222R-22FR-22FR-F22R"
+    },
+    "EXP_MBVP": {
+     "NAME": "TETRAHYDROFURAN",
+     "EXP_BPPR": "",
+     "EXP_VPTYPE": "EXP",
+     "EXP_VPREF": "DAUBERT,TE & DANNER,RP (1989)",
+     "EXP_VPTEMP": "25",
+     "TYPE": "222R-222R-22FR-22FR-F22R"
+    }
+   },
+   "reaction_temp_c": 32.27,
+   "반응 온도에서의 상태": "액체",
+   "state_reason": "녹는점 -108.44 도 이상, 끓는점 65.0 도 아래다",
+   "temp_taken_from": "lapatinib 후보 3의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "toluene",
+   "cas": "108-88-3",
+   "kind": "용매",
+   "used_by": [
+    "valsartan"
+   ],
+   "molecular_weight_rdkit": 92.14,
+   "found_in_epi_suite": true,
+   "melting_point_c": -94.9,
+   "boiling_point_c": 110.6,
+   "vapour_pressure_mmhg": 28.4,
+   "source": {
+    "EPI_PHYS": {
+     "NAME": "TOLUENE",
+     "VP_TYPE": "EXP",
+     "VP_REF": "DAUBERT,TE & DANNER,RP (1985)",
+     "VP_TEMP": "25",
+     "BP_PRESS": "",
+     "TYPE": "Bz{1}"
+    },
+    "EXP_MBVP": {
+     "NAME": "TOLUENE",
+     "EXP_BPPR": "",
+     "EXP_VPTYPE": "EXP",
+     "EXP_VPREF": "DAUBERT,TE & DANNER,RP (1985)",
+     "EXP_VPTEMP": "25",
+     "TYPE": "Bz{1}"
+    }
+   },
+   "reaction_temp_c": 138.53,
+   "반응 온도에서의 상태": "끓어 날아감",
+   "state_reason": "반응 온도 138.53 도가 끓는점 110.6 도 이상이다",
+   "temp_taken_from": "valsartan 후보 1의 ASKCOS 1순위 조건"
+  },
+  {
+   "name_en": "1,4-dioxane",
+   "cas": "123-91-1",
+   "kind": "용매",
+   "used_by": [
+    "valsartan"
+   ],
+   "molecular_weight_rdkit": 88.11,
+   "found_in_epi_suite": true,
+   "melting_point_c": 11.8,
+   "boiling_point_c": 101.5,
+   "vapour_pressure_mmhg": 38.1,
+   "source": {
+    "EPI_PHYS": {
+     "NAME": "1,4-DIOXANE",
+     "VP_TYPE": "EXP",
+     "VP_REF": "DAUBERT,TE & DANNER,RP (1985)",
+     "VP_TEMP": "25",
+     "BP_PRESS": "",
+     "TYPE": "22FR-22FR-22FR-22FR-F22R-F22R"
+    },
+    "EXP_MBVP": {
+     "NAME": "1,4-DIOXANE",
+     "EXP_BPPR": "",
+     "EXP_VPTYPE": "EXP",
+     "EXP_VPREF": "DAUBERT,TE & DANNER,RP (1985)",
+     "EXP_VPTEMP": "25",
+     "TYPE": "22FR-22FR-22FR-22FR-F22R-F22R"
+    }
+   },
+   "reaction_temp_c": 87.9,
+   "반응 온도에서의 상태": "액체",
+   "state_reason": "녹는점 11.8 도 이상, 끓는점 101.5 도 아래다",
+   "temp_taken_from": "valsartan 후보 2의 ASKCOS 1순위 조건"
+  }
+ ]
+}

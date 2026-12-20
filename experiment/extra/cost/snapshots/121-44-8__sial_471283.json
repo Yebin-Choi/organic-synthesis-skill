@@ -1,0 +1,14 @@
+{
+ "cas": "121-44-8",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "sial/471283",
+ "url": "https://www.sigmaaldrich.com/KR/ko/product/sial/471283",
+ "found": true,
+ "fetched_at": "2026-12-15T06:54:39+00:00",
+ "method": "browser_capture",
+ "note": "",
+ "raw_sha256": "697d279845ab37a0be51e3d0bf5bec12759f5a3a0164876db0c7e468af2e2634",
+ "raw_chars": 627,
+ "raw_text": "사이즈/SKU\t재고 정보\t가격 (VAT 별도)\n\n100 mL\n471283-100ML\t\n\n오늘 배송 가능재고 수량 조회Seoul Warehouse South Korea\n\n\t\n₩35,525\n\n500 mL\n471283-500ML\t\n\n오늘 배송 가능재고 수량 조회Seoul Warehouse South Korea\n\n\t\n₩154,889\n\n4 x 100 mL\n471283-4X100ML\t\n\n오늘 배송 가능재고 수량 조회Seoul Warehouse South Korea\n\n\t\n₩176,813\n\n2 L\n471283-2L\t\n\n오늘 배송 가능재고 수량 조회Seoul Warehouse South Korea\n\n\t\n₩553,886\n\n2.5 L\n471283-2.5L\t\n\n예상 입고일2027년 1월 04일재고 수량 조회Seoul Warehouse South Korea\n\n\t\n₩679,035\n\n4 L\n471283-4L\t\n\n예상 입고일2027년 8월 20일재고 수량 조회Seoul Warehouse South Korea\n\n\t\n₩1,042,304\n\n4 x 4 L\n471283-4X4L\t\n\n예상 입고일2027년 6월 11일재고 수량 조회Seoul Warehouse South Korea\n\n\t\n₩1,145,326\n제품정보 (DICE 배송 시 비용 별도)\n",
+ "snapshot_file": "extra/cost/snapshots/121-44-8__sial_471283.json"
+}

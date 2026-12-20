@@ -1,0 +1,14 @@
+{
+ "cas": "155884-01-8",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "sial/715395",
+ "url": "https://www.sigmaaldrich.com/KR/ko/search/155884-01-8?type=cas_number",
+ "found": true,
+ "fetched_at": "2026-12-16T05:53:56+00:00",
+ "method": "browser_capture",
+ "note": "715395 95% 이상. 500MG 149611원. 재고 없음, 2027-01-15 입고 예정",
+ "raw_sha256": "abf4206768b236681f4bbda8173c97398e827f0df536a80a1044e95661e48657",
+ "raw_chars": 157,
+ "raw_text": "2-(Tetrazol-5-yl)phenylboronic acid\nCAS 번호: 155884-01-8\nMolecular Weight: 189.97\n715395\n≥95%\n크기 선택\n500 MG\n₩149,611\n715395-500MG\n₩149,611\n예상 입고일 2027년 1월 15일\n",
+ "snapshot_file": "extra/cost/snapshots/155884-01-8__sial_715395.json"
+}

@@ -1,0 +1,14 @@
+{
+ "cas": "138500-88-6",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "chemscenellcpreferredpartner/CIAH987F2754",
+ "url": "https://www.sigmaaldrich.com/KR/ko/search/138500-88-6?type=cas_number",
+ "found": true,
+ "fetched_at": "2026-12-16T05:53:16+00:00",
+ "method": "browser_capture",
+ "note": "ChemScene 제휴 품목. 100MG 195000원부터 25G 953700원까지. 12일 내 출하",
+ "raw_sha256": "499b7ef69689ace8f1f6ada4c85939cc07f98a60ca3a960d86d4edd86582b977",
+ "raw_chars": 314,
+ "raw_text": "(4-(4,4,5,5-Tetramethyl-1,3,2-dioxaborolan-2-yl)phenyl)methanamine\nCAS 번호: 138500-88-6\nLinear Formula: C13H20O2N1B1\nMolecular Weight: 233.12\nCIAH987F2754\n크기 선택\n100 MG\n₩195,000\n250 MG\n₩206,700\n1 G\n₩236,700\n5 G\n₩340,100\n25 G\n₩953,700\nCIAH987F2754-100MG\nVendor SKU: CS-0130396-100MG\n₩195,000\nAldrich 제휴사로부터 12일 내에 출하\n",
+ "snapshot_file": "extra/cost/snapshots/138500-88-6__chemscenellcpreferredpartner_CIAH987F2754.json"
+}

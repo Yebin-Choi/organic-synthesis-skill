@@ -1,0 +1,14 @@
+{
+ "cas": "51-66-1",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "chemscenellcpreferredpartner/CIAH987F1B30",
+ "url": "https://www.sigmaaldrich.com/KR/ko/search/51-66-1?type=cas_number",
+ "found": true,
+ "fetched_at": "2026-12-16T05:51:47+00:00",
+ "method": "browser_capture",
+ "note": "ChemScene 제휴 품목. 25G 208400원, 100G 276700원, 500G 626900원, 1KG 1090800원. 12일 내 출하",
+ "raw_sha256": "36877d590a531b47db547b188c54d2e3caf5174bfca609a529cccd8508544f1b",
+ "raw_chars": 253,
+ "raw_text": "N-(4-Methoxyphenyl)acetamide\nCAS 번호: 51-66-1\nLinear Formula: C9H11O2N1\nMolecular Weight: 165.19\nCIAH987F1B30\n크기 선택\n25 G\n₩208,400\n100 G\n₩276,700\n500 G\n₩626,900\n1 KG\n₩1,090,800\nCIAH987F1B30-25G\nVendor SKU: CS-0072050-25G\n₩208,400\nAldrich 제휴사로부터 12일 내에 출하\n",
+ "snapshot_file": "extra/cost/snapshots/51-66-1__chemscenellcpreferredpartner_CIAH987F1B30.json"
+}

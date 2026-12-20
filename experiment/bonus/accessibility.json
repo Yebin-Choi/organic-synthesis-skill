@@ -1,0 +1,97 @@
+{
+  "molecule": "acetaminophen",
+  "reaction_center": {
+    "atom_number": 3,
+    "element": "N",
+    "definition": "아마이드 질소. RDKit SMARTS [NX3;H1]([#6])C(=O)[#6] 로 찾았고 일치가 하나뿐이다",
+    "xyz_A": [
+      -1.5877,
+      -0.7467,
+      -0.0006
+    ]
+  },
+  "coordinate_file": "experiment/extra/ds/acetaminophen_pka.arc",
+  "coordinate_block": "FINAL GEOMETRY OBTAINED (MOPAC v23.2.5, PM6)",
+  "vdw_radii_A": {
+    "H": 1.2,
+    "C": 1.7,
+    "N": 1.55,
+    "O": 1.52
+  },
+  "vdw_radii_source": "Bondi 1964, J. Phys. Chem. 68, 441",
+  "cap_A": 10.0,
+  "step_A": 0.02,
+  "perpendicular_to_ring_plane": {
+    "free_distance_A": 10.0,
+    "capped": true,
+    "other_face_free_distance_A": 10.0,
+    "other_face_capped": true
+  },
+  "within_ring_plane": {
+    "directions_tested": 721,
+    "max_free_distance_A": 0.0,
+    "median_free_distance_A": 0.0
+  },
+  "neighbors_sorted_by_distance": [
+    {
+      "atom_number": 14,
+      "element": "H",
+      "distance_A": 1.02,
+      "gap_A": -1.73
+    },
+    {
+      "atom_number": 10,
+      "element": "C",
+      "distance_A": 1.41,
+      "gap_A": -1.84
+    },
+    {
+      "atom_number": 4,
+      "element": "C",
+      "distance_A": 1.43,
+      "gap_A": -1.82
+    },
+    {
+      "atom_number": 2,
+      "element": "O",
+      "distance_A": 2.31,
+      "gap_A": -0.76
+    },
+    {
+      "atom_number": 6,
+      "element": "C",
+      "distance_A": 2.43,
+      "gap_A": -0.82
+    },
+    {
+      "atom_number": 11,
+      "element": "C",
+      "distance_A": 2.44,
+      "gap_A": -0.81
+    }
+  ],
+  "viewer": "BIOVIA Discovery Studio 2025 Client",
+  "distance_monitors": [
+    {
+      "from": "N3",
+      "to": "O2",
+      "무엇인가": "카보닐 산소",
+      "ds_A": 2.306,
+      "computed_A": 2.31
+    },
+    {
+      "from": "N3",
+      "to": "H",
+      "무엇인가": "고리의 이웃 수소",
+      "ds_A": 2.745,
+      "computed_A": null
+    },
+    {
+      "from": "N3",
+      "to": "H",
+      "무엇인가": "메틸 수소",
+      "ds_A": 2.754,
+      "computed_A": null
+    }
+  ]
+}

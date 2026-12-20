@@ -1,0 +1,14 @@
+{
+ "cas": "152460-10-1",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "Y0001693",
+ "url": "https://www.sigmaaldrich.com/KR/ko/search/152460-10-1?focus=products&term=152460-10-1&type=cas_number",
+ "found": false,
+ "fetched_at": "2026-12-16T06:54:38+00:00",
+ "method": "browser_capture",
+ "note": "검색 결과 1건이지만 합성 출발물질이 아니다. Imatinib impurity F 라는 이름의 유럽약전 표준품(Y0001693)으로, 불순물 정량에 쓰는 분석용 표준품이다. mg 단위로 팔고 단가가 합성 시약과 자릿수가 다르다. 이 값을 1 mmol 재료비에 넣으면 그 숫자가 뜻을 잃는다. 합성 규모로는 판매처를 찾지 못한 것으로 적는다.",
+ "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "raw_chars": 0,
+ "raw_text": "",
+ "snapshot_file": "extra/cost/snapshots/152460-10-1__Y0001693.json"
+}

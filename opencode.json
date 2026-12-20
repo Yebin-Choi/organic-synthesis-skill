@@ -1,0 +1,22 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "skills": [
+    "./skill"
+  ],
+  "model": "upstage/solar-pro4",
+  "providers": {
+    "upstage": {
+      "models": {
+        "solar-pro4": {
+          "settings": {
+            "reasoningEffort": "max"
+          },
+          "limit": {
+            "context": 524288,
+            "output": 131072
+          }
+        }
+      }
+    }
+  }
+}

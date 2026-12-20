@@ -1,0 +1,14 @@
+{
+ "cas": "56602-33-6",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "mm/851004",
+ "url": "https://www.sigmaaldrich.com/KR/ko/product/mm/851004",
+ "found": true,
+ "fetched_at": "2026-12-15T06:55:40+00:00",
+ "method": "browser_capture",
+ "note": "Millipore 표기라 크기 줄이 없다. SKU 뒤 네 자리가 포장량(g)이다",
+ "raw_sha256": "2aab50b8923821742ed2d4adb5ec73d43e3cc55ee03cfc92189ce7175fb9e1f9",
+ "raw_chars": 189,
+ "raw_text": "사이즈/SKU\t재고 정보\t가격 (VAT 별도)\n\n8510040025\t\n\n오늘 배송 가능재고 수량 조회Seoul Warehouse South Korea\n\n\t\n₩145,551\n\n8510040100\t\n\n오늘 배송 가능재고 수량 조회Seoul Warehouse South Korea\n\n\t\n₩427,011\n제품정보 (DICE 배송 시 비용 별도)\n",
+ "snapshot_file": "extra/cost/snapshots/56602-33-6__mm_851004.json"
+}

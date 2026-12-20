@@ -1,0 +1,96 @@
+{
+ "created_at": "2026-12-16T02:56:30.999943+00:00",
+ "question": "같은 입력으로 다시 돌렸을 때 집계와 그림이 같은가",
+ "what_was_rerun": [
+  [
+   "scripts/cost_targets.py"
+  ],
+  [
+   "scripts/cost_parse_snapshots.py"
+  ],
+  [
+   "scripts/cost_run.py"
+  ],
+  [
+   "scripts/collect_results.py"
+  ],
+  [
+   "scripts/make_figures.py"
+  ],
+  [
+   "scripts/make_cost_figure.py"
+  ],
+  [
+   "scripts/make_cpk_figure.py"
+  ],
+  [
+   "scripts/make_bonus_figures.py"
+  ]
+ ],
+ "what_was_not_rerun": "모델 자체. AiZynthFinder, ASKCOS, Parrot, Yield-BERT, DRFP, SynthEx, ReRx 는 다시 돌리지 않았다. 몇 시간과 Docker, API 키가 필요하다. 이 검사는 raw 결과를 입력으로 삼는 아래 단계만 본다",
+ "volatile_keys_excluded": [
+  "created_at",
+  "duration",
+  "elapsed",
+  "generated_at",
+  "search_seconds",
+  "seconds",
+  "timestamp"
+ ],
+ "why_excluded": "돌릴 때마다 달라지는 것이 당연한 값이다",
+ "note_on_code_sha256": "facts.json 의 code_sha256 은 scripts/*.py 전부의 해시라서, 스크립트를 하나라도 고치면 달라진다. 숫자가 바뀐 것이 아니라 그 숫자를 만든 코드가 바뀌었다는 뜻이다. 이 검사가 facts.json 만 다르다고 하면 먼저 그 키를 보라. 처음 돌렸을 때 실제로 그랬다 — 검사기에 게이트를 더한 뒤였다",
+ "stages": [
+  {
+   "stage": "단가 목록",
+   "command": "scripts/cost_targets.py",
+   "exit": 0,
+   "stderr_tail": null
+  },
+  {
+   "stage": "단가표 생성",
+   "command": "scripts/cost_parse_snapshots.py",
+   "exit": 0,
+   "stderr_tail": null
+  },
+  {
+   "stage": "비용 계산",
+   "command": "scripts/cost_run.py",
+   "exit": 0,
+   "stderr_tail": null
+  },
+  {
+   "stage": "집계",
+   "command": "scripts/collect_results.py",
+   "exit": 0,
+   "stderr_tail": null
+  },
+  {
+   "stage": "그림 1~5",
+   "command": "scripts/make_figures.py",
+   "exit": 0,
+   "stderr_tail": null
+  },
+  {
+   "stage": "그림 6 (비용)",
+   "command": "scripts/make_cost_figure.py",
+   "exit": 0,
+   "stderr_tail": null
+  },
+  {
+   "stage": "그림 7 (공간채움)",
+   "command": "scripts/make_cpk_figure.py",
+   "exit": 0,
+   "stderr_tail": null
+  },
+  {
+   "stage": "그림 8 (하네스)",
+   "command": "scripts/make_bonus_figures.py",
+   "exit": 0,
+   "stderr_tail": null
+  }
+ ],
+ "files_watched": 11,
+ "files_that_changed": [],
+ "reproducible": true,
+ "backup_kept_at": "results/repro_backup"
+}

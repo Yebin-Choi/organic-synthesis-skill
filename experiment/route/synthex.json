@@ -1,0 +1,232 @@
+{
+  "model": "synthex",
+  "stage": "route",
+  "version": "0.1.0",
+  "commit": "e4ff392",
+  "created_at": "2026-12-17T05:00:00+00:00",
+  "status": "ok",
+  "reportable": true,
+  "mode": "live",
+  "사용 여부": "비교용으로만 썼다. 본 경로는 AiZynthFinder 로 정했다",
+  "내부 모델": "solar-pro-4",
+  "왜 Solar 로 돌렸는가": "개발자가 공개한 저장소는 공급자를 Gemini 하나로 고정해 두었고, 저자 기본 모델 gemini-3.1-pro-preview 는 가진 키로는 요청이 받아들여지지 않았다. 강의자료는 SynthEx 안쪽 경로 추론 모델을 Solar Pro 4 로 두는 설정을 쓴다. 저자 코드는 고치지 않고, 같은 자리에 끼울 Solar 어댑터를 따로 써서 다섯 물질 전부를 돌렸다.",
+  "어댑터": "scripts/synthex/solar_client.py, scripts/synthex/run_solar.py",
+  "설정": {
+    "profile": "manuscript",
+    "strategy_count": 3,
+    "route_step_limit": 25,
+    "route_proposal_attempts": 3,
+    "edit_iteration_limit": 6,
+    "editor_turn_limit": 60,
+    "completion.enabled": false
+  },
+  "실행 결과": {
+    "물질 수": 5,
+    "전략 합계": 15,
+    "경로가 된 전략 합계": 12,
+    "단계가 있는 경로 합계": 10,
+    "끝까지 간 물질": [
+      "acetaminophen",
+      "imatinib",
+      "lapatinib"
+    ],
+    "도중에 멈춘 물질": [
+      "celecoxib",
+      "valsartan"
+    ],
+    "물질별": {
+      "acetaminophen": {
+        "끝낸 단계": [
+          "strategies",
+          "routes",
+          "reviewed_routes",
+          "analyses",
+          "stitched_routes"
+        ],
+        "마지막 상태": "complete",
+        "전략 수": 3,
+        "경로가 된 전략 수": 3,
+        "단계가 있는 경로 수": 3,
+        "경로 단계 수": [
+          4,
+          3,
+          4
+        ],
+        "멈춘 단계": null,
+        "멈춘 까닭": null,
+        "경로가 되지 못한 전략": [],
+        "모델 호출 수": 34,
+        "경로 검토에 쓴 시간 (초)": 278.292219
+      },
+      "celecoxib": {
+        "끝낸 단계": [
+          "strategies",
+          "routes"
+        ],
+        "마지막 상태": "failed",
+        "전략 수": 3,
+        "경로가 된 전략 수": 3,
+        "단계가 있는 경로 수": 2,
+        "경로 단계 수": [
+          4,
+          0,
+          3
+        ],
+        "멈춘 단계": "reviewed_routes",
+        "멈춘 까닭": "every item in stage 'reviewed_routes' failed; first failure was RuntimeError: Editor did not submit within 60 turns",
+        "경로가 되지 못한 전략": [],
+        "모델 호출 수": 199,
+        "경로 검토에 쓴 시간 (초)": 6355.865394
+      },
+      "imatinib": {
+        "끝낸 단계": [
+          "strategies",
+          "routes",
+          "reviewed_routes",
+          "analyses",
+          "stitched_routes"
+        ],
+        "마지막 상태": "complete",
+        "전략 수": 3,
+        "경로가 된 전략 수": 3,
+        "단계가 있는 경로 수": 2,
+        "경로 단계 수": [
+          3,
+          5,
+          0
+        ],
+        "멈춘 단계": null,
+        "멈춘 까닭": null,
+        "경로가 되지 못한 전략": [],
+        "모델 호출 수": 91,
+        "경로 검토에 쓴 시간 (초)": 591.124722
+      },
+      "lapatinib": {
+        "끝낸 단계": [
+          "strategies",
+          "routes",
+          "reviewed_routes",
+          "analyses",
+          "stitched_routes"
+        ],
+        "마지막 상태": "complete",
+        "전략 수": 3,
+        "경로가 된 전략 수": 1,
+        "단계가 있는 경로 수": 1,
+        "경로 단계 수": [
+          3
+        ],
+        "멈춘 단계": null,
+        "멈춘 까닭": null,
+        "경로가 되지 못한 전략": [
+          {
+            "전략": "Form the biaryl ether linkage via a Suzuki-Miyaura cross-coupling between a protected boronic ester derivative of the fluorophenyl ether fragment and the chloro-substituted pyridine fragment.",
+            "걸린 곳": "ValueError",
+            "메시지": "Route Builder exhausted 3 proposals for step 1: ValueError: No valid JSON object in model response: "
+          },
+          {
+            "전략": "Assemble the core via a palladium-catalyzed Buchwald-Hartwig amination to install the amine side chain onto the pyridine ring, followed by a Suzuki coupling to attach the fluorophenyl ether moiety.",
+            "걸린 곳": "ValueError",
+            "메시지": "Route Builder exhausted 3 proposals for step 2: reaction_conditions: unexpected field; remove it."
+          }
+        ],
+        "모델 호출 수": 67,
+        "경로 검토에 쓴 시간 (초)": 3015.186587
+      },
+      "valsartan": {
+        "끝낸 단계": [
+          "strategies",
+          "routes"
+        ],
+        "마지막 상태": "failed",
+        "전략 수": 3,
+        "경로가 된 전략 수": 2,
+        "단계가 있는 경로 수": 2,
+        "경로 단계 수": [
+          5,
+          4
+        ],
+        "멈춘 단계": "reviewed_routes",
+        "멈춘 까닭": "every item in stage 'reviewed_routes' failed; first failure was ValueError: Route Builder exhausted 3 proposals for step 2: step_rationale: unexpected field; remove it. reaction_conditions: unexpected field; remove it.",
+        "경로가 되지 못한 전략": [
+          {
+            "전략": "Forming the central piperidine scaffold via a reductive amination between the piperidine precursor and the benzylamine side chain, followed by acylation with the valeryl chloride and esterification.",
+            "걸린 곳": "ValueError",
+            "메시지": "Route Builder exhausted 3 proposals for step 2: step_rationale: unexpected field; remove it. reaction_conditions: unexpected field; remove it."
+          }
+        ],
+        "모델 호출 수": 151,
+        "경로 검토에 쓴 시간 (초)": 4920.052292
+      }
+    }
+  },
+  "어디서 막혔는가": {
+    "막힌 단계": "경로 검토 (reviewed_routes). 검토자가 경로를 되돌려 보내면 수정자가 고쳐 다시 내는 되먹임이다",
+    "celecoxib": "수정자가 60턴 안에 고친 경로를 제출하지 못해 상한에 걸렸다. 이 단계에만 6,356초를 썼다",
+    "valsartan": "수정자가 내놓은 경로에 기록 형식에 없는 항목(step_rationale, reaction_conditions)이 계속 붙어 세 번 모두 퇴짜를 맞았다",
+    "lapatinib": "전략 3개 가운데 2개가 경로 작성 단계에서 같은 이유로 떨어졌다. 하나는 JSON 이 아닌 응답, 하나는 기록 형식에 없는 항목이다",
+    "공통": "화학이 틀려서 멈춘 것이 아니라, 모델이 돌려준 글의 형식이 SynthEx 가 요구하는 기록 형식과 어긋나서 멈췄다. 강의자료에 적힌 저자 실행도 같은 단계에서 멈췄다."
+  },
+  "완성 단계": {
+    "켰는가": false,
+    "왜": "완성 단계에는 개발자가 따로 배포하는 재고 목록과 확장 정책 자산이 있어야 하고 매니페스트의 SHA-256 해시까지 맞아야 한다. 그 자산은 저장소에 들어 있지 않다.",
+    "그래서 생긴 일": "출발물질이 구매 가능한지 확인되지 않는다. 경로가 끝까지 내려가 phenol 과 benzene 같은 기초 원료까지 거슬러 올라간다."
+  },
+  "AiZynthFinder 와 견준 결과": {
+    "셈한 것": "같은 물질, 같은 날, 같은 SMILES 로 도구 2종이 각각 내놓은 경로 수",
+    "물질별": {
+      "acetaminophen": {
+        "AiZynthFinder": 82,
+        "SynthEx": 3
+      },
+      "celecoxib": {
+        "AiZynthFinder": 421,
+        "SynthEx": 2
+      },
+      "imatinib": {
+        "AiZynthFinder": 4882,
+        "SynthEx": 2
+      },
+      "lapatinib": {
+        "AiZynthFinder": 3339,
+        "SynthEx": 1
+      },
+      "valsartan": {
+        "AiZynthFinder": 123,
+        "SynthEx": 2
+      }
+    },
+    "출발물질 조달": "AiZynthFinder 는 다섯 물질 모두 출발물질이 재고 목록 안에 있는 경로를 냈다. SynthEx 는 완성 단계가 꺼져 있어 그 확인이 없다."
+  },
+  "pipeline_role": {
+    "source": "tools/synthex/README.md, tools/synthex/instructions.md",
+    "구조": "SynthEx 는 AiZynthFinder 를 대체하는 도구가 아니다. 전략을 세우는 앞 단계은 템플릿 확장 정책을 LLM 으로 바꾼 탐색이고, 그 앞 단계이 구매 가능한 물질까지 내려보내지 못한 출발물질만 뒤 단계의 짧은 템플릿 탐색으로 마무리한다. 그 뒤 단계이 AiZynthFinder 4.4.1 이다.",
+    "저자 벤치마크": {
+      "대상": "천연물 1,098종",
+      "템플릿 탐색만 (AiZynthFinder 계열)": 13.8,
+      "SynthEx 전략을 세우는 단계만": 20.8,
+      "SynthEx 전략을 세우는 단계 + 템플릿 완성": 67.2,
+      "단위": "경로를 찾은 비율 (%)"
+    },
+    "완성 단계를 켜지 못한 이유": "완성 단계에는 개발자가 따로 배포하는 재고 목록과 확장 정책 자산이 있어야 하고, 매니페스트의 SHA-256 해시까지 맞아야 한다. 그 자산은 저장소에 들어 있지 않다."
+  },
+  "why_aizynthfinder": [
+    "SynthEx 는 복잡한 천연물을 큰 덩어리로 끊을 전략을 먼저 세우고, 끊어 낸 조각 가운데 아직 살 수 없는 것을 AiZynthFinder 같은 템플릿 탐색에 넘겨 마무리한다. 우리 다섯은 저분자 의약품이라 그 전략이 필요한 물질이 아니다. 그래서 템플릿 탐색만 단독으로 쓸 것인지가 실제 문제였다.",
+    "SynthEx 가 겨냥한 대상은 템플릿이 닿지 않는 복잡한 천연물이다. 우리 후보 5종은 USPTO 반응 기록 안에 있는 승인 의약품이라 템플릿 탐색이 잘 듣는 쪽이다.",
+    "완성 단계 자산이 저장소에 없어 전략을 세우는 단계만 돌릴 수 있는데, 저자 숫자로도 전략을 세우는 단계만으로는 20.8% 이고 67.2% 는 뒤 단계의 템플릿 탐색이 붙어야 나온다.",
+    "다섯 물질을 둘 다 돌려 보니 경로 수가 자릿수로 갈렸다. AiZynthFinder 는 82개에서 4,882개를 냈고 SynthEx 는 1개에서 3개를 냈다.",
+    "다섯 물질 가운데 둘은 SynthEx 가 경로 검토 단계를 끝내지 못했다. 다섯 물질에 같은 기준을 적용하려면 다섯 모두 같은 단계까지 가야 한다.",
+    "완성 단계를 끄면 출발물질이 구매 가능하다는 보장이 없어진다. 우리 비용 축은 출발물질 단가를 조회할 수 있어야 성립하므로 그 축이 통째로 무너진다."
+  ],
+  "portability_note": "Windows 에서 synthex/artifacts.py 의 체크포인트 해시가 어긋난다. write_text 가 LF 를 CRLF 로 바꿔 저장하는데 해시는 LF 기준으로 계산하기 때문이다. 이 실행에서는 줄바꿈 변환만 끄고 저자 코드는 고치지 않았다.",
+  "windows_issues": [
+    "설정 파일을 플랫폼 기본 인코딩으로 읽는다. 주석에 한글이 있으면 cp949 디코딩 오류로 멈춘다.",
+    "completion.enabled 가 false 여도 완성 단계용 환경변수 두 개를 반드시 요구한다.",
+    "체크포인트를 쓸 때 줄바꿈을 CRLF 로 바꿔 저장하는데 해시는 LF 기준으로 계산해 다시 읽을 때 어긋난다.",
+    "모델이 돌려준 글자를 플랫폼 기본 인코딩으로 적는다. en-dash 처럼 cp949 에 없는 글자가 오면 쓰다가 멈추고 빈 파일만 남는다."
+  ],
+  "windows_fix": "저자 코드를 고치지 않고, 실행하는 프로세스 안에서만 Path.read_text 와 write_text 가 UTF-8 로 읽고 쓰며 줄바꿈을 바꾸지 않도록 두었다.",
+  "demo_passed": true,
+  "code_sha256": "e7dd2f26b6cb2cd6de453799ee21da087bdcf13840e133a40aecb2c4743e5bd1",
+  "blocker": null
+}

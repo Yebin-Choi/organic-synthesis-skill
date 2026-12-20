@@ -1,0 +1,14 @@
+{
+ "cas": "123-30-8",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "aldrich/A71328",
+ "url": "https://www.sigmaaldrich.com/KR/ko/product/aldrich/A71328",
+ "found": true,
+ "fetched_at": "2026-12-15T06:50:29+00:00",
+ "method": "browser_capture",
+ "note": "",
+ "raw_sha256": "e36cd9fba86f128ee70dcf8689f5de81b47d3f65b808ca080ddeebfa6911fe43",
+ "raw_chars": 233,
+ "raw_text": "사이즈/SKU\t재고 정보\t가격 (VAT 별도)\n\n5 g\nA71328-5G\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩91,452\n\n100 g\nA71328-100G\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩99,673\n\n500 g\nA71328-500G\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩152,555\n\n1 kg\nA71328-1KG\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩218,022\n제품정보 (DICE 배송 시 비용 별도)\n",
+ "snapshot_file": "extra/cost/snapshots/123-30-8__aldrich_A71328.json"
+}

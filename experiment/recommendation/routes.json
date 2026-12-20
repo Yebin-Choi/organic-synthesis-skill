@@ -1,0 +1,524 @@
+{
+  "what": "후보마다 추천 합성 경로 하나와 나머지를 뺀 이유",
+  "why_not_the_model": "보고서를 쓰는 모델이 고르게 두면 돌릴 때마다 추천이 달라진다. 여기서 계산해 두고 보고서는 읽기만 한다",
+  "exclusion_rules": [
+    "독성: 같은 물질에 양성이 더 적은 경로가 있을 때",
+    "조건: 같은 물질에 그 위험 시약을 쓰지 않는 경로가 있을 때"
+  ],
+  "selection_order": [
+    "단계 수",
+    "단가 조회 완결",
+    "합성 비용",
+    "최고 온도",
+    "경로 번호"
+  ],
+  "yield_excluded_because": "수율 모델 둘 다 우리 경로 반응을 학습 범위 밖으로 표시했다. 아래 yield_flags 가 각 모델이 단 이유다",
+  "yield_flags": {
+    "Yield-BERT": {
+      "ok": false,
+      "why": "이 체크포인트는 Buchwald-Hartwig 단일 반응군(아릴할라이드 + 메틸aniline, Pd 촉매 고정)에서 학습됐다. 우리 경로의 반응은 그 반응군이 아니므로 출력 숫자를 수율로 보고하지 않는다."
+    },
+    "DRFP": {
+      "ok": false,
+      "why": "AstraZeneca 사내 전자연구노트 반응 분포에서 학습됐다. DRFP는 어휘가 없어 어떤 반응도 인코딩되므로 범위 밖 입력이 거부되지 않는다. 숫자는 보고하지 않는다."
+    }
+  },
+  "hazard_list": [
+    {
+      "smiles": "BrB(Br)Br",
+      "name": "boron tribromide",
+      "why": "물과 폭발적으로 반응한다"
+    },
+    {
+      "smiles": "CCCC[Sn](=O)CCCC",
+      "name": "dibutyltin oxide",
+      "why": "유기주석 화합물이라 독성이 높다"
+    },
+    {
+      "smiles": "C[Si](C)(C)N=[N+]=[N-]",
+      "name": "trimethylsilyl azide",
+      "why": "아자이드라 충격과 열에 터질 수 있다"
+    },
+    {
+      "smiles": "O=C(Cl)C(=O)Cl",
+      "name": "oxalyl chloride",
+      "why": "물과 반응해 일산화탄소와 염화수소를 낸다"
+    },
+    {
+      "smiles": "O=P(Cl)(Cl)Cl",
+      "name": "phosphoryl chloride",
+      "why": "물과 세차게 반응하고 염화수소를 낸다"
+    },
+    {
+      "smiles": "O=S(Cl)Cl",
+      "name": "thionyl chloride",
+      "why": "물과 세차게 반응하고 염화수소를 낸다"
+    },
+    {
+      "smiles": "[BH3-]C#N.[Na+]",
+      "name": "sodium cyanoborohydride",
+      "why": "산과 만나면 사이안화수소를 낸다"
+    }
+  ],
+  "n_candidates": 5,
+  "n_routes": 15,
+  "candidates": [
+    {
+      "candidate": "acetaminophen",
+      "recommended_route_rank": 0,
+      "why_recommended": [
+        "남은 경로 2개가 모두 1단계라 단계 수로는 갈리지 않았다",
+        "출발물질 단가가 모두 조회된다",
+        "그 전제에서 합성 비용을 끝까지 낼 수 있다",
+        "1순위 조건의 최고 온도는 43.6도다",
+        "ASKCOS 1순위 조건에 위험 시약이 없다"
+      ],
+      "n_excluded": 1,
+      "caveats": [],
+      "yield_usable": true,
+      "routes": [
+        {
+          "candidate": "acetaminophen",
+          "route_rank": 0,
+          "steps": 1,
+          "n_leaves": 2,
+          "n_priced": 2,
+          "priced_complete": true,
+          "material_krw": 35.8,
+          "max_celsius": 43.6,
+          "tox_positive": 0,
+          "tox_unscored": 0,
+          "hazards": [],
+          "yield_readable": true,
+          "yield_steps_out_of_domain": 0,
+          "yield_steps_usable": 1,
+          "excluded": false,
+          "exclusion_reasons": [],
+          "recommended": true
+        },
+        {
+          "candidate": "acetaminophen",
+          "route_rank": 1,
+          "steps": 1,
+          "n_leaves": 2,
+          "n_priced": 2,
+          "priced_complete": true,
+          "material_krw": 204.5,
+          "max_celsius": 34.2,
+          "tox_positive": 0,
+          "tox_unscored": 0,
+          "hazards": [],
+          "yield_readable": true,
+          "yield_steps_out_of_domain": 0,
+          "yield_steps_usable": 1,
+          "excluded": false,
+          "exclusion_reasons": [],
+          "recommended": false
+        },
+        {
+          "candidate": "acetaminophen",
+          "route_rank": 2,
+          "steps": 1,
+          "n_leaves": 1,
+          "n_priced": 1,
+          "priced_complete": true,
+          "material_krw": 180.2,
+          "max_celsius": -33.9,
+          "tox_positive": 0,
+          "tox_unscored": 0,
+          "hazards": [
+            {
+              "smiles": "BrB(Br)Br",
+              "name": "boron tribromide",
+              "why": "물과 폭발적으로 반응한다"
+            }
+          ],
+          "yield_readable": true,
+          "yield_steps_out_of_domain": 0,
+          "yield_steps_usable": 1,
+          "excluded": true,
+          "exclusion_reasons": [
+            {
+              "axis": "조건",
+              "text": "boron tribromide를 쓴다. boron tribromide: 물과 폭발적으로 반응한다. 같은 물질에 이 시약을 쓰지 않는 경로가 있다"
+            }
+          ],
+          "recommended": false
+        }
+      ]
+    },
+    {
+      "candidate": "celecoxib",
+      "recommended_route_rank": 2,
+      "why_recommended": [
+        "남은 경로 3개가 모두 1단계라 단계 수로는 갈리지 않았다",
+        "출발물질 단가가 모두 조회된다",
+        "그 전제에서 합성 비용을 끝까지 낼 수 있다",
+        "1순위 조건의 최고 온도는 31.8도다",
+        "ASKCOS 1순위 조건에 위험 시약이 없다"
+      ],
+      "n_excluded": 0,
+      "caveats": [],
+      "yield_usable": true,
+      "routes": [
+        {
+          "candidate": "celecoxib",
+          "route_rank": 0,
+          "steps": 1,
+          "n_leaves": 2,
+          "n_priced": 2,
+          "priced_complete": true,
+          "material_krw": 17699.2,
+          "max_celsius": 26.7,
+          "tox_positive": 1,
+          "tox_unscored": 0,
+          "hazards": [],
+          "yield_readable": true,
+          "yield_steps_out_of_domain": 0,
+          "yield_steps_usable": 1,
+          "excluded": false,
+          "exclusion_reasons": [],
+          "recommended": false
+        },
+        {
+          "candidate": "celecoxib",
+          "route_rank": 1,
+          "steps": 1,
+          "n_leaves": 2,
+          "n_priced": 2,
+          "priced_complete": true,
+          "material_krw": 17699.2,
+          "max_celsius": 38.3,
+          "tox_positive": 1,
+          "tox_unscored": 0,
+          "hazards": [],
+          "yield_readable": true,
+          "yield_steps_out_of_domain": 0,
+          "yield_steps_usable": 1,
+          "excluded": false,
+          "exclusion_reasons": [],
+          "recommended": false
+        },
+        {
+          "candidate": "celecoxib",
+          "route_rank": 2,
+          "steps": 1,
+          "n_leaves": 3,
+          "n_priced": 3,
+          "priced_complete": true,
+          "material_krw": 16280.6,
+          "max_celsius": 31.8,
+          "tox_positive": 1,
+          "tox_unscored": 0,
+          "hazards": [],
+          "yield_readable": true,
+          "yield_steps_out_of_domain": 0,
+          "yield_steps_usable": 1,
+          "excluded": false,
+          "exclusion_reasons": [],
+          "recommended": true
+        }
+      ]
+    },
+    {
+      "candidate": "imatinib",
+      "recommended_route_rank": 0,
+      "why_recommended": [
+        "관문을 지난 경로가 이것 하나뿐이다(2단계)",
+        "1순위 조건의 최고 온도는 88.2도다",
+        "ASKCOS 1순위 조건에 위험 시약이 없다"
+      ],
+      "n_excluded": 2,
+      "caveats": [
+        "출발물질 3개 가운데 1개는 단가가 잡히지 않는다. 단계 수가 적다는 것이 구하기 쉽다는 뜻은 아니다"
+      ],
+      "yield_usable": true,
+      "routes": [
+        {
+          "candidate": "imatinib",
+          "route_rank": 0,
+          "steps": 2,
+          "n_leaves": 3,
+          "n_priced": 2,
+          "priced_complete": false,
+          "material_krw": null,
+          "max_celsius": 88.2,
+          "tox_positive": 3,
+          "tox_unscored": 0,
+          "hazards": [],
+          "yield_readable": true,
+          "yield_steps_out_of_domain": 0,
+          "yield_steps_usable": 2,
+          "excluded": false,
+          "exclusion_reasons": [],
+          "recommended": true
+        },
+        {
+          "candidate": "imatinib",
+          "route_rank": 1,
+          "steps": 3,
+          "n_leaves": 4,
+          "n_priced": 2,
+          "priced_complete": false,
+          "material_krw": null,
+          "max_celsius": 88.2,
+          "tox_positive": 4,
+          "tox_unscored": 1,
+          "hazards": [
+            {
+              "smiles": "O=S(Cl)Cl",
+              "name": "thionyl chloride",
+              "why": "물과 세차게 반응하고 염화수소를 낸다"
+            }
+          ],
+          "yield_readable": true,
+          "yield_steps_out_of_domain": 0,
+          "yield_steps_usable": 2,
+          "excluded": true,
+          "exclusion_reasons": [
+            {
+              "axis": "독성",
+              "text": "변이원성 양성 구조가 4건 있다. 같은 물질의 다른 경로는 3건이다"
+            },
+            {
+              "axis": "조건",
+              "text": "thionyl chloride를 쓴다. thionyl chloride: 물과 세차게 반응하고 염화수소를 낸다. 같은 물질에 이 시약을 쓰지 않는 경로가 있다"
+            }
+          ],
+          "recommended": false
+        },
+        {
+          "candidate": "imatinib",
+          "route_rank": 2,
+          "steps": 3,
+          "n_leaves": 4,
+          "n_priced": 3,
+          "priced_complete": false,
+          "material_krw": null,
+          "max_celsius": 88.2,
+          "tox_positive": 5,
+          "tox_unscored": 0,
+          "hazards": [
+            {
+              "smiles": "O=C(Cl)C(=O)Cl",
+              "name": "oxalyl chloride",
+              "why": "물과 반응해 일산화탄소와 염화수소를 낸다"
+            }
+          ],
+          "yield_readable": true,
+          "yield_steps_out_of_domain": 0,
+          "yield_steps_usable": 2,
+          "excluded": true,
+          "exclusion_reasons": [
+            {
+              "axis": "독성",
+              "text": "변이원성 양성 구조가 5건 있다. 같은 물질의 다른 경로는 3건이다"
+            },
+            {
+              "axis": "조건",
+              "text": "oxalyl chloride를 쓴다. oxalyl chloride: 물과 반응해 일산화탄소와 염화수소를 낸다. 같은 물질에 이 시약을 쓰지 않는 경로가 있다"
+            }
+          ],
+          "recommended": false
+        }
+      ]
+    },
+    {
+      "candidate": "lapatinib",
+      "recommended_route_rank": 2,
+      "why_recommended": [
+        "남은 경로 2개가 모두 3단계라 단계 수로는 갈리지 않았다",
+        "1순위 조건의 최고 온도는 32.3도다"
+      ],
+      "n_excluded": 1,
+      "caveats": [
+        "phosphoryl chloride를 쓰는 경로다. 같은 물질의 3개 경로가 모두 이 시약을 써서 그것을 이유로 뺄 수 없었다",
+        "출발물질 4개 가운데 1개는 단가가 잡히지 않는다. 단계 수가 적다는 것이 구하기 쉽다는 뜻은 아니다",
+        "3단계 가운데 수율을 쓸 수 있는 단계는 2개뿐이다. 나머지는 값이 없거나 학습 범위 밖이다"
+      ],
+      "yield_usable": true,
+      "routes": [
+        {
+          "candidate": "lapatinib",
+          "route_rank": 0,
+          "steps": 3,
+          "n_leaves": 4,
+          "n_priced": 3,
+          "priced_complete": false,
+          "material_krw": null,
+          "max_celsius": 36.3,
+          "tox_positive": 2,
+          "tox_unscored": 0,
+          "hazards": [
+            {
+              "smiles": "O=P(Cl)(Cl)Cl",
+              "name": "phosphoryl chloride",
+              "why": "물과 세차게 반응하고 염화수소를 낸다"
+            }
+          ],
+          "yield_readable": true,
+          "yield_steps_out_of_domain": 0,
+          "yield_steps_usable": 3,
+          "excluded": true,
+          "exclusion_reasons": [
+            {
+              "axis": "독성",
+              "text": "변이원성 양성 구조가 2건 있다. 같은 물질의 다른 경로는 1건이다"
+            }
+          ],
+          "recommended": false
+        },
+        {
+          "candidate": "lapatinib",
+          "route_rank": 1,
+          "steps": 3,
+          "n_leaves": 4,
+          "n_priced": 2,
+          "priced_complete": false,
+          "material_krw": null,
+          "max_celsius": 45.2,
+          "tox_positive": 1,
+          "tox_unscored": 0,
+          "hazards": [
+            {
+              "smiles": "O=P(Cl)(Cl)Cl",
+              "name": "phosphoryl chloride",
+              "why": "물과 세차게 반응하고 염화수소를 낸다"
+            }
+          ],
+          "yield_readable": true,
+          "yield_steps_out_of_domain": 0,
+          "yield_steps_usable": 3,
+          "excluded": false,
+          "exclusion_reasons": [],
+          "recommended": false
+        },
+        {
+          "candidate": "lapatinib",
+          "route_rank": 2,
+          "steps": 3,
+          "n_leaves": 4,
+          "n_priced": 3,
+          "priced_complete": false,
+          "material_krw": null,
+          "max_celsius": 32.3,
+          "tox_positive": 1,
+          "tox_unscored": 0,
+          "hazards": [
+            {
+              "smiles": "O=P(Cl)(Cl)Cl",
+              "name": "phosphoryl chloride",
+              "why": "물과 세차게 반응하고 염화수소를 낸다"
+            }
+          ],
+          "yield_readable": false,
+          "yield_steps_out_of_domain": 1,
+          "yield_steps_usable": 2,
+          "excluded": false,
+          "exclusion_reasons": [],
+          "recommended": true
+        }
+      ]
+    },
+    {
+      "candidate": "valsartan",
+      "recommended_route_rank": 1,
+      "why_recommended": [
+        "남은 경로 2개가 모두 3단계라 단계 수로는 갈리지 않았다",
+        "출발물질 단가가 모두 조회된다",
+        "그 전제에서 합성 비용을 끝까지 낼 수 있다",
+        "1순위 조건의 최고 온도는 87.9도다",
+        "ASKCOS 1순위 조건에 위험 시약이 없다"
+      ],
+      "n_excluded": 1,
+      "caveats": [
+        "3단계 가운데 수율을 쓸 수 있는 단계는 2개뿐이다. 나머지는 값이 없거나 학습 범위 밖이다"
+      ],
+      "yield_usable": false,
+      "routes": [
+        {
+          "candidate": "valsartan",
+          "route_rank": 0,
+          "steps": 3,
+          "n_leaves": 4,
+          "n_priced": 3,
+          "priced_complete": false,
+          "material_krw": null,
+          "max_celsius": 138.5,
+          "tox_positive": 1,
+          "tox_unscored": 0,
+          "hazards": [
+            {
+              "smiles": "CCCC[Sn](=O)CCCC",
+              "name": "dibutyltin oxide",
+              "why": "유기주석 화합물이라 독성이 높다"
+            },
+            {
+              "smiles": "C[Si](C)(C)N=[N+]=[N-]",
+              "name": "trimethylsilyl azide",
+              "why": "아자이드라 충격과 열에 터질 수 있다"
+            },
+            {
+              "smiles": "[BH3-]C#N.[Na+]",
+              "name": "sodium cyanoborohydride",
+              "why": "산과 만나면 사이안화수소를 낸다"
+            }
+          ],
+          "yield_readable": false,
+          "yield_steps_out_of_domain": 1,
+          "yield_steps_usable": 2,
+          "excluded": true,
+          "exclusion_reasons": [
+            {
+              "axis": "독성",
+              "text": "변이원성 양성 구조가 1건 있다. 같은 물질의 다른 경로는 0건이다"
+            },
+            {
+              "axis": "조건",
+              "text": "dibutyltin oxide, trimethylsilyl azide, sodium cyanoborohydride를 쓴다. dibutyltin oxide: 유기주석 화합물이라 독성이 높다. trimethylsilyl azide: 아자이드라 충격과 열에 터질 수 있다. sodium cyanoborohydride: 산과 만나면 사이안화수소를 낸다. 같은 물질에 이 시약을 쓰지 않는 경로가 있다"
+            }
+          ],
+          "recommended": false
+        },
+        {
+          "candidate": "valsartan",
+          "route_rank": 1,
+          "steps": 3,
+          "n_leaves": 4,
+          "n_priced": 4,
+          "priced_complete": true,
+          "material_krw": 66927.6,
+          "max_celsius": 87.9,
+          "tox_positive": 0,
+          "tox_unscored": 0,
+          "hazards": [],
+          "yield_readable": false,
+          "yield_steps_out_of_domain": 1,
+          "yield_steps_usable": 2,
+          "excluded": false,
+          "exclusion_reasons": [],
+          "recommended": true
+        },
+        {
+          "candidate": "valsartan",
+          "route_rank": 2,
+          "steps": 3,
+          "n_leaves": 4,
+          "n_priced": 3,
+          "priced_complete": false,
+          "material_krw": null,
+          "max_celsius": 86.2,
+          "tox_positive": 0,
+          "tox_unscored": 0,
+          "hazards": [],
+          "yield_readable": false,
+          "yield_steps_out_of_domain": 1,
+          "yield_steps_usable": 2,
+          "excluded": false,
+          "exclusion_reasons": [],
+          "recommended": false
+        }
+      ]
+    }
+  ]
+}

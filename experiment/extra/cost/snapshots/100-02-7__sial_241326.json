@@ -1,0 +1,14 @@
+{
+ "cas": "100-02-7",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "sial/241326",
+ "url": "https://www.sigmaaldrich.com/KR/ko/search/100-02-7?type=cas_number",
+ "found": true,
+ "fetched_at": "2026-12-16T05:50:36+00:00",
+ "method": "browser_capture",
+ "note": "241326 ReagentPlus 99%. 50G 96831원, 100G 138345원. 재고 있음",
+ "raw_sha256": "e649ebd597995932ab4a9ecbf4cc05874987e43b91858c437ab89f5c65ed7eaa",
+ "raw_chars": 176,
+ "raw_text": "4-Nitrophenol\nCAS 번호: 100-02-7\nLinear Formula: O2NC6H4OH\nMolecular Weight: 139.11\n241326\nReagentPlus®, ≥99%\n크기 선택\n50 G\n₩96,831\n100 G\n₩138,345\n241326-50G\n₩96,831\n재고 있음 오늘 배송 가능\n",
+ "snapshot_file": "extra/cost/snapshots/100-02-7__sial_241326.json"
+}

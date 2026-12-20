@@ -1,0 +1,14 @@
+{
+  "cas": "133690-92-3",
+  "supplier": "ChemScene",
+  "product_no": "CS-0944136",
+  "url": "https://www.chemscene.com/product/133690-92-3.html",
+  "found": true,
+  "fetched_at": "2026-12-16T21:40:00+09:00",
+  "method": "browser (제품 블록만 추림)",
+  "note": "카탈로그에 있고 포장 3종이 뜨지만 세 포장 모두 가격이 Inquiry 다",
+  "raw_sha256": "8e3ae7ea328892596b00c354619e57756bf2092a27e0458d84cff0728350edbe",
+  "raw_chars": 168,
+  "raw_text": "CAS No. 133690-92-3\nCat. No.\tCS-0944136\nPurity\t>=97%\nStructure of 133690-92-3\nSize\t\tGlobal Stock\tPrice \tQuantity\n100mg\t\tInquiry\n250mg\t\tInquiry\n1g\t\tInquiry\n Bulk Inquiry",
+  "snapshot_file": "133690-92-3__chemscene_CS0944136.json"
+}

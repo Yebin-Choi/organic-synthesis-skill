@@ -1,0 +1,14 @@
+{
+ "cas": "456-42-8",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "",
+ "url": "https://www.sigmaaldrich.com/KR/ko/search/456-42-8?type=cas_number",
+ "found": false,
+ "fetched_at": "2026-12-16T05:52:29+00:00",
+ "method": "browser_capture",
+ "note": "CAS 검색 0건. 페이지가 '일치하는 사항을 찾을 수 없습니다' 를 냈다",
+ "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "raw_chars": 0,
+ "raw_text": "",
+ "snapshot_file": "extra/cost/snapshots/456-42-8__search.json"
+}

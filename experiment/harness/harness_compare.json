@@ -1,0 +1,144 @@
+{
+ "created_at": "2026-12-16T07:27:02.481852+00:00",
+ "question": "같은 skill 폴더를 하네스만 바꿔 돌려도 보고서가 재현되는가",
+ "scored_with": "scripts/check_numbers.py 의 게이트 23개",
+ "summary": {
+  "paste": {
+   "runs": 3,
+   "all_gates": 0,
+   "gates_passed_min": 19,
+   "gates_passed_max": 21,
+   "distinct_reports": 3,
+   "pages_min": 6.6,
+   "pages_max": 6.7,
+   "prompt_tokens_mean": 29735,
+   "seconds_mean": 103.1,
+   "failed_gates_seen": [
+    "every_figure_and_table_has_a_note",
+    "no_interpuncts",
+    "no_sentence_hides_its_number",
+    "within_sentence_caps"
+   ]
+  },
+  "tools": {
+   "runs": 2,
+   "all_gates": 2,
+   "gates_passed_min": 23,
+   "gates_passed_max": 23,
+   "distinct_reports": 2,
+   "pages_min": 6.3,
+   "pages_max": 6.5,
+   "prompt_tokens_mean": 291510,
+   "seconds_mean": 701.5,
+   "failed_gates_seen": []
+  }
+ },
+ "runs": [
+  {
+   "mode": "paste",
+   "run": 1,
+   "ok": true,
+   "seconds": 62.5,
+   "passed": false,
+   "gates_passed": 19,
+   "gates_total": 23,
+   "gates_failed": [
+    "within_sentence_caps",
+    "no_sentence_hides_its_number",
+    "no_interpuncts",
+    "every_figure_and_table_has_a_note"
+   ],
+   "prompt_tokens": 29735,
+   "completion_tokens": 16960,
+   "revisions": 0,
+   "read_check_all_present": null,
+   "estimated_pages": 6.6,
+   "characters": 8801,
+   "report_sha256": "277d3ae8504bf7dc"
+  },
+  {
+   "mode": "paste",
+   "run": 2,
+   "ok": true,
+   "seconds": 137.1,
+   "passed": false,
+   "gates_passed": 21,
+   "gates_total": 23,
+   "gates_failed": [
+    "no_sentence_hides_its_number",
+    "no_interpuncts"
+   ],
+   "prompt_tokens": 29735,
+   "completion_tokens": 34636,
+   "revisions": 0,
+   "read_check_all_present": null,
+   "estimated_pages": 6.7,
+   "characters": 9287,
+   "report_sha256": "68ddcf0206a68bb8"
+  },
+  {
+   "mode": "paste",
+   "run": 3,
+   "ok": true,
+   "seconds": 109.7,
+   "passed": false,
+   "gates_passed": 19,
+   "gates_total": 23,
+   "gates_failed": [
+    "within_sentence_caps",
+    "no_sentence_hides_its_number",
+    "no_interpuncts",
+    "every_figure_and_table_has_a_note"
+   ],
+   "prompt_tokens": 29735,
+   "completion_tokens": 28750,
+   "revisions": 0,
+   "read_check_all_present": null,
+   "estimated_pages": 6.6,
+   "characters": 9164,
+   "report_sha256": "0e07315f01d81dfb"
+  },
+  {
+   "mode": "tools",
+   "run": 1,
+   "ok": true,
+   "seconds": 286.9,
+   "passed": true,
+   "gates_passed": 23,
+   "gates_total": 23,
+   "gates_failed": [],
+   "prompt_tokens": 161129,
+   "completion_tokens": 70196,
+   "revisions": 2,
+   "read_check_all_present": true,
+   "estimated_pages": 6.3,
+   "characters": 8333,
+   "report_sha256": "3421c62299b28ee4"
+  },
+  {
+   "mode": "tools",
+   "run": 2,
+   "ok": false,
+   "seconds": 392.7,
+   "error": "tline.md\"\n   },\n   \"result_chars\": 127,\n   \"refused\": false\n  },\n  {\n   \"turn\": 9,\n   \"tool\": \"read_file\",\n   \"args\": {\n    \"path\": \"skill/references/facts.json\"\n   },\n   \"result_chars\": 120,\n   \"refused\": false\n  },\n  {\n   \"turn\": 9,\n   \"tool\": \"read_file\",\n   \"args\": {\n    \"path\": \"skill/references/pipeline.md\"\n   },\n   \"result_chars\": 121,\n   \"refused\": false\n  },\n  {\n   \"turn\": 9,\n   \"tool\": \"read_file\",\n   \"args\": {\n    \"path\": \"skill/references/report_template.md\"\n   },\n   \"result_chars\": 128,\n   \"refused\": false\n  },\n  {\n   \"turn\": 10,\n   \"tool_calls\": 0,\n   \"content_chars\": 1\n  }\n ]\n}\n"
+  },
+  {
+   "mode": "tools",
+   "run": 3,
+   "ok": true,
+   "seconds": 1116.0,
+   "passed": true,
+   "gates_passed": 23,
+   "gates_total": 23,
+   "gates_failed": [],
+   "prompt_tokens": 421892,
+   "completion_tokens": 300864,
+   "revisions": 2,
+   "read_check_all_present": true,
+   "estimated_pages": 6.5,
+   "characters": 9098,
+   "report_sha256": "8c809c7529b7e5aa"
+  }
+ ],
+ "code_sha256": "df91edb102812a6c100c01c5764334d150d63389f7423db178bb0da7c956ca24"
+}

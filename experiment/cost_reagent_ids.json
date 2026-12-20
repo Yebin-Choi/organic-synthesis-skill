@@ -1,0 +1,100 @@
+[
+ {
+  "smiles": "CCN(C(C)C)C(C)C",
+  "ko": "다이아이소프로필에틸아민",
+  "en": "N,N-diisopropylethylamine",
+  "kind": "염기",
+  "cas": "7087-68-5",
+  "cid": 81531
+ },
+ {
+  "smiles": "CN(C)[P+](On1nnc2ccccc21)(N(C)C)N(C)C.F[P-](F)(F)(F)(F)F",
+  "ko": "BOP",
+  "en": "benzotriazol-1-yloxytris(dimethylamino)phosphonium hexafluorophosphate",
+  "kind": "커플링 시약",
+  "cas": "56602-33-6",
+  "cid": 151348
+ },
+ {
+  "smiles": "O=C(O[Na])O[Na]",
+  "ko": "탄산나트륨",
+  "en": "sodium carbonate",
+  "kind": "염기",
+  "cas": "497-19-8",
+  "cid": 516885,
+  "cas_source": "PubChem 가 이 표기에서 CAS 를 돌려주지 않아 손으로 적었다"
+ },
+ {
+  "smiles": "CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+]",
+  "ko": "트라이아세톡시수소화붕소나트륨",
+  "en": "sodium triacetoxyborohydride",
+  "kind": "환원제",
+  "cas": "56553-60-7",
+  "cid": 5049666
+ },
+ {
+  "smiles": "O=C(O[K])O[K]",
+  "ko": "탄산칼륨",
+  "en": "potassium carbonate",
+  "kind": "염기",
+  "cas": "584-08-7",
+  "cid": 516886,
+  "cas_source": "PubChem 가 이 표기에서 CAS 를 돌려주지 않아 손으로 적었다"
+ },
+ {
+  "smiles": "CCN(CC)CC",
+  "ko": "트라이에틸아민",
+  "en": "triethylamine",
+  "kind": "염기",
+  "cas": "121-44-8",
+  "cid": 8471
+ },
+ {
+  "smiles": "O=P(Cl)(Cl)Cl",
+  "ko": "옥시염화인",
+  "en": "phosphoryl chloride",
+  "kind": "할로젠화 시약",
+  "cas": "10025-87-3",
+  "cid": 24813
+ },
+ {
+  "smiles": "[BH3-]C#N.[Na+]",
+  "ko": "사이아노수소화붕소나트륨",
+  "en": "sodium cyanoborohydride",
+  "kind": "환원제",
+  "cas": "25895-60-7",
+  "cid": 5003444
+ },
+ {
+  "smiles": "CC(=O)O",
+  "ko": "아세트산",
+  "en": "acetic acid",
+  "kind": "산",
+  "cas": "64-19-7",
+  "cid": 176
+ },
+ {
+  "smiles": "CCCC[Sn](=O)CCCC",
+  "ko": "다이뷰틸주석 산화물",
+  "en": "dibutyltin oxide",
+  "kind": "촉매",
+  "cas": "818-08-6",
+  "cid": 61221
+ },
+ {
+  "smiles": "O=C([O-])[O-].[K+].[K+]",
+  "ko": "탄산칼륨",
+  "en": "potassium carbonate",
+  "kind": "염기",
+  "cas": "584-08-7",
+  "cas_source": "표기만 다른 같은 물질"
+ },
+ {
+  "smiles": "O=C([O-])[O-].[Na+].[Na+]",
+  "ko": "탄산나트륨",
+  "en": "sodium carbonate",
+  "kind": "염기",
+  "cas": "497-19-8",
+  "cas_source": "표기만 다른 같은 물질"
+ }
+]

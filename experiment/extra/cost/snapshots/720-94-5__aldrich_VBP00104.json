@@ -1,0 +1,14 @@
+{
+ "cas": "720-94-5",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "aldrich/VBP00104",
+ "url": "https://www.sigmaaldrich.com/KR/ko/product/aldrich/VBP00104",
+ "found": true,
+ "fetched_at": "2026-12-15T06:53:04+00:00",
+ "method": "browser_capture",
+ "note": "AldrichCPR 품목. 페이지에 가격표가 비어 있고 '가격 및 재고 정보를 현재 이용할 수 없음' 이라고만 나온다",
+ "raw_sha256": "1c390c9c7dffce3f48933bfaba567983cb5fcebdc8a3bd77874eab7da8e35d93",
+ "raw_chars": 172,
+ "raw_text": "사이즈/SKU\t재고 정보\t가격 (VAT 별도)\n제품정보 (DICE 배송 시 비용 별도)\n실험식(Hill 표기법):\nC11H9F3O2\nCAS 번호:\n720-94-5\nMolecular Weight:\n230.18\n로그인에서 가격을 확인하세요\n가격 및 재고 정보를 현재 이용할 수 없음 고객지원팀으로 연락바랍니다.\n",
+ "snapshot_file": "extra/cost/snapshots/720-94-5__aldrich_VBP00104.json"
+}

@@ -1,0 +1,12 @@
+report/report.md
+report/*.final.md
+report/*.gate.json
+report/*.receipt.json
+report/*.progress.json
+*.log
+__pycache__/
+*.pyc
+.env
+set_keys.ps1
+*.key
+.omc/

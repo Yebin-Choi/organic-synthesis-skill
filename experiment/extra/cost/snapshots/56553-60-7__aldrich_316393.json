@@ -1,0 +1,14 @@
+{
+ "cas": "56553-60-7",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "aldrich/316393",
+ "url": "https://www.sigmaaldrich.com/KR/ko/product/aldrich/316393",
+ "found": true,
+ "fetched_at": "2026-12-15T06:51:40+00:00",
+ "method": "browser_capture",
+ "note": "",
+ "raw_sha256": "5ffe09ec5470917cf0a9463d5ae850a00e72bf5b42ab633edab5b41478d79983",
+ "raw_chars": 292,
+ "raw_text": "사이즈/SKU\t재고 정보\t가격 (VAT 별도)\n\n25 g\n316393-25G\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩166,663\n\n100 g\n316393-100G\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩516,635\n\n500 g\n316393-500G\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩1,312,294\n\n1 kg\n316393-1KG\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩2,421,080\n\n25 kg\n316393-25KG\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩12,532,510\n제품정보 (DICE 배송 시 비용 별도)\n",
+ "snapshot_file": "extra/cost/snapshots/56553-60-7__aldrich_316393.json"
+}

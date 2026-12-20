@@ -1,0 +1,14 @@
+{
+ "cas": "73096-42-1",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "",
+ "url": "https://www.sigmaaldrich.com/KR/ko/search/73096-42-1?type=cas_number",
+ "found": false,
+ "fetched_at": "2026-12-16T05:53:33+00:00",
+ "method": "browser_capture",
+ "note": "CAS 검색 0건. 5-(2-bromophenyl)-1H-tetrazole, 판매 품목 없음",
+ "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "raw_chars": 0,
+ "raw_text": "",
+ "snapshot_file": "extra/cost/snapshots/73096-42-1__search.json"
+}

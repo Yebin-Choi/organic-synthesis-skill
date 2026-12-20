@@ -1,0 +1,14 @@
+{
+ "cas": "4648-54-8",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "aldrich/155071",
+ "url": "https://www.sigmaaldrich.com/KR/ko/product/aldrich/155071",
+ "found": true,
+ "fetched_at": "2026-12-15T06:52:20+00:00",
+ "method": "browser_capture",
+ "note": "",
+ "raw_sha256": "abf88384015db88f8ffe54a97e269e0ae343344965a0c7d907c46b7cc7715bb5",
+ "raw_chars": 210,
+ "raw_text": "사이즈/SKU\t재고 정보\t가격 (VAT 별도)\n\n10 g\n155071-10G\t\n\n오늘 배송 가능재고 수량 조회Seoul Warehouse South Korea\n\n\t\n₩215,079\n\n50 g\n155071-50G\t\n\n예상 입고일2026년 12월 31일재고 수량 조회Seoul Warehouse South Korea\n\n\t\n₩618,643\n제품정보 (DICE 배송 시 비용 별도)\n",
+ "snapshot_file": "extra/cost/snapshots/4648-54-8__aldrich_155071.json"
+}

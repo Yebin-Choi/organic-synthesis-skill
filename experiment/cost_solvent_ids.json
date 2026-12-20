@@ -1,0 +1,111 @@
+[
+ {
+  "smiles": "O",
+  "en": "water",
+  "ko": "물",
+  "kind": "용매",
+  "cas": "7732-18-5",
+  "cid": 962,
+  "cas_source": "PubChem 동의어 목록 (CID 962)"
+ },
+ {
+  "smiles": "CO",
+  "en": "methanol",
+  "ko": "메탄올",
+  "kind": "용매",
+  "cas": "67-56-1",
+  "cid": 887,
+  "cas_source": "PubChem 동의어 목록 (CID 887)",
+  "cas_other": [
+   "77810-22-1"
+  ]
+ },
+ {
+  "smiles": "ClCCl",
+  "en": "dichloromethane",
+  "ko": "다이클로로메테인",
+  "kind": "용매",
+  "cas": "75-09-2",
+  "cid": 6344,
+  "cas_source": "PubChem 동의어 목록 (CID 6344)"
+ },
+ {
+  "smiles": "CCO",
+  "en": "ethanol",
+  "ko": "에탄올",
+  "kind": "용매",
+  "cas": "64-17-5",
+  "cid": 702,
+  "cas_source": "PubChem 동의어 목록 (CID 702)",
+  "cas_other": [
+   "42845-45-4"
+  ]
+ },
+ {
+  "smiles": "CN(C)C=O",
+  "en": "N,N-dimethylformamide",
+  "ko": "다이메틸폼아마이드",
+  "kind": "용매",
+  "cas": "68-12-2",
+  "cid": 6228,
+  "cas_source": "PubChem 동의어 목록 (CID 6228)"
+ },
+ {
+  "smiles": "CS(C)=O",
+  "en": "dimethyl sulfoxide",
+  "ko": "다이메틸설폭사이드",
+  "kind": "용매",
+  "cas": "67-68-5",
+  "cid": 679,
+  "cas_source": "PubChem 동의어 목록 (CID 679)",
+  "cas_other": [
+   "8070-53-9"
+  ]
+ },
+ {
+  "smiles": "c1ccncc1",
+  "en": "pyridine",
+  "ko": "피리딘",
+  "kind": "용매",
+  "cas": "110-86-1",
+  "cid": 1049,
+  "cas_source": "PubChem 동의어 목록 (CID 1049)",
+  "cas_other": [
+   "25013-01-8"
+  ]
+ },
+ {
+  "smiles": "C1CCOC1",
+  "en": "tetrahydrofuran",
+  "ko": "테트라하이드로퓨란",
+  "kind": "용매",
+  "cas": "109-99-9",
+  "cid": 8028,
+  "cas_source": "PubChem 동의어 목록 (CID 8028)"
+ },
+ {
+  "smiles": "Cc1ccccc1",
+  "en": "toluene",
+  "ko": "톨루엔",
+  "kind": "용매",
+  "cas": "108-88-3",
+  "cid": 1140,
+  "cas_source": "PubChem 동의어 목록 (CID 1140)",
+  "cas_other": [
+   "22904-44-5",
+   "25013-04-1"
+  ]
+ },
+ {
+  "smiles": "C1COCCO1",
+  "en": "1,4-dioxane",
+  "ko": "1,4-다이옥세인",
+  "kind": "용매",
+  "cas": "123-91-1",
+  "cid": 31275,
+  "cas_source": "PubChem 동의어 목록 (CID 31275)",
+  "cas_other": [
+   "28552-22-9"
+  ]
+ }
+]

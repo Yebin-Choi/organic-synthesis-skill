@@ -1,0 +1,657 @@
+{
+  "source": "results/cost/cost.json 의 단가를 경로 3개 전부의 출발물질에 다시 붙인 것",
+  "queried_on": "2026-12-15~2026-12-16",
+  "metric": "재료비 총액이 아니라 출발물질 중 단가가 잡히는 비율을 쓴다. 후보 다섯 중 넷이 총액을 못 내기 때문이다.",
+  "comparability_warning": "처음에는 경로 0 의 출발물질만 조회해서, 경로 0 이 거저 유리해 보였다. 지금은 경로 세 개의 출발물질을 모두 조회했다. 그래도 이 값으로 경로를 고르지 않는다. comparable 이 참인 경로끼리만 견줄 수 있다.",
+  "n_routes": 15,
+  "routes": [
+    {
+      "candidate": "acetaminophen",
+      "route_rank": 0,
+      "steps": 1,
+      "n_leaves": 2,
+      "n_priced": 2,
+      "priced_complete": true,
+      "n_not_queried": 0,
+      "material_krw": 35.8,
+      "material_krw_partial": 35.8,
+      "sourcing_ratio": 1.0,
+      "comparable": true,
+      "leaves": [
+        {
+          "smiles": "CC(=O)OC(C)=O",
+          "name_en": "ACETIC ANHYDRIDE",
+          "cas": "108-24-7",
+          "mw": 102.09,
+          "krw_per_g": 117.6,
+          "krw_for_scale": 12.0,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "Nc1ccc(O)cc1",
+          "name_en": "4-aminophenol",
+          "cas": "123-30-8",
+          "mw": 109.13,
+          "krw_per_g": 218.0,
+          "krw_for_scale": 23.8,
+          "status": "단가 있음"
+        }
+      ]
+    },
+    {
+      "candidate": "acetaminophen",
+      "route_rank": 1,
+      "steps": 1,
+      "n_leaves": 2,
+      "n_priced": 2,
+      "priced_complete": true,
+      "n_not_queried": 0,
+      "material_krw": 204.5,
+      "material_krw_partial": 204.5,
+      "sourcing_ratio": 1.0,
+      "comparable": true,
+      "leaves": [
+        {
+          "smiles": "CC(=O)OC(C)=O",
+          "name_en": "ACETIC ANHYDRIDE",
+          "cas": "108-24-7",
+          "mw": 102.09,
+          "krw_per_g": 117.6,
+          "krw_for_scale": 12.0,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "O=[N+]([O-])c1ccc(O)cc1",
+          "name_en": "4-Nitrophenol",
+          "cas": "100-02-7",
+          "mw": 139.11,
+          "krw_per_g": 1383.5,
+          "krw_for_scale": 192.5,
+          "status": "단가 있음"
+        }
+      ]
+    },
+    {
+      "candidate": "acetaminophen",
+      "route_rank": 2,
+      "steps": 1,
+      "n_leaves": 1,
+      "n_priced": 1,
+      "priced_complete": true,
+      "n_not_queried": 0,
+      "material_krw": 180.2,
+      "material_krw_partial": 180.2,
+      "sourcing_ratio": 1.0,
+      "comparable": true,
+      "leaves": [
+        {
+          "smiles": "COc1ccc(NC(C)=O)cc1",
+          "name_en": "N-(4-Methoxyphenyl)acetamide",
+          "cas": "51-66-1",
+          "mw": 165.19,
+          "krw_per_g": 1090.8,
+          "krw_for_scale": 180.2,
+          "status": "단가 있음"
+        }
+      ]
+    },
+    {
+      "candidate": "celecoxib",
+      "route_rank": 0,
+      "steps": 1,
+      "n_leaves": 2,
+      "n_priced": 2,
+      "priced_complete": true,
+      "n_not_queried": 0,
+      "material_krw": 17699.2,
+      "material_krw_partial": 17699.2,
+      "sourcing_ratio": 1.0,
+      "comparable": true,
+      "leaves": [
+        {
+          "smiles": "Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1",
+          "name_en": "720-94-5",
+          "cas": "720-94-5",
+          "mw": 230.18,
+          "krw_per_g": 7464.0,
+          "krw_for_scale": 1718.1,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "NNc1ccc(S(N)(=O)=O)cc1",
+          "name_en": "p-Hydrazinobenzenesulphonamide",
+          "cas": "4392-54-5",
+          "mw": 187.22,
+          "krw_per_g": 85360.0,
+          "krw_for_scale": 15981.1,
+          "status": "단가 있음"
+        }
+      ]
+    },
+    {
+      "candidate": "celecoxib",
+      "route_rank": 1,
+      "steps": 1,
+      "n_leaves": 2,
+      "n_priced": 2,
+      "priced_complete": true,
+      "n_not_queried": 0,
+      "material_krw": 17699.2,
+      "material_krw_partial": 17699.2,
+      "sourcing_ratio": 1.0,
+      "comparable": true,
+      "leaves": [
+        {
+          "smiles": "Cc1ccc(C(=O)C=C(O)C(F)(F)F)cc1",
+          "name_en": "Celecoxib Impurity 26",
+          "cas": "720-94-5",
+          "mw": 230.18,
+          "krw_per_g": 7464.0,
+          "krw_for_scale": 1718.1,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "NNc1ccc(S(N)(=O)=O)cc1",
+          "name_en": "p-Hydrazinobenzenesulphonamide",
+          "cas": "4392-54-5",
+          "mw": 187.22,
+          "krw_per_g": 85360.0,
+          "krw_for_scale": 15981.1,
+          "status": "단가 있음"
+        }
+      ]
+    },
+    {
+      "candidate": "celecoxib",
+      "route_rank": 2,
+      "steps": 1,
+      "n_leaves": 3,
+      "n_priced": 3,
+      "priced_complete": true,
+      "n_not_queried": 0,
+      "material_krw": 16280.6,
+      "material_krw_partial": 16280.6,
+      "sourcing_ratio": 1.0,
+      "comparable": true,
+      "leaves": [
+        {
+          "smiles": "CC(=O)c1ccc(C)cc1",
+          "name_en": "4'-Methylacetophenone",
+          "cas": "122-00-9",
+          "mw": 134.18,
+          "krw_per_g": 342.5,
+          "krw_for_scale": 46.0,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "CCOC(=O)C(F)(F)F",
+          "name_en": "ETHYL TRIFLUOROACETATE",
+          "cas": "383-63-1",
+          "mw": 142.08,
+          "krw_per_g": 1784.4,
+          "krw_for_scale": 253.5,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "NNc1ccc(S(N)(=O)=O)cc1",
+          "name_en": "p-Hydrazinobenzenesulphonamide",
+          "cas": "4392-54-5",
+          "mw": 187.22,
+          "krw_per_g": 85360.0,
+          "krw_for_scale": 15981.1,
+          "status": "단가 있음"
+        }
+      ]
+    },
+    {
+      "candidate": "imatinib",
+      "route_rank": 0,
+      "steps": 2,
+      "n_leaves": 3,
+      "n_priced": 2,
+      "priced_complete": false,
+      "n_not_queried": 0,
+      "material_krw": null,
+      "material_krw_partial": 4817.0,
+      "sourcing_ratio": 0.667,
+      "comparable": true,
+      "leaves": [
+        {
+          "smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1",
+          "name_en": "4-(4-Methyl-1-piperazinylmethyl)benzoic Acid",
+          "cas": "106261-48-7",
+          "mw": 234.3,
+          "krw_per_g": 20072.0,
+          "krw_for_scale": 4702.9,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1",
+          "name_en": "2-(methylsulfonyl)-4-(pyridin-3-yl)pyrimidine",
+          "cas": "637354-25-7",
+          "mw": 235.27,
+          "krw_per_g": null,
+          "krw_for_scale": null,
+          "status": "조회했으나 판매 없음"
+        },
+        {
+          "smiles": "Cc1ccc(N)cc1N",
+          "name_en": "2,4-Diaminotoluene",
+          "cas": "95-80-7",
+          "mw": 122.17,
+          "krw_per_g": 934.2,
+          "krw_for_scale": 114.1,
+          "status": "단가 있음"
+        }
+      ]
+    },
+    {
+      "candidate": "imatinib",
+      "route_rank": 1,
+      "steps": 3,
+      "n_leaves": 4,
+      "n_priced": 2,
+      "priced_complete": false,
+      "n_not_queried": 0,
+      "material_krw": null,
+      "material_krw_partial": 4817.0,
+      "sourcing_ratio": 0.5,
+      "comparable": true,
+      "leaves": [
+        {
+          "smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1",
+          "name_en": "4-(4-Methyl-1-piperazinylmethyl)benzoic Acid",
+          "cas": "106261-48-7",
+          "mw": 234.3,
+          "krw_per_g": 20072.0,
+          "krw_for_scale": 4702.9,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1",
+          "name_en": "2-(methylsulfonyl)-4-(pyridin-3-yl)pyrimidine",
+          "cas": "637354-25-7",
+          "mw": 235.27,
+          "krw_per_g": null,
+          "krw_for_scale": null,
+          "status": "조회했으나 판매 없음"
+        },
+        {
+          "smiles": "Cc1ccc(N)cc1N",
+          "name_en": "2,4-Diaminotoluene",
+          "cas": "95-80-7",
+          "mw": 122.17,
+          "krw_per_g": 934.2,
+          "krw_for_scale": 114.1,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "O=S(Cl)Cl",
+          "name_en": "THIONYL CHLORIDE",
+          "cas": "7719-09-7",
+          "mw": 118.97,
+          "krw_per_g": null,
+          "krw_for_scale": null,
+          "status": "조회했으나 판매 없음"
+        }
+      ]
+    },
+    {
+      "candidate": "imatinib",
+      "route_rank": 2,
+      "steps": 3,
+      "n_leaves": 4,
+      "n_priced": 3,
+      "priced_complete": false,
+      "n_not_queried": 0,
+      "material_krw": null,
+      "material_krw_partial": 4908.0,
+      "sourcing_ratio": 0.75,
+      "comparable": true,
+      "leaves": [
+        {
+          "smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1",
+          "name_en": "4-(4-Methyl-1-piperazinylmethyl)benzoic Acid",
+          "cas": "106261-48-7",
+          "mw": 234.3,
+          "krw_per_g": 20072.0,
+          "krw_for_scale": 4702.9,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1",
+          "name_en": "2-(methylsulfonyl)-4-(pyridin-3-yl)pyrimidine",
+          "cas": "637354-25-7",
+          "mw": 235.27,
+          "krw_per_g": null,
+          "krw_for_scale": null,
+          "status": "조회했으나 판매 없음"
+        },
+        {
+          "smiles": "Cc1ccc(N)cc1N",
+          "name_en": "2,4-Diaminotoluene",
+          "cas": "95-80-7",
+          "mw": 122.17,
+          "krw_per_g": 934.2,
+          "krw_for_scale": 114.1,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "O=C(Cl)C(=O)Cl",
+          "name_en": "Oxalyl chloride",
+          "cas": "79-37-8",
+          "mw": 126.93,
+          "krw_per_g": 717.2,
+          "krw_for_scale": 91.0,
+          "status": "단가 있음"
+        }
+      ]
+    },
+    {
+      "candidate": "lapatinib",
+      "route_rank": 0,
+      "steps": 3,
+      "n_leaves": 4,
+      "n_priced": 3,
+      "priced_complete": false,
+      "n_not_queried": 0,
+      "material_krw": null,
+      "material_krw_partial": 3748.5,
+      "sourcing_ratio": 0.75,
+      "comparable": true,
+      "leaves": [
+        {
+          "smiles": "CS(=O)(=O)CCN",
+          "name_en": "49773-20-8",
+          "cas": "49773-20-8",
+          "mw": 123.18,
+          "krw_per_g": 19223.0,
+          "krw_for_scale": 2367.9,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "Fc1cccc(CBr)c1",
+          "name_en": "3-Fluorobenzyl bromide",
+          "cas": "456-41-7",
+          "mw": 189.03,
+          "krw_per_g": 3608.0,
+          "krw_for_scale": 682.0,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "Nc1ccc(O)c(Cl)c1",
+          "name_en": "4-Amino-2-chlorophenol",
+          "cas": "3964-52-1",
+          "mw": 143.57,
+          "krw_per_g": 4866.0,
+          "krw_for_scale": 698.6,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1",
+          "name_en": "1334953-71-7",
+          "cas": "1334953-71-7",
+          "mw": 240.22,
+          "krw_per_g": null,
+          "krw_for_scale": null,
+          "status": "조회했으나 판매 없음"
+        }
+      ]
+    },
+    {
+      "candidate": "lapatinib",
+      "route_rank": 1,
+      "steps": 3,
+      "n_leaves": 4,
+      "n_priced": 2,
+      "priced_complete": false,
+      "n_not_queried": 0,
+      "material_krw": null,
+      "material_krw_partial": 3066.5,
+      "sourcing_ratio": 0.5,
+      "comparable": true,
+      "leaves": [
+        {
+          "smiles": "CS(=O)(=O)CCN",
+          "name_en": "49773-20-8",
+          "cas": "49773-20-8",
+          "mw": 123.18,
+          "krw_per_g": 19223.0,
+          "krw_for_scale": 2367.9,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "Fc1cccc(CCl)c1",
+          "name_en": "3-Fluorobenzyl chloride",
+          "cas": "456-42-8",
+          "mw": 144.58,
+          "krw_per_g": null,
+          "krw_for_scale": null,
+          "status": "조회했으나 판매 없음"
+        },
+        {
+          "smiles": "Nc1ccc(O)c(Cl)c1",
+          "name_en": "4-Amino-2-chlorophenol",
+          "cas": "3964-52-1",
+          "mw": 143.57,
+          "krw_per_g": 4866.0,
+          "krw_for_scale": 698.6,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1",
+          "name_en": "1334953-71-7",
+          "cas": "1334953-71-7",
+          "mw": 240.22,
+          "krw_per_g": null,
+          "krw_for_scale": null,
+          "status": "조회했으나 판매 없음"
+        }
+      ]
+    },
+    {
+      "candidate": "lapatinib",
+      "route_rank": 2,
+      "steps": 3,
+      "n_leaves": 4,
+      "n_priced": 3,
+      "priced_complete": false,
+      "n_not_queried": 0,
+      "material_krw": null,
+      "material_krw_partial": 4262.2,
+      "sourcing_ratio": 0.75,
+      "comparable": true,
+      "leaves": [
+        {
+          "smiles": "CS(=O)(=O)CCN",
+          "name_en": "49773-20-8",
+          "cas": "49773-20-8",
+          "mw": 123.18,
+          "krw_per_g": 19223.0,
+          "krw_for_scale": 2367.9,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "Nc1ccc(O)c(Cl)c1",
+          "name_en": "4-Amino-2-chlorophenol",
+          "cas": "3964-52-1",
+          "mw": 143.57,
+          "krw_per_g": 4866.0,
+          "krw_for_scale": 698.6,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1",
+          "name_en": "1334953-71-7",
+          "cas": "1334953-71-7",
+          "mw": 240.22,
+          "krw_per_g": null,
+          "krw_for_scale": null,
+          "status": "조회했으나 판매 없음"
+        },
+        {
+          "smiles": "OCc1cccc(F)c1",
+          "name_en": "3-Fluorobenzyl alcohol",
+          "cas": "456-47-3",
+          "mw": 126.13,
+          "krw_per_g": 9480.2,
+          "krw_for_scale": 1195.7,
+          "status": "단가 있음"
+        }
+      ]
+    },
+    {
+      "candidate": "valsartan",
+      "route_rank": 0,
+      "steps": 3,
+      "n_leaves": 4,
+      "n_priced": 3,
+      "priced_complete": false,
+      "n_not_queried": 0,
+      "material_krw": null,
+      "material_krw_partial": 12164.1,
+      "sourcing_ratio": 0.75,
+      "comparable": true,
+      "leaves": [
+        {
+          "smiles": "CC(C)C(=O)C(=O)O",
+          "name_en": "3-Methyl-2-oxobutanoic acid",
+          "cas": "759-05-7",
+          "mw": 116.12,
+          "krw_per_g": 82360.0,
+          "krw_for_scale": 9563.6,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "CCCCC(=O)Cl",
+          "name_en": "Valeryl chloride",
+          "cas": "638-29-9",
+          "mw": 120.58,
+          "krw_per_g": 1017.0,
+          "krw_for_scale": 122.6,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "C[Si](C)(C)N=[N+]=[N-]",
+          "name_en": "azidotrimethylsilane",
+          "cas": "4648-54-8",
+          "mw": 115.21,
+          "krw_per_g": 21507.9,
+          "krw_for_scale": 2477.9,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "N#Cc1ccccc1-c1ccc(CN)cc1",
+          "name_en": "133690-92-3",
+          "cas": "133690-92-3",
+          "mw": 208.26,
+          "krw_per_g": null,
+          "krw_for_scale": null,
+          "status": "조회했으나 판매 없음"
+        }
+      ]
+    },
+    {
+      "candidate": "valsartan",
+      "route_rank": 1,
+      "steps": 3,
+      "n_leaves": 4,
+      "n_priced": 4,
+      "priced_complete": true,
+      "n_not_queried": 0,
+      "material_krw": 66927.6,
+      "material_krw_partial": 66927.6,
+      "sourcing_ratio": 1.0,
+      "comparable": true,
+      "leaves": [
+        {
+          "smiles": "CC(C)C(=O)C(=O)O",
+          "name_en": "3-Methyl-2-oxobutanoic acid",
+          "cas": "759-05-7",
+          "mw": 116.12,
+          "krw_per_g": 82360.0,
+          "krw_for_scale": 9563.6,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "CCCCC(=O)Cl",
+          "name_en": "Valeryl chloride",
+          "cas": "638-29-9",
+          "mw": 120.58,
+          "krw_per_g": 1017.0,
+          "krw_for_scale": 122.6,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "NCc1ccc(Br)cc1",
+          "name_en": "4-Bromobenzylamine",
+          "cas": "3959-07-7",
+          "mw": 186.05,
+          "krw_per_g": 2140.4,
+          "krw_for_scale": 398.2,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "OB(O)c1ccccc1-c1nn[nH]n1",
+          "name_en": "2-(Tetrazol-5-yl)phenylboronic acid",
+          "cas": "155884-01-8",
+          "mw": 189.97,
+          "krw_per_g": 299222.0,
+          "krw_for_scale": 56843.2,
+          "status": "단가 있음"
+        }
+      ]
+    },
+    {
+      "candidate": "valsartan",
+      "route_rank": 2,
+      "steps": 3,
+      "n_leaves": 4,
+      "n_priced": 3,
+      "priced_complete": false,
+      "n_not_queried": 0,
+      "material_krw": null,
+      "material_krw_partial": 18579.3,
+      "sourcing_ratio": 0.75,
+      "comparable": true,
+      "leaves": [
+        {
+          "smiles": "Brc1ccccc1-c1nn[nH]n1",
+          "name_en": "5-(2-Bromophenyl)-1H-tetrazole",
+          "cas": "73096-42-1",
+          "mw": 225.05,
+          "krw_per_g": null,
+          "krw_for_scale": null,
+          "status": "조회했으나 판매 없음"
+        },
+        {
+          "smiles": "CC(C)C(=O)C(=O)O",
+          "name_en": "3-Methyl-2-oxobutanoic acid",
+          "cas": "759-05-7",
+          "mw": 116.12,
+          "krw_per_g": 82360.0,
+          "krw_for_scale": 9563.6,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "CC1(C)OB(c2ccc(CN)cc2)OC1(C)C",
+          "name_en": "4-Aminomethylphenylboronic acid pinacol ester",
+          "cas": "138500-88-6",
+          "mw": 233.12,
+          "krw_per_g": 38148.0,
+          "krw_for_scale": 8893.1,
+          "status": "단가 있음"
+        },
+        {
+          "smiles": "CCCCC(=O)Cl",
+          "name_en": "Valeryl chloride",
+          "cas": "638-29-9",
+          "mw": 120.58,
+          "krw_per_g": 1017.0,
+          "krw_for_scale": 122.6,
+          "status": "단가 있음"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+ "stage": "route",
+ "model": "synthex",
+ "내부 모델": "solar-pro-4",
+ "왜 Solar 인가": "개발자가 공개한 저장소는 Gemini 한 가지만 공급자로 둔다. 강의자료는 SynthEx 안쪽 경로 추론 모델을 Solar Pro 4 로 두는 설정을 쓴다. 저자 코드는 고치지 않고 scripts/synthex/solar_client.py 를 같은 자리에 끼워 돌렸다.",
+ "완성 단계": "껐다. 출발물질이 구매 가능한지는 확인되지 않는다",
+ "물질 수": 5,
+ "전략 합계": 15,
+ "경로가 된 전략 합계": 12,
+ "단계가 있는 경로 합계": 10,
+ "끝까지 간 물질": [
+  "acetaminophen",
+  "imatinib",
+  "lapatinib"
+ ],
+ "도중에 멈춘 물질": {
+  "celecoxib": "every item in stage 'reviewed_routes' failed; first failure was RuntimeError: Editor did not submit within 60 turns",
+  "valsartan": "every item in stage 'reviewed_routes' failed; first failure was ValueError: Route Builder exhausted 3 proposals for step 2: step_rationale: unexpected field; remove it. reaction_conditions: unexpected field; remove it."
+ },
+ "경로가 되지 못한 까닭별 건수": {
+  "ValueError": 3
+ },
+ "물질별": {
+  "acetaminophen": {
+   "끝낸 단계": [
+    "strategies",
+    "routes",
+    "reviewed_routes",
+    "analyses",
+    "stitched_routes"
+   ],
+   "마지막 상태": "complete",
+   "멈춘 단계": null,
+   "멈춘 까닭": null,
+   "전략 수": 3,
+   "전략 목록": [
+    "Forming the amide bond via acylation of 4-aminophenol with acetic acid or acetyl chloride.",
+    "Constructing the scaffold through a Buchwald-Hartwig amination between 4-chlorophenol and acetamide.",
+    "Synthesizing the scaffold by nucleophilic aromatic substitution of 4-aminophenol with acetyl chloride."
+   ],
+   "경로가 된 전략 수": 3,
+   "단계가 있는 경로 수": 3,
+   "경로": [
+    {
+     "전략": "Forming the amide bond via acylation of 4-aminophenol with acetic acid or acetyl chloride.",
+     "단계 수": 4,
+     "단계": [
+      "Acylation of 4-aminophenol with acetic acid to form the amide bond.",
+      "Conversion of acetic acid to acetyl chloride to generate a more reactive acylating agent.",
+      "Reduction of 4-nitrophenol to 4-aminophenol",
+      "Nitration of phenol to form 4-nitrophenol"
+     ]
+    },
+    {
+     "전략": "Constructing the scaffold through a Buchwald-Hartwig amination between 4-chlorophenol and acetamide.",
+     "단계 수": 3,
+     "단계": [
+      "Retro-Buchwald-Hartwig amination: disconnection of the C-N bond between the aromatic ring and the amide nitrogen to yield 4-chlorophenol and acetamide.",
+      "Retro-acylation: disconnection of the C-N bond in acetamide to yield acetyl chloride and ammonia.",
+      "Chlorination of phenol to 4-chlorophenol to install the aryl chloride leaving group required for the Buchwald-Hartwig amination."
+     ]
+    },
+    {
+     "전략": "Synthesizing the scaffold by nucleophilic aromatic substitution of 4-aminophenol with acetyl chloride.",
+     "단계 수": 4,
+     "단계": [
+      "Acylation of 4-aminophenol with acetyl chloride to form the target amide.",
+      "Reduction of 4-nitrophenol to 4-aminophenol",
+      "Chlorination of acetic acid to form acetyl chloride",
+      "Nitration of phenol to form 4-nitrophenol."
+     ]
+    }
+   ],
+   "경로가 되지 못한 전략": [],
+   "모델 호출 수": 34,
+   "걸린 시간 (초)": {
+    "strategies": 1.446375,
+    "routes": 661.975919,
+    "reviewed_routes": 278.292219,
+    "analyses": 36.948482,
+    "stitched_routes": 0.001495
+   }
+  },
+  "celecoxib": {
+   "끝낸 단계": [
+    "strategies",
+    "routes"
+   ],
+   "마지막 상태": "failed",
+   "멈춘 단계": "reviewed_routes",
+   "멈춘 까닭": "every item in stage 'reviewed_routes' failed; first failure was RuntimeError: Editor did not submit within 60 turns",
+   "전략 수": 3,
+   "전략 목록": [
+    "Forming the biaryl linkage via a Suzuki-Miyaura cross-coupling between a 4-methylphenylboronic acid derivative and a 2-(trifluoromethyl)-4-(sulfonylphenyl)pyridinium salt or halide.",
+    "Constructing the biaryl scaffold through a direct C-H arylation of a 2-(trifluoromethyl)pyridine with a 4-methyl-2-(sulfonylphenyl)benzene derivative using a palladium catalyst.",
+    "Synthesizing the biaryl core via a nucleophilic aromatic substitution (SNAr) between a 4-methylphenyl nucleophile and a 2-(trifluoromethyl)-4-(sulfonylphenyl)pyridine derivative."
+   ],
+   "경로가 된 전략 수": 3,
+   "단계가 있는 경로 수": 2,
+   "경로": [
+    {
+     "전략": "Forming the biaryl linkage via a Suzuki-Miyaura cross-coupling between a 4-methylphenylboronic acid derivative and a 2-(trifluoromethyl)-4-(sulfonylphenyl)pyridinium salt or halide.",
+     "단계 수": 4,
+     "단계": [
+      "Suzuki-Miyaura disconnection of the biaryl bond between the 4-methylphenyl ring and the heterocyclic ring, yielding 4-methylphenylboronic acid and a halide-substituted heterocyclic precursor.",
+      "Disconnection of the bond between the heterocyclic nitrogen (atom 14) and the phenylsulfonamide ring (atom 15), yielding a 2-iodo-5-(trifluoromethyl)pyrazole precursor and a 4-sulfonylphenyl reagent.",
+      "Retro-iodination of 2-iodo-5-(trifluoromethyl)pyrazole to give 3-(trifluoromethyl)pyrazole and an iodine source.",
+      "Pd-catalyzed borylation of 4-bromotoluene to give 4-methylphenylboronic acid."
+     ]
+    },
+    {
+     "전략": "Constructing the biaryl scaffold through a direct C-H arylation of a 2-(trifluoromethyl)pyridine with a 4-methyl-2-(sulfonylphenyl)benzene derivative using a palladium catalyst.",
+     "단계 수": 0,
+     "단계": []
+    },
+    {
+     "전략": "Synthesizing the biaryl core via a nucleophilic aromatic substitution (SNAr) between a 4-methylphenyl nucleophile and a 2-(trifluoromethyl)-4-(sulfonylphenyl)pyridine derivative.",
+     "단계 수": 3,
+     "단계": [
+      "Disconnect the biaryl bond between the 4-methylphenyl ring and the heterocycle via retro-SNAr, revealing a 4-methylphenyl nucleophile and a 2-(trifluoromethyl)-4-(sulfonylphenyl)pyridine electrophile bearing a leaving group at the site of coupling.",
+      "Disconnect the N-aryl bond between the pyrazole nitrogen (atom 14) and the sulfonylphenyl ring (atom 15) via retro-N-arylation, restoring the free pyrazole NH and treating the sulfonylphenyl ring as a reagent.",
+      "Remove the fluorine leaving group from the 2-position of the pyrazole ring via retro-fluorination, revealing 3-(trifluoromethyl)pyrazole as the precursor."
+     ]
+    }
+   ],
+   "경로가 되지 못한 전략": [],
+   "모델 호출 수": 199,
+   "걸린 시간 (초)": {
+    "strategies": 1.766806,
+    "routes": 635.177432,
+    "reviewed_routes": 6355.865394
+   }
+  },
+  "imatinib": {
+   "끝낸 단계": [
+    "strategies",
+    "routes",
+    "reviewed_routes",
+    "analyses",
+    "stitched_routes"
+   ],
+   "마지막 상태": "complete",
+   "멈춘 단계": null,
+   "멈춘 까닭": null,
+   "전략 수": 3,
+   "전략 목록": [
+    "Forming the biaryl amide bond via palladium-catalyzed Buchwald-Hartwig amination between a bromobenzamide derivative and a 2-aminopyrimidine scaffold.",
+    "Constructing the biaryl linkage through a Suzuki-Miyaura cross-coupling between a boronic acid-functionalized benzamide and a halogenated aminopyrimidine core.",
+    "Synthesizing the biaryl scaffold via a direct C-H arylation of the aminopyrimidine ring with a bromobenzamide precursor using a palladium catalyst."
+   ],
+   "경로가 된 전략 수": 3,
+   "단계가 있는 경로 수": 2,
+   "경로": [
+    {
+     "전략": "Forming the biaryl amide bond via palladium-catalyzed Buchwald-Hartwig amination between a bromobenzamide derivative and a 2-aminopyrimidine scaffold.",
+     "단계 수": 3,
+     "단계": [
+      "Retro-Buchwald-Hartwig disconnection of the aryl–amine bond linking the benzene ring to the pyrimidine scaffold, revealing a bromobenzamide derivative and a 2-aminopyrimidine precursor.",
+      "Retro-cross-coupling disconnection of the C–C bond between the pyrimidine and pyridine rings, revealing 5-bromo-2-aminopyrimidine and pyridine as precursors.",
+      "Retro-amide disconnection of the amide bond in the bromobenzamide derivative, revealing a bromoaniline derivative and a piperazine-substituted benzoic acid."
+     ]
+    },
+    {
+     "전략": "Constructing the biaryl linkage through a Suzuki-Miyaura cross-coupling between a boronic acid-functionalized benzamide and a halogenated aminopyrimidine core.",
+     "단계 수": 5,
+     "단계": [
+      "Suzuki-Miyaura cross-coupling disconnection of the biaryl linkage between the pyrimidine and pyridine rings",
+      "Disconnection of the NH-pyrimidine bond to enable a nucleophilic aromatic substitution or Buchwald-Hartwig amination for constructing the aniline-pyrimidine linkage",
+      "N-alkylation disconnection of the piperazine from the benzamide fragment via cleavage of the benzylic C-N bond",
+      "Amide bond disconnection to separate the benzamide aniline fragment into a diamine benzene and a pyridine-containing acid chloride",
+      "Conversion of the 5-bromomethylpyridine-2-carboxylic acid chloride to the corresponding carboxylic acid"
+     ]
+    },
+    {
+     "전략": "Synthesizing the biaryl scaffold via a direct C-H arylation of the aminopyrimidine ring with a bromobenzamide precursor using a palladium catalyst.",
+     "단계 수": 0,
+     "단계": []
+    }
+   ],
+   "경로가 되지 못한 전략": [],
+   "모델 호출 수": 91,
+   "걸린 시간 (초)": {
+    "strategies": 1.647289,
+    "routes": 803.332714,
+    "reviewed_routes": 591.124722,
+    "analyses": 56.183619,
+    "stitched_routes": 0.001487
+   }
+  },
+  "lapatinib": {
+   "끝낸 단계": [
+    "strategies",
+    "routes",
+    "reviewed_routes",
+    "analyses",
+    "stitched_routes"
+   ],
+   "마지막 상태": "complete",
+   "멈춘 단계": null,
+   "멈춘 까닭": null,
+   "전략 수": 3,
+   "전략 목록": [
+    "Form the biaryl ether linkage via a Suzuki-Miyaura cross-coupling between a protected boronic ester derivative of the fluorophenyl ether fragment and the chloro-substituted pyridine fragment.",
+    "Construct the central pyridine scaffold via a nucleophilic aromatic substitution (SNAr) between a chloropyridine derivative and the amine-containing side chain, followed by biaryl coupling.",
+    "Assemble the core via a palladium-catalyzed Buchwald-Hartwig amination to install the amine side chain onto the pyridine ring, followed by a Suzuki coupling to attach the fluorophenyl ether moiety."
+   ],
+   "경로가 된 전략 수": 1,
+   "단계가 있는 경로 수": 1,
+   "경로": [
+    {
+     "전략": "Construct the central pyridine scaffold via a nucleophilic aromatic substitution (SNAr) between a chloropyridine derivative and the amine-containing side chain, followed by biaryl coupling.",
+     "단계 수": 3,
+     "단계": [
+      "SNAr disconnection of the amine–aryl bond linking the pyrimidine NH to the chlorophenyl ring",
+      "Biaryl ether disconnection of the phenoxy–benzyl bond linking the chlorophenyl ring to the fluorophenylmethyl ether side chain",
+      "Biaryl coupling disconnection of the bond linking the quinazoline phenyl ring to the fused phenyl ring (map 12–13), the key bond that assembles the central heterocyclic scaffold from two aryl fragments"
+     ]
+    }
+   ],
+   "경로가 되지 못한 전략": [
+    {
+     "전략": "Form the biaryl ether linkage via a Suzuki-Miyaura cross-coupling between a protected boronic ester derivative of the fluorophenyl ether fragment and the chloro-substituted pyridine fragment.",
+     "걸린 곳": "ValueError",
+     "메시지": "Route Builder exhausted 3 proposals for step 1: ValueError: No valid JSON object in model response: "
+    },
+    {
+     "전략": "Assemble the core via a palladium-catalyzed Buchwald-Hartwig amination to install the amine side chain onto the pyridine ring, followed by a Suzuki coupling to attach the fluorophenyl ether moiety.",
+     "걸린 곳": "ValueError",
+     "메시지": "Route Builder exhausted 3 proposals for step 2: reaction_conditions: unexpected field; remove it."
+    }
+   ],
+   "모델 호출 수": 67,
+   "걸린 시간 (초)": {
+    "strategies": 1.466544,
+    "routes": 527.953849,
+    "reviewed_routes": 3015.186587,
+    "analyses": 15.813003,
+    "stitched_routes": 0.001419
+   }
+  },
+  "valsartan": {
+   "끝낸 단계": [
+    "strategies",
+    "routes"
+   ],
+   "마지막 상태": "failed",
+   "멈춘 단계": "reviewed_routes",
+   "멈춘 까닭": "every item in stage 'reviewed_routes' failed; first failure was ValueError: Route Builder exhausted 3 proposals for step 2: step_rationale: unexpected field; remove it. reaction_conditions: unexpected field; remove it.",
+   "전략 수": 3,
+   "전략 목록": [
+    "Forming the central piperidine scaffold via a reductive amination between the piperidine precursor and the benzylamine side chain, followed by acylation with the valeryl chloride and esterification.",
+    "Constructing the piperidine ring through a cyclization of a linear amino acid derivative, then installing the benzyl group via nucleophilic substitution and attaching the valeryl and ester groups.",
+    "Synthesizing the scaffold by coupling a pre-formed piperidine carboxylic acid ester with the benzylamine using a peptide coupling reagent, followed by N-acylation with valeryl chloride."
+   ],
+   "경로가 된 전략 수": 2,
+   "단계가 있는 경로 수": 2,
+   "경로": [
+    {
+     "전략": "Constructing the piperidine ring through a cyclization of a linear amino acid derivative, then installing the benzyl group via nucleophilic substitution and attaching the valeryl and ester groups.",
+     "단계 수": 5,
+     "단계": [
+      "Amide bond disconnection to remove the valeryl group from the piperidine nitrogen, revealing a secondary amine precursor.",
+      "Disconnection of the benzyl group from the nitrogen via retro-nucleophilic substitution, revealing a primary amine precursor.",
+      "Disconnection of the carboxylic acid from the amino acid backbone via retro-carboxylation, revealing a primary amine with a terminal methyl group and carbon dioxide.",
+      "Disconnection of the sec-butyl group from the alpha carbon via retro-aldol-type cleavage, revealing a primary amine with a terminal methyl group and acetone.",
+      "Disconnection of the biphenyl bond in the benzyl precursor via retro-cross-coupling, revealing toluene and 2-(1H-1,2,4-triazol-1-yl)phenyl."
+     ]
+    },
+    {
+     "전략": "Synthesizing the scaffold by coupling a pre-formed piperidine carboxylic acid ester with the benzylamine using a peptide coupling reagent, followed by N-acylation with valeryl chloride.",
+     "단계 수": 4,
+     "단계": [
+      "Retro-N-acylation: disconnect the valeryl carbonyl from the tertiary amine nitrogen to reveal the N-benzyl-valine precursor and valeryl chloride.",
+      "Retro-alkylation: disconnect the benzyl group from the nitrogen to reveal benzylamine and valine.",
+      "Retro-alkylation: convert benzyl bromide to benzylamine by disconnecting the C-Br bond and adding a hydrogen, revealing benzylamine as the amine coupling partner.",
+      "Retro-amination: convert the toluene-like benzyl fragment to benzylamine by replacing two benzylic hydrogens with an NH2 group, revealing the free amine coupling partner needed for the peptide coupling step."
+     ]
+    }
+   ],
+   "경로가 되지 못한 전략": [
+    {
+     "전략": "Forming the central piperidine scaffold via a reductive amination between the piperidine precursor and the benzylamine side chain, followed by acylation with the valeryl chloride and esterification.",
+     "걸린 곳": "ValueError",
+     "메시지": "Route Builder exhausted 3 proposals for step 2: step_rationale: unexpected field; remove it. reaction_conditions: unexpected field; remove it."
+    }
+   ],
+   "모델 호출 수": 151,
+   "걸린 시간 (초)": {
+    "strategies": 1.695639,
+    "routes": 1030.464233,
+    "reviewed_routes": 4920.052292
+   }
+  }
+ }
+}

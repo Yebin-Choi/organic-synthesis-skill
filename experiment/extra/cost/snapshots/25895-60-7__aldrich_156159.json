@@ -1,0 +1,14 @@
+{
+ "cas": "25895-60-7",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "aldrich/156159",
+ "url": "https://www.sigmaaldrich.com/KR/ko/product/aldrich/156159",
+ "found": true,
+ "fetched_at": "2026-12-15T06:51:40+00:00",
+ "method": "browser_capture",
+ "note": "",
+ "raw_sha256": "89c4e6ed8e4f7caefd379627b8e3f536b3e47eb64e07cdb16e02af6b52a78873",
+ "raw_chars": 441,
+ "raw_text": "사이즈/SKU\t재고 정보\t가격 (VAT 별도)\n\n10 g\n156159-10G\t\n\n오늘 배송 가능재고 수량 조회Seoul Warehouse South Korea\n\n\t\n₩187,065\n\n25 g\n156159-25G\t\n\n오늘 배송 가능재고 수량 조회Seoul Warehouse South Korea\n\n\t\n₩436,247\n\n50 g\n156159-50G\t\n\n오늘 배송 가능재고 수량 조회Seoul Warehouse South Korea\n\n\t\n₩441,931\n\n250 g\n156159-250G\t\n\n오늘 배송 가능재고 수량 조회Seoul Warehouse South Korea\n\n\t\n₩1,304,072\n\n1 kg\n156159-1KG\t\n\n예상 입고일2026년 12월 31일재고 수량 조회Seoul Warehouse South Korea\n\n\t\n₩3,437,501\n제품정보 (DICE 배송 시 비용 별도)\n",
+ "snapshot_file": "extra/cost/snapshots/25895-60-7__aldrich_156159.json"
+}

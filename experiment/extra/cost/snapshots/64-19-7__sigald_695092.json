@@ -1,0 +1,14 @@
+{
+ "cas": "64-19-7",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "sigald/695092",
+ "url": "https://www.sigmaaldrich.com/KR/ko/product/sigald/695092",
+ "found": true,
+ "fetched_at": "2026-12-15T06:53:51+00:00",
+ "method": "browser_capture",
+ "note": "",
+ "raw_sha256": "6be0a1501fdf6d041087b2a38740343dfe3e1d8b94602ae5181b607b8aef4663",
+ "raw_chars": 352,
+ "raw_text": "사이즈/SKU\t재고 정보\t가격 (VAT 별도)\n\n500 mL\n695092-500ML-GL\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩86,072\n\n100 mL\n695092-100ML\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩100,790\n\n500 mL\n695092-500ML\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩125,962\n\n2.5 L\n695092-2.5L\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩295,873\n\n4 L\n695092-4L\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩310,793\n\n6 x 500 mL\n695092-6X500ML-GL\t\n재고 있음\n\n오늘 배송 가능\n\n\t\n₩375,550\n제품정보 (DICE 배송 시 비용 별도)\n",
+ "snapshot_file": "extra/cost/snapshots/64-19-7__sigald_695092.json"
+}

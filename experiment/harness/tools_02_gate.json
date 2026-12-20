@@ -1,0 +1,82 @@
+{
+ "report": "report/_harness_tools_02.md",
+ "facts": "skill/references/facts.json",
+ "numbers": {
+  "distinct_in_report": 64,
+  "unverified": [],
+  "unverified_count": 0
+ },
+ "identifiers": {
+  "used": [
+   "CHEMBL1069",
+   "CHEMBL112",
+   "CHEMBL118",
+   "CHEMBL554",
+   "CHEMBL941"
+  ],
+  "not_in_facts": []
+ },
+ "sections": {
+  "expected": [
+   "1 서론",
+   "2 방법",
+   "3 결과",
+   "3.1 경로 탐색과 탐색 예산",
+   "3.2 반응 조건 추천",
+   "3.3 수율 예측",
+   "3.4 독성",
+   "3.5 끊기는 지점",
+   "4 고찰",
+   "5 한계",
+   "6 추가 분석",
+   "7 결론"
+  ],
+  "missing": [],
+  "unexpected": [],
+  "over_sentence_cap": []
+ },
+ "style": {
+  "banned_phrases_found": []
+ },
+ "figures": {
+  "referenced": 5,
+  "missing_files": [],
+  "order_the_outline_specifies": [
+   "fig1_candidates.png",
+   "fig2_routes.png",
+   "fig3_yields.png",
+   "fig4_tox.png",
+   "fig5_status.png"
+  ],
+  "order_in_the_report": [
+   "fig1_candidates.png",
+   "fig2_routes.png",
+   "fig3_yields.png",
+   "fig4_tox.png",
+   "fig5_status.png"
+  ],
+  "without_a_caption": [],
+  "reworded_captions": [],
+  "captions_with_no_recorded_caption": []
+ },
+ "tables": {
+  "blocks": 6,
+  "rows": 73,
+  "final_candidates_recorded": 5,
+  "final_candidates_missing_from_the_table": [],
+  "tabled_molecules_that_were_not_selected": []
+ },
+ "verdict": {
+  "numbers_all_traceable": true,
+  "identifiers_all_real": true,
+  "structure_as_specified": true,
+  "within_sentence_caps": true,
+  "style_clean": true,
+  "figures_resolve": true,
+  "figure_order_as_specified": true,
+  "captions_verbatim": true,
+  "candidate_table_is_the_selected_set": true,
+  "passed": true
+ },
+ "what_this_does_not_check": "whether a correct number was placed in the wrong sentence - except in the candidate table, which is checked against the selected set - and whether the prose is worth reading"
+}

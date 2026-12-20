@@ -1,0 +1,14 @@
+{
+ "cas": "4392-54-5",
+ "supplier": "Sigma-Aldrich KR",
+ "product_no": "chemscenellcpreferredpartner/CIAH987ED878",
+ "url": "https://www.sigmaaldrich.com/KR/ko/product/chemscenellcpreferredpartner/CIAH987ED878",
+ "found": true,
+ "fetched_at": "2026-12-15T06:51:40+00:00",
+ "method": "browser_capture",
+ "note": "",
+ "raw_sha256": "783319d328463b108ee327e69e93c5b0ccc61a531a82f10555309ef4443e8e6d",
+ "raw_chars": 229,
+ "raw_text": "사이즈/SKU\t재고 정보\t가격 (VAT 별도)\n\n250 mg\nCIAH987ED878-250MG\t\nAldrich 제휴사로부터 12일 내에 출하\n\t\n₩195,000\n\n1 g\nCIAH987ED878-1G\t\nAldrich 제휴사로부터 12일 내에 출하\n\t\n₩241,700\n\n5 g\nCIAH987ED878-5G\t\nAldrich 제휴사로부터 17일 내에 출하\n\t\n₩426,800\n제품정보 (DICE 배송 시 비용 별도)\n",
+ "snapshot_file": "extra/cost/snapshots/4392-54-5__chemscenellcpreferredpartner_CIAH987ED878.json"
+}

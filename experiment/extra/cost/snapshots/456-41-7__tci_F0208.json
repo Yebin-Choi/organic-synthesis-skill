@@ -1,0 +1,14 @@
+{
+  "cas": "456-41-7",
+  "supplier": "TCI",
+  "product_no": "F0208",
+  "url": "https://www.tcichemicals.com/KR/ko/search?text=456-41-7",
+  "found": true,
+  "fetched_at": "2026-12-16T21:40:00+09:00",
+  "method": "browser (제품 블록만 추림)",
+  "note": "",
+  "raw_sha256": "2daafdcbd1092a54bd197e4ad221e3f83b5029d832964679e6b440c3868ac4d6",
+  "raw_chars": 234,
+  "raw_text": "1 Result Found\n3-Fluorobenzyl Bromide\n제품번호\tF0208\nCAS RN\t456-41-7\n순도/분석 방법\t>97.0%(GC)\n포장단위\t가격\t당일출고\t2-3일 이내 출고\t추가로 필요한 경우\t출하 정보\n5G\t₩36,900\t5  \t0  \t문의\t출하 시뮬레이션\n25G\t₩90,200\t18  \t11  \t주문 후 1주 정도 소요됩니다\t출하 시뮬레이션\n•본건의 원가격은 한국 대리점의 예상 판매가격입니다.",
+  "snapshot_file": "456-41-7__tci_F0208.json"
+}

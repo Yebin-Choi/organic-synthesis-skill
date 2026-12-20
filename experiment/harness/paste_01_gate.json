@@ -1,0 +1,191 @@
+{
+ "report": "report/_harness_paste_01.md",
+ "facts": "skill/references/facts.json",
+ "numbers": {
+  "distinct_in_report": 40,
+  "unverified": [],
+  "unverified_count": 0
+ },
+ "identifiers": {
+  "used": [
+   "CHEMBL1069",
+   "CHEMBL112",
+   "CHEMBL118",
+   "CHEMBL554",
+   "CHEMBL941"
+  ],
+  "not_in_facts": []
+ },
+ "sections": {
+  "expected": [
+   "0 Abstract",
+   "1 Introduction",
+   "2 Tools and Benchmarks",
+   "3 Materials and Methods",
+   "4 Results",
+   "5 Discussion",
+   "5.1 모델이 답하지 못한 곳",
+   "6 Conclusion",
+   "7 Additional Analysis"
+  ],
+  "missing": [],
+  "unexpected": [],
+  "over_sentence_cap": [
+   {
+    "section": "4 Results",
+    "sentences": 21,
+    "cap": 20
+   }
+  ]
+ },
+ "style": {
+  "banned_phrases_found": []
+ },
+ "figures": {
+  "referenced": 7,
+  "missing_files": [],
+  "order_the_outline_specifies": [
+   "fig1_candidates.png",
+   "fig5_status.png",
+   "fig_recommend.png",
+   "fig_decision.png",
+   "fig3_yields.png",
+   "fig8_harness.png",
+   "fig7_cpk.png"
+  ],
+  "order_in_the_report": [
+   "fig1_candidates.png",
+   "fig5_status.png",
+   "fig_recommend.png",
+   "fig_decision.png",
+   "fig3_yields.png",
+   "fig8_harness.png",
+   "fig7_cpk.png"
+  ],
+  "figures_missing_from_the_report": [],
+  "figures_not_in_the_outline": [],
+  "without_a_caption": [],
+  "reworded_captions": [],
+  "captions_with_no_recorded_caption": []
+ },
+ "tables": {
+  "caption_numbers_in_the_report": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "caption_numbers_expected": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "blocks": 7,
+  "rows": 49,
+  "final_candidates_recorded": 5,
+  "final_candidates_missing_from_the_table": [],
+  "tabled_molecules_that_were_not_selected": []
+ },
+ "verdict": {
+  "numbers_all_traceable": true,
+  "identifiers_all_real": true,
+  "structure_as_specified": true,
+  "within_sentence_caps": false,
+  "style_clean": true,
+  "figures_resolve": true,
+  "figure_order_as_specified": true,
+  "captions_verbatim": true,
+  "candidate_table_is_the_selected_set": true,
+  "table_numbers_run_in_order": true,
+  "no_sentence_repeated_across_sections": true,
+  "step_numbers_fit_the_route": true,
+  "header_line_verbatim": true,
+  "headings_are_marked": true,
+  "part_never_exceeds_the_whole": true,
+  "no_sentence_hides_its_number": false,
+  "no_read_markers_in_the_body": true,
+  "no_instruction_text_in_the_body": true,
+  "no_interpuncts": false,
+  "no_em_dashes": true,
+  "molecule_names_in_english": true,
+  "column_names_are_noun_phrases": true,
+  "every_figure_and_table_has_a_note": false,
+  "passed": false
+ },
+ "interpuncts": [
+  {
+   "line": 26,
+   "text": "| ASKCOS context_recommender | condition | v2 FP 엔드포인트 | 반응 SMILES | 온도·용매·시약 후보 |"
+  },
+  {
+   "line": 27,
+   "text": "| Parrot | condition | 저자 저장소 master | 반응 SMILES | 시약·용매 후보 |"
+  },
+  {
+   "line": 47,
+   "text": "경로 예측 도구는 AiZynthFinder와 SynthEx 두 가지이며, AiZynthFinder는 USPTO 정책과 ZINC 재고로 경로를 찾고 SynthEx는 외부 LLM을 호"
+  },
+  {
+   "line": 146,
+   "text": "추천이 가장 또렷했던 물질은 acetaminophen이고 가장 미덥지 않았던 물질은 imatinib이었다. acetaminophen은 단계 수가 1로 가장 적고 출발물질 단가가 모"
+  }
+ ],
+ "em_dashes": [],
+ "korean_molecule_names": [],
+ "sentence_shaped_column_names": [],
+ "figures_and_tables_without_a_note": [
+  {
+   "what": "표 1",
+   "found_instead": "표 1에서 읽어야 할 것은 경로 예측, 조건 추천, 수율 예측, 독성 예측에 각각 둘 또는 하나의 도구가 쓰였고 SynthEx"
+  },
+  {
+   "what": "표 2",
+   "found_instead": "표 2에서 읽어야 할 것은 두 수율 모델의 학습 분포 성능이 서로 크게 다르고, 이 값이 우리 반응에 그대로 적용되지 않는다는"
+  },
+  {
+   "what": "표 3",
+   "found_instead": "표 3에서 읽어야 할 것은 후보 다섯 물질의 분자량이 151.16에서 581.07까지, 무거운 원자 수가 11에서 40까지 퍼"
+  },
+  {
+   "what": "표 4",
+   "found_instead": "표 4에서 읽어야 할 것은 다섯 물질 모두 단계 수가 가장 적은 경로를 추천받았고, 제외된 경로는 총 3개라는 점이다."
+  },
+  {
+   "what": "표 5",
+   "found_instead": "표 5에서 읽어야 할 것은 제외된 경로 가운데 조건으로 뺀 것이 3건, 독성으로 뺀 것이 2건이라는 점이다."
+  },
+  {
+   "what": "표 6",
+   "found_instead": "표 6에서 읽어야 할 것은 네 모델 가운데 세 모델이 우리 데이터에서 수치를 내놓지 못했고, 그 가운데 수율 모델 두 종은 학"
+  },
+  {
+   "what": "표 7",
+   "found_instead": "표 7에서 읽어야 할 것은 추가 분석이 본론의 추천을 바꾸지 않았고, 하네스 비교와 염기 세기 계산과 흡입독성 판단과 공간채움"
+  }
+ ],
+ "header_line": "뼈대와 같다",
+ "headings": "제목 표시가 다 붙어 있다",
+ "part_bigger_than_whole": [],
+ "sentences_that_hide_a_number": [
+  {
+   "section": "5 Discussion",
+   "sentence": "단계 수가 적다는 것이 구하기 쉽다는 뜻은 아니다."
+  },
+  {
+   "section": "6 Conclusion",
+   "sentence": "추천을 가른 근거 가운데 단계 수, 단가 조회 완결, 위험 시약 여부는 실제로 작동했고, 수율과 비용은 근거로 쓰지 못했다."
+  }
+ ],
+ "read_markers_in_the_body": [],
+ "instruction_text_copied_into_the_body": [],
+ "repeated_sentences": [],
+ "step_numbers_beyond_the_route": [],
+ "what_this_does_not_check": "whether a correct number was placed in the wrong sentence - except in the candidate table, which is checked against the selected set - and whether the prose is worth reading"
+}

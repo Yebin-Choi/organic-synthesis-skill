@@ -1,0 +1,216 @@
+smiles,candidates,cid,name_en,cas,cas_source,단가를 이미 아는가
+BrCc1ccc(Br)cc1,valsartan,68527,4-Bromobenzyl bromide,589-15-1,PubChem 동의어,아니오
+Brc1ccc(Br)cc1,celecoxib,7804,"1,4-Dibromobenzene",106-37-6,PubChem 동의어,아니오
+Brc1ccccc1-c1nn[nH]n1,valsartan,560689,5-(2-Bromophenyl)-1H-tetrazole,73096-42-1,PubChem 동의어,예
+Brc1cccnc1,imatinib,12286,3-BROMOPYRIDINE,626-55-1,PubChem 동의어,아니오
+Brc1ncnc2ccccc12,lapatinib,45789724,4-bromoquinazoline,354574-59-7,PubChem 동의어,아니오
+C1=COCCC1,acetaminophen valsartan,8080,"3,4-Dihydro-2H-pyran",110-87-2,PubChem 동의어,아니오
+C1COCCO1,lapatinib,31275,"1,4-DIOXANE",123-91-1,PubChem 동의어,아니오
+C=C(C)C,valsartan,8255,ISOBUTYLENE,115-11-7,PubChem 동의어,아니오
+C=CCO,valsartan,7858,ALLYL ALCOHOL,107-18-6,PubChem 동의어,아니오
+CC(=O)Cl,acetaminophen,6367,ACETYL CHLORIDE,75-36-5,PubChem 동의어,아니오
+CC(=O)Nc1cc(N)ccc1C,imatinib,79492,N-(5-amino-2-methylphenyl)acetamide,5434-30-0,PubChem 동의어,아니오
+CC(=O)Nc1ccc(C=O)cc1,acetaminophen,73942,4-Acetamidobenzaldehyde,122-85-0,PubChem 동의어,아니오
+CC(=O)Nc1ccc(F)c(Cl)c1,lapatinib,589188,N-(3-Chloro-4-fluorophenyl)acetamide,877-90-7,PubChem 동의어,아니오
+CC(=O)Nc1ccc(F)cc1,acetaminophen,9601,4-Fluoroacetanilide,351-83-7,PubChem 동의어,아니오
+CC(=O)Nc1ccc(O)c(Br)c1,acetaminophen,225166,n-(3-bromo-4-hydroxyphenyl)acetamide,6329-78-8,PubChem 동의어,아니오
+CC(=O)Nc1ccc(O)c(Cl)c1,lapatinib,77579,N-(3-Chloro-4-hydroxyphenyl)acetamide,3964-54-3,PubChem 동의어,아니오
+CC(=O)Nc1ccc(OC(C)(C)C)cc1,acetaminophen,16426,BUTACETIN,2109-73-1,PubChem 동의어,아니오
+CC(=O)Nc1ccc(OC(C)=O)cc1,acetaminophen,17499,Diacetamate,2623-33-8,PubChem 동의어,아니오
+CC(=O)O,acetaminophen imatinib,176,acetic acid,64-19-7,PubChem 동의어,예
+CC(=O)OC(C)=O,acetaminophen,7918,ACETIC ANHYDRIDE,108-24-7,PubChem 동의어,예
+CC(=O)Oc1ccc(N)cc1,lapatinib,83783,13871-68-6,13871-68-6,PubChem 동의어,아니오
+CC(=O)c1ccc(C)c(Br)c1,celecoxib,3309401,1-(3-bromo-4-methylphenyl)ethan-1-one,40180-80-1,PubChem 동의어,아니오
+CC(=O)c1ccc(C)cc1Br,celecoxib,11287326,1-(2-bromo-4-methylphenyl)ethan-1-one,103286-27-7,PubChem 동의어,아니오
+CC(=O)c1ccc(C=O)cc1,celecoxib,5009465,3457-45-2,3457-45-2,PubChem 동의어,아니오
+CC(=O)c1cncc(Br)c1,imatinib,820423,3-ACETYL-5-BROMOPYRIDINE,38940-62-4,PubChem 동의어,아니오
+CC(=O)n1ccnc1,acetaminophen,17174,1-Acetylimidazole,2466-76-4,PubChem 동의어,아니오
+CC(C)(C)N,celecoxib,6385,tert-Butylamine,75-64-9,PubChem 동의어,아니오
+CC(C)(C)NS(=O)(=O)c1ccc(Cl)cc1,celecoxib,965238,29083-03-2,29083-03-2,PubChem 동의어,아니오
+CC(C)(C)NS(=O)(=O)c1ccc(F)cc1,celecoxib,669058,29083-05-4,29083-05-4,PubChem 동의어,아니오
+CC(C)(C)NS(=O)(=O)c1ccc(N)cc1,celecoxib,832627,"4-amino-N-(1,1-dimethylethyl)benzenesulfonamide",209917-48-6,PubChem 동의어,아니오
+CC(C)(C)NS(=O)(=O)c1ccccc1,celecoxib,314059,2512-24-5,2512-24-5,PubChem 동의어,아니오
+CC(C)(C)OC(=O)NC(N)=S,imatinib,4095660,N-Boc thiourea,268551-65-1,PubChem 동의어,아니오
+CC(C)(C)OC(=O)Nc1ccc(F)cc1,lapatinib,4935450,60144-53-8,60144-53-8,PubChem 동의어,아니오
+CC(C)(C)OC(=O)Nc1ccc(O)c(Cl)c1,lapatinib,64787135,911297-03-5,911297-03-5,PubChem 동의어,아니오
+CC(C)(C)OC(=O)Nc1ccc(O)cc1,lapatinib,2756771,N-Boc-4-hydroxyaniline,54840-15-2,PubChem 동의어,아니오
+CC(C)(C)OC(=O)OC(=O)OC(C)(C)C,lapatinib valsartan,90495,Di-tert-butyl dicarbonate,24424-99-5,PubChem 동의어,아니오
+CC(C)(C)OC(=O)OC(C)(C)C,lapatinib,10219638,"Carbonic acid, bis(1,1-dimethylethyl) ester",34619-03-9,PubChem 동의어,아니오
+CC(C)(C)OC(N)=O,lapatinib,77922,tert-Butyl carbamate,4248-19-5,PubChem 동의어,아니오
+CC(C)C(=O)C(=O)Cl,valsartan,10877171,3-methyl-2-oxobutanoyl chloride,55109-47-2,PubChem 동의어,아니오
+CC(C)C(=O)C(=O)O,valsartan,49,3-Methyl-2-oxobutanoic acid,759-05-7,PubChem 동의어,예
+CC(C)C(=O)C(=O)OCc1ccccc1,valsartan,11160044,benzyl 3-methyl-2-oxobutanoate,76585-78-9,PubChem 동의어,아니오
+CC(C)CN,valsartan,6558,ISOBUTYLAMINE,78-81-9,PubChem 동의어,아니오
+CC(C)O,valsartan,3776,Isopropyl alcohol,67-63-0,PubChem 동의어,아니오
+CC(C)OB(OC(C)C)OC(C)C,celecoxib imatinib valsartan,21531,TRIISOPROPYL BORATE,5419-55-6,PubChem 동의어,아니오
+CC(C)OB1OC(C)(C)C(C)(C)O1,lapatinib,5017741,61676-62-8,61676-62-8,PubChem 동의어,아니오
+CC(N)=O,acetaminophen lapatinib,178,acetamide,60-35-5,PubChem 동의어,아니오
+CC1(C)COB(B2OCC(C)(C)CO2)OC1,valsartan,2734316,Bis(neopentyl glycolato)diboron,201733-56-4,PubChem 동의어,아니오
+CC1(C)OB(c2ccc(CN)cc2)OC1(C)C,valsartan,2773208,4-Aminomethylphenylboronic acid pinacol ester,138500-88-6,PubChem 동의어,예
+CC1(C)OB(c2cccnc2)OC1(C)C,imatinib,2734656,329214-79-1,329214-79-1,PubChem 동의어,아니오
+CCCCC(=O)Cl,valsartan,61186,Valeryl chloride,638-29-9,PubChem 동의어,예
+CCCCC(=O)O,valsartan,7991,Valeric acid,109-52-4,PubChem 동의어,아니오
+CCOC(=O)C(=O)C(C)C,valsartan,88406,20201-24-5,20201-24-5,PubChem 동의어,아니오
+CCOC(=O)C(F)(F)F,celecoxib lapatinib,9794,ETHYL TRIFLUOROACETATE,383-63-1,PubChem 동의어,예
+CCOC(=O)CC(=O)c1ccc(C)cc1,celecoxib,292637,27835-00-3,27835-00-3,PubChem 동의어,아니오
+CCOC(=O)Cl,lapatinib,10928,ETHYL CHLOROFORMATE,541-41-3,PubChem 동의어,아니오
+CCOC(=O)Nc1ccc(F)c(Cl)c1,lapatinib,887938,ZINC461629,72373-84-3,PubChem 동의어,아니오
+CCOC(=O)Nc1ccc(O)cc1,lapatinib,602288,ethyl N-(4-hydroxyphenyl)carbamate,7159-95-7,PubChem 동의어,아니오
+CCOC(=O)c1ccc(C(C)=O)cc1,celecoxib,600911,Ethyl 4-acetylbenzoate,38430-55-6,PubChem 동의어,아니오
+CCOC(N)=O,lapatinib,5641,urethane,51-79-6,PubChem 동의어,아니오
+CN(C)/C=C/C(=O)c1cccnc1,imatinib,,,,,아니오
+CN(C)C=CC(=O)c1cccnc1,imatinib,567033,1-(3-Pyridyl)-3-(dimethylamino)-2-propen-1-one,75415-01-9,PubChem 동의어,아니오
+CN(C)C=Nc1ccccc1C#N,lapatinib,100560,"N'-(2-cyanophenyl)-N,N-dimethylmethanimidamide",36185-83-8,PubChem 동의어,아니오
+CN(C)C=O,lapatinib,6228,"N,N-DIMETHYLFORMAMIDE",68-12-2,PubChem 동의어,아니오
+CN1CCN(C(=O)c2ccc(C(N)=O)cc2)CC1,imatinib,60645843,4-(4-methylpiperazine-1-carbonyl)benzamide,1457151-34-6,PubChem 동의어,아니오
+CN1CCN(Cc2ccc(C(=O)O)cc2)CC1,imatinib,4769782,4-(4-Methyl-1-piperazinylmethyl)benzoic Acid,106261-48-7,PubChem 동의어,예
+CN1CCNCC1,imatinib,53167,1-Methylpiperazine,109-01-3,PubChem 동의어,아니오
+COB(OC)OC,lapatinib valsartan,8470,TRIMETHYL BORATE,121-43-7,PubChem 동의어,아니오
+COC(=O)Nc1ccc2ncnc(Cl)c2c1,lapatinib,,,,,아니오
+COC(=O)Oc1ccc(NC(C)=O)cc1,acetaminophen,28478,4-Acetamidophenyl methyl carbonate,17321-62-9,PubChem 동의어,아니오
+COC(=O)[C@@H](N)C(C)C,valsartan,94285,Valine methyl ester,4070-48-8,PubChem 동의어,아니오
+COC(=O)c1ccc(CN2CCN(C)CC2)cc1,imatinib,782222,314268-40-1,314268-40-1,PubChem 동의어,아니오
+COC(OC)N(C)C,imatinib lapatinib,78373,"N,N-Dimethylformamide dimethyl acetal",4637-24-5,PubChem 동의어,아니오
+COC(OC)OC,celecoxib,9005,Trimethoxymethane,149-73-5,PubChem 동의어,아니오
+COc1ccc(C=O)c(OC)c1,lapatinib,69175,"2,4-Dimethoxybenzaldehyde",613-45-6,PubChem 동의어,아니오
+COc1ccc(NC(C)=O)cc1,acetaminophen,5827,N-(4-Methoxyphenyl)acetamide,51-66-1,PubChem 동의어,예
+COc1cccc2c(Cl)ncnc12,lapatinib,10262052,4-CHLORO-8-METHOXYQUINAZOLINE,154288-09-2,PubChem 동의어,아니오
+CS(=O)(=O)CCN,lapatinib,4340561,49773-20-8,49773-20-8,PubChem 동의어,예
+CS(=O)(=O)c1ccc(B(O)O)cc1,celecoxib,2734364,4-(Methanesulfonyl)phenylboronic acid,149104-88-1,PubChem 동의어,아니오
+CS(=O)(=O)c1ccc(Br)cc1,celecoxib,77014,4-Bromophenyl methyl sulfone,3466-32-8,PubChem 동의어,아니오
+CS(=O)(=O)c1ccc(F)cc1,celecoxib,67994,4-Fluorophenyl methyl sulfone,455-15-2,PubChem 동의어,아니오
+CS(=O)(=O)c1ccccc1,celecoxib,18369,METHYL PHENYL SULFONE,3112-85-4,PubChem 동의어,아니오
+CS(=O)(=O)c1nccc(-c2cccnc2)n1,imatinib,46909855,2-(methylsulfonyl)-4-(pyridin-3-yl)pyrimidine,637354-25-7,PubChem 동의어,예
+CS(=O)O,celecoxib,87251,Methanesulfinic acid,17696-73-0,PubChem 동의어,아니오
+CSc1ccc(B(O)O)cc1,celecoxib,2733959,4-(Methylthio)phenylboronic acid,98546-51-1,PubChem 동의어,아니오
+CSc1ccc(Br)cc1,celecoxib,66037,4-Bromothioanisole,104-95-0,PubChem 동의어,아니오
+CSc1ccc(F)cc1,celecoxib,3083565,371-15-3,371-15-3,PubChem 동의어,아니오
+CSc1nccc(-c2cccnc2)n1,imatinib,2824288,637354-24-6,637354-24-6,PubChem 동의어,아니오
+CSc1nccc(Cl)n1,imatinib,97113,49844-90-8,49844-90-8,PubChem 동의어,아니오
+C[N+]1([O-])CCOCC1,lapatinib,82029,7529-22-8,7529-22-8,PubChem 동의어,아니오
+C[Si](C)(C)CCO,lapatinib,18013,2-(Trimethylsilyl)ethanol,2916-68-9,PubChem 동의어,아니오
+C[Si](C)(C)CCOC(=O)Cl,lapatinib,10910168,20160-60-5,20160-60-5,PubChem 동의어,아니오
+C[Si](C)(C)CCOC(N)=O,lapatinib,18399,3124-37-6,3124-37-6,PubChem 동의어,아니오
+Cc1ccc(-c2cc(C(F)(F)F)n[nH]2)cc1,celecoxib,4166967,948293-46-7,948293-46-7,PubChem 동의어,아니오
+Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1,lapatinib,136251640,CHEMBL4913314,,,아니오
+Cc1ccc(-c2ccc3ncnc(O)c3c2)o1,lapatinib,136251640,CHEMBL4913314,,,아니오
+Cc1ccc(B(O)O)c(Br)c1,celecoxib,74888671,2-Bromo-4-methylphenylboronic acid,854636-01-4,PubChem 동의어,아니오
+Cc1ccc(B(O)O)cc1,celecoxib,79799,para-tolylboronic acid,5720-05-8,PubChem 동의어,아니오
+Cc1ccc(B(O)O)cc1Br,celecoxib,23210204,1312765-69-7,1312765-69-7,PubChem 동의어,아니오
+Cc1ccc(B(O)O)o1,lapatinib,2734372,5-methyl-2-furanboronic acid,62306-79-0,PubChem 동의어,아니오
+Cc1ccc(B2OC(C)(C)C(C)(C)O2)cc1,celecoxib,2774016,195062-57-8,195062-57-8,PubChem 동의어,아니오
+Cc1ccc(B2OC(C)(C)C(C)(C)O2)o1,lapatinib,2736881,338998-93-9,338998-93-9,PubChem 동의어,아니오
+Cc1ccc(Br)cc1,celecoxib,7805,4-BROMOTOLUENE,106-38-7,PubChem 동의어,아니오
+Cc1ccc(Br)cc1NC(=N)N,imatinib,45496606,1-(5-bromo-2-methylphenyl)guanidine,1204298-24-7,PubChem 동의어,아니오
+Cc1ccc(C(=O)C=C(O)C(F)(F)F)cc1,celecoxib,4962599,Celecoxib Impurity 26,720-94-5,PubChem 이 이 표기에서 CAS 를 안 돌려줘 손으로 적었다,예
+Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1,celecoxib,550193,720-94-5,720-94-5,PubChem 동의어,예
+Cc1ccc(C(=O)Nc2ccc(C)c(N)c2)cc1,imatinib,24694515,SCHEMBL15846834,,,아니오
+Cc1ccc(I)cc1,celecoxib,12207,4-Iodotoluene,624-31-7,PubChem 동의어,아니오
+Cc1ccc(N)cc1NC(=O)OC(C)(C)C,imatinib,10799065,329763-32-8,329763-32-8,PubChem 동의어,아니오
+Cc1ccc(NC(=O)C(F)(F)F)cc1,lapatinib,136175,350-96-9,350-96-9,PubChem 동의어,아니오
+Cc1ccc(NC(=O)C(F)(F)F)cc1[N+](=O)[O-],imatinib,4348339,"2,2,2-trifluoro-N-(4-methyl-3-nitrophenyl)acetamide",61390-94-1,PubChem 동의어,아니오
+Cc1ccc(NC(=O)OC(C)(C)C)cc1N,imatinib,24699786,5-(BOC-AMINO)-2-METHYLANILINE,660838-05-1,PubChem 동의어,아니오
+Cc1ccc([N+](=O)[O-])cc1NC(=O)C(F)(F)F,imatinib,830725,"2,2,2-trifluoro-N-(2-methyl-5-nitrophenyl)acetamide",342787-92-2,PubChem 동의어,아니오
+ClCc1ccccc1,lapatinib,7503,BENZYL CHLORIDE,100-44-7,PubChem 동의어,아니오
+Clc1ccnc(Cl)n1,imatinib,77531,"2,4-Dichloropyrimidine",3934-20-1,PubChem 동의어,아니오
+Clc1nccc(-c2cccnc2)n1,imatinib,11805543,2-chloro-4-(pyridin-3-yl)pyrimidine,483324-01-2,PubChem 동의어,아니오
+Clc1ncnc2ccc(Br)cc12,lapatinib,16770310,6-Bromo-4-chloro-quinazoline,38267-96-8,PubChem 동의어,아니오
+FC(F)(F)c1cc(-c2ccccc2)[nH]n1,celecoxib,611322,4027-54-7,4027-54-7,PubChem 동의어,아니오
+FC(F)(F)c1cc(Br)[nH]n1,celecoxib,68746581,93608-11-8,93608-11-8,PubChem 동의어,아니오
+FC(F)(F)c1cc(Cl)[nH]n1,celecoxib,23036557,5-chloro-3-(trifluoromethyl)-1H-pyrazole,131797-35-8,PubChem 동의어,아니오
+FC(F)(F)c1cc[nH]n1,celecoxib,1807034,3-(Trifluoromethyl)pyrazole,20154-03-4,PubChem 동의어,아니오
+Fc1ccc(Br)cc1,celecoxib,9993,1-Bromo-4-fluorobenzene,460-00-4,PubChem 동의어,아니오
+Fc1ccc(Br)cc1Cl,lapatinib,3543065,4-Bromo-2-chloro-1-fluorobenzene,60811-21-4,PubChem 동의어,아니오
+Fc1ccc(Cl)cc1Cl,lapatinib,123112,"1,3-Dichloro-4-fluorobenzene",1435-48-9,PubChem 동의어,아니오
+Fc1ccc(F)c(Cl)c1,lapatinib,137561,"1-Chloro-2,5-difluorobenzene",2367-91-1,PubChem 동의어,아니오
+Fc1cccc(CCl)c1,lapatinib,9974,3-Fluorobenzyl chloride,456-42-8,PubChem 동의어,예
+Fc1cccc2c(Cl)ncnc12,lapatinib,19939133,4-Chloro-8-fluoroquinazoline,124429-27-2,PubChem 동의어,아니오
+N#Cc1cc(Br)ccc1N,lapatinib,429740,2-Amino-5-bromobenzonitrile,39263-32-6,PubChem 동의어,아니오
+N#Cc1cc(I)ccc1N,lapatinib,9964803,2-Amino-5-iodobenzonitrile,132131-24-9,PubChem 동의어,아니오
+N#Cc1cc(N)ccc1N,lapatinib,13647308,"2,5-Diaminobenzonitrile",14346-13-5,PubChem 동의어,아니오
+N=C(c1ccccc1)c1ccccc1,acetaminophen lapatinib,136809,Benzophenone imine,1013-88-3,PubChem 동의어,아니오
+NC(=O)c1ccc(CO)cc1,imatinib,584760,4-(hydroxymethyl)benzamide,87128-27-6,PubChem 동의어,아니오
+NC(=O)c1ccccc1,lapatinib,2331,Benzamide,55-21-0,PubChem 동의어,아니오
+NCc1ccc(Br)cc1,valsartan,77571,4-Bromobenzylamine,3959-07-7,PubChem 동의어,예
+NCc1ccc(I)cc1,valsartan,2737533,4-IODOBENZYLAMINE,39959-59-6,PubChem 동의어,아니오
+NCc1ccccc1,acetaminophen lapatinib,7504,BENZYLAMINE,100-46-9,PubChem 동의어,아니오
+NNc1ccc(S(=O)(=O)O)cc1,celecoxib,66825,4-Hydrazinobenzenesulfonic acid,98-71-5,PubChem 동의어,아니오
+NOS(=O)(=O)O,celecoxib,76284,Hydroxylamine-O-sulfonic acid,2950-43-8,PubChem 동의어,아니오
+NS(=O)(=O)c1ccc(B(O)O)cc1,celecoxib,22391977,4-(Aminosulphonyl)benzeneboronic acid,613660-87-0,PubChem 동의어,아니오
+NS(=O)(=O)c1ccc(Br)cc1,celecoxib,69696,4-Bromobenzenesulfonamide,701-34-8,PubChem 동의어,아니오
+NS(=O)(=O)c1ccc(F)cc1,celecoxib,120231,4-Fluorobenzenesulfonamide,402-46-0,PubChem 동의어,아니오
+Nc1cc(Cl)c(F)cc1Br,lapatinib,11424638,85462-59-5,85462-59-5,PubChem 동의어,아니오
+Nc1cc(Cl)c(F)cc1F,lapatinib,24820301,"5-Chloro-2,4-difluoroaniline",348-65-2,PubChem 동의어,아니오
+Nc1cc(F)c(F)c(Cl)c1,lapatinib,22343609,"3-chloro-4,5-difluoroaniline",149144-05-8,PubChem 동의어,아니오
+Nc1ccc(Cl)c(F)c1,lapatinib,2736511,4-Chloro-3-fluoroaniline,367-22-6,PubChem 동의어,아니오
+Nc1ccc(Cl)c(O)c1,lapatinib,80676,2-Chloro-5-aminophenol,6358-06-1,PubChem 동의어,아니오
+Nc1ccc(F)c(Cl)c1,lapatinib,9708,3-CHLORO-4-FLUOROANILINE,367-21-5,PubChem 동의어,아니오
+Nc1ccc(F)c(Cl)c1C(=O)O,lapatinib,2748334,6-amino-2-chloro-3-fluorobenzoic acid,681459-97-2,PubChem 동의어,아니오
+Nc1ccc(F)c(Cl)c1F,lapatinib,223089,"3-chloro-2,4-difluoroaniline",2613-34-5,PubChem 동의어,아니오
+Nc1ccc(F)cc1,lapatinib,9731,4-FLUOROANILINE,371-40-4,PubChem 동의어,아니오
+Nc1ccc(I)cc1,lapatinib,10893,4-IODOANILINE,540-37-4,PubChem 동의어,아니오
+Nc1ccc(O)c(Cl)c1,lapatinib,77578,4-Amino-2-chlorophenol,3964-52-1,PubChem 동의어,예
+Nc1ccc(O)cc1,acetaminophen lapatinib,403,4-aminophenol,123-30-8,PubChem 동의어,예
+Nc1ccc2nc[nH]c(=O)c2c1,lapatinib,135478037,"6-amino-3,4-dihydroquinazolin-4-one",17329-31-6,PubChem 동의어,아니오
+O=C(Cl)C(F)(F)F,lapatinib,61106,Trifluoroacetyl chloride,354-32-5,PubChem 동의어,아니오
+O=C(Cl)Cl,acetaminophen lapatinib,6371,PHOSGENE,75-44-5,PubChem 동의어,아니오
+O=C(Cl)OCc1ccccc1,lapatinib,10387,BENZYL CHLOROFORMATE,501-53-1,PubChem 동의어,아니오
+O=C(Nc1ccc(F)c(Cl)c1)C(F)(F)F,lapatinib,3625325,AKOS002973999,,,아니오
+O=C(Nc1ccc(F)cc1)C(F)(F)F,lapatinib,37329,"2,2,2-trifluoro-N-(4-fluorophenyl)acetamide",35980-25-7,PubChem 동의어,아니오
+O=C(Nc1ccc(O)c(Cl)c1)c1ccccc1,lapatinib,4483797,AKOS003613723,,,아니오
+O=C(Nc1ccc(O)cc1)C(F)(F)F,lapatinib,320996,N-(4-hydroxyphenyl)trifluoroacetamide,2709-93-5,PubChem 동의어,아니오
+O=C(Nc1ccc(O)cc1)OCc1ccccc1,acetaminophen lapatinib,293061,benzyl N-(4-hydroxyphenyl)carbamate,7107-59-7,PubChem 동의어,아니오
+O=C(O)C(F)(F)F,celecoxib lapatinib,6422,Trifluoroacetic acid,76-05-1,PubChem 동의어,아니오
+O=C(O)O,imatinib lapatinib,767,carbonic acid,463-79-6,PubChem 동의어,아니오
+O=C(O)c1ccccc1C(=O)O,lapatinib,1017,phthalic acid,88-99-3,PubChem 동의어,아니오
+O=C(OC(=O)C(F)(F)F)C(F)(F)F,imatinib lapatinib,9845,TRIFLUOROACETIC ANHYDRIDE,407-25-0,PubChem 동의어,아니오
+O=C(OO)c1cccc(Cl)c1,celecoxib imatinib,70297,3-Chloroperoxybenzoic acid,937-14-4,PubChem 동의어,아니오
+O=C(c1ccccc1)c1ccccc1,lapatinib,3102,BENZOPHENONE,119-61-9,PubChem 동의어,아니오
+O=C(n1ccnc1)C(F)(F)F,celecoxib,73767,1-(Trifluoroacetyl)imidazole,1546-79-8,PubChem 동의어,아니오
+O=C1CCC(=O)N1Br,celecoxib imatinib lapatinib,67184,n-bromobutanimide,128-08-5,PubChem 동의어,아니오
+O=C1CCC(=O)N1Cl,lapatinib,31398,N-CHLOROSUCCINIMIDE,128-09-6,PubChem 동의어,아니오
+O=C1CCC(=O)N1I,celecoxib,120273,N-Iodosuccinimide,516-12-1,PubChem 동의어,아니오
+O=C1CCC(=O)N1O,lapatinib,80170,N-Hydroxysuccinimide,6066-82-6,PubChem 동의어,아니오
+O=C1CCCCCO1,acetaminophen,10401,Epsilon-caprolactone,502-44-3,PubChem 동의어,아니오
+O=C1CCCCO1,acetaminophen,10953,delta-Valerolactone,542-28-9,PubChem 동의어,아니오
+O=C1NC(=O)c2ccccc21,lapatinib,6809,PHTHALIMIDE,85-41-6,PubChem 동의어,아니오
+O=C1OC(=O)c2ccccc21,lapatinib,6811,PHTHALIC ANHYDRIDE,85-44-9,PubChem 동의어,아니오
+O=C1c2ccccc2C(=O)N1c1ccc(O)cc1,acetaminophen lapatinib,252281,N-(4-Hydroxyphenyl)Phthalimide,7154-85-0,PubChem 동의어,아니오
+O=C=Nc1ccc(F)c(Cl)c1,lapatinib,2734632,3-Chloro-4-fluorophenyl isocyanate,50529-33-4,PubChem 동의어,아니오
+O=C=Nc1ccc(F)cc1,lapatinib,70955,4-Fluorophenyl isocyanate,1195-45-5,PubChem 동의어,아니오
+O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1,lapatinib,136162616,1334953-71-7,1334953-71-7,PubChem 동의어,예
+O=Cc1ccc(B(O)O)cc1,celecoxib,591073,4-Formylphenylboronic acid,87199-17-5,PubChem 동의어,아니오
+O=Cc1ccc(B(O)O)o1,lapatinib,2734355,5-formylfuran-2-boronic acid,27329-70-0,PubChem 동의어,아니오
+O=Cc1ccc(Br)cc1,celecoxib valsartan,70741,4-Bromobenzaldehyde,1122-91-4,PubChem 동의어,아니오
+O=Cc1ccc(Br)o1,lapatinib,600328,5-bromofuran-2-carbaldehyde,1899-24-7,PubChem 동의어,아니오
+O=Cc1ccc(I)cc1,celecoxib,96657,4-Iodobenzaldehyde,15164-44-0,PubChem 동의어,아니오
+O=Cc1ccccc1,lapatinib,240,benzaldehyde,100-52-7,PubChem 동의어,아니오
+O=Cc1ccco1,lapatinib,7362,FURFURAL,98-01-1,PubChem 동의어,아니오
+O=N[N+](=O)[O-],celecoxib,61526,Dinitrogen trioxide,10544-73-7,PubChem 동의어,아니오
+O=P(Cl)(Cl)Cl,celecoxib lapatinib,24813,PHOSPHORUS OXYCHLORIDE,10025-87-3,PubChem 동의어,예
+O=S(=O)(O)c1ccc(B(O)O)cc1,celecoxib,20207836,4-(dihydroxyboranyl)benzene-1-sulfonic acid,913836-00-7,PubChem 동의어,아니오
+O=S(=O)(O)c1ccc(Br)cc1,celecoxib,78717,4-bromobenzenesulfonic acid,138-36-3,PubChem 동의어,아니오
+O=S(Cl)Cl,celecoxib,24386,THIONYL CHLORIDE,7719-09-7,PubChem 동의어,예
+O=[N+]([O-])c1ccc(O)cc1,acetaminophen,980,4-Nitrophenol,100-02-7,PubChem 동의어,예
+O=c1[nH]cnc2cc(F)c(Br)cc12,lapatinib,135742367,6-BROMO-7-FLUOROQUINAZOLIN-4-OL,950577-02-3,PubChem 동의어,아니오
+O=c1[nH]cnc2ccc(Br)cc12,lapatinib,135444905,6-Bromo-4-hydroxyquinazoline,32084-59-6,PubChem 동의어,아니오
+O=c1[nH]cnc2ccccc12,lapatinib,135408753,4-Hydroxyquinazoline,491-36-1,PubChem 동의어,아니오
+OB(O)c1cc(C(F)(F)F)n[nH]1,celecoxib,55253266,1346270-08-3,1346270-08-3,PubChem 동의어,아니오
+OB(O)c1ccc(Br)cc1,celecoxib,79599,5467-74-3,5467-74-3,PubChem 동의어,아니오
+OB(O)c1ccc(Cl)nc1,imatinib,3845034,2-Chloropyridine-5-boronic acid,444120-91-6,PubChem 동의어,아니오
+OB(O)c1ccccc1-c1nn[nH]n1,valsartan,11171482,2-(Tetrazol-5-yl)phenylboronic acid,155884-01-8,PubChem 동의어,예
+OB(O)c1cccnc1,imatinib,2734378,3-pyridinylboronic acid,1692-25-7,PubChem 동의어,아니오
+OB(O)c1cccnc1Cl,imatinib,2762704,(2-chloropyridin-3-yl)boronic Acid,381248-04-0,PubChem 동의어,아니오
+OB(O)c1ccco1,lapatinib,2734357,Furan-2-boronic acid,13331-23-2,PubChem 동의어,아니오
+OCc1ccc(B(O)O)o1,lapatinib,4374264,1256355-56-2,1256355-56-2,PubChem 동의어,아니오
+OCc1ccc(Br)o1,lapatinib,14595701,(5-Bromofuran-2-yl)methanol,27230-58-6,PubChem 동의어,아니오
+OCc1cccc(F)c1,lapatinib,68008,3-Fluorobenzyl alcohol,456-47-3,PubChem 동의어,예
+OCc1ccccc1,acetaminophen lapatinib,244,benzyl alcohol,100-51-6,PubChem 동의어,아니오
+Oc1ccc(Br)cc1,acetaminophen lapatinib,7808,4-BROMOPHENOL,106-41-2,PubChem 동의어,아니오
+Oc1ccc(Br)cc1Cl,lapatinib,19859,4-BROMO-2-CHLOROPHENOL,3964-56-5,PubChem 동의어,아니오
+Oc1ccc(Cl)cc1Cl,lapatinib,8449,"2,4-DICHLOROPHENOL",120-83-2,PubChem 동의어,아니오
+Oc1ccc(F)cc1Cl,lapatinib,74814,2-CHLORO-4-FLUOROPHENOL,1996-41-4,PubChem 동의어,아니오
+Oc1ccc(NCc2ccccc2)cc1,acetaminophen lapatinib,7637,4-(Benzylamino)phenol,103-14-0,PubChem 동의어,아니오
+Oc1ccccc1Cl,lapatinib,7245,2-CHLOROPHENOL,95-57-8,PubChem 동의어,아니오
+Oc1ncnc2c(F)cc(Br)cc12,lapatinib,136250134,6-bromo-8-fluoroquinazolin-4-ol,1209498-47-4,PubChem 동의어,아니오
+c1ccoc1,lapatinib,8029,FURAN,110-00-9,PubChem 동의어,아니오

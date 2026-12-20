@@ -1,0 +1,8 @@
+﻿물질,구조,MOPAC 키워드,원자 수,검출된 형식전하,계 전체 전하,pKa(원자/값),종료 상태,출력 파일
+아세트아미노펜,원본(중성),CHARGES,20,없음,0,,정상종료,acetaminophen_charges.out
+아세트아미노펜,페놀 H 제거,CHARGES,19,원자 1 O -1,-1,,정상종료,acetaminophen_no_OH_H.out
+아스피린,원본(중성),CHARGES,21,없음,0,,정상종료,aspirin_charges_ours.out
+아스피린,카복실 H 제거,CHARGES,20,원자 2 O -1,-1,,정상종료,aspirin_no_OH_H_ours.out
+벤조카인,원본(중성),CHARGES,23,없음,0,,정상종료,benzocaine_charges.out
+카페인,원본(중성),CHARGES,24,없음,0,,정상종료,caffeine_charges.out
+아세트아미노펜,원본(중성),PM6 pKa CHARGE=0,20,해당없음,0,원자 20 / 9.487,정상종료,acetaminophen_pka.out

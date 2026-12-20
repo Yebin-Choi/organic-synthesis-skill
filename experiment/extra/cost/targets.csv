@@ -1,0 +1,41 @@
+smiles,role,candidates,cid,name_en,name_ko,kind,cas,cas_source
+CC(=O)OC(C)=O,leaf,acetaminophen,7918,ACETIC ANHYDRIDE,,,108-24-7,PubChem 동의어
+Nc1ccc(O)cc1,leaf,acetaminophen,403,4-aminophenol,,,123-30-8,PubChem 동의어
+O=[N+]([O-])c1ccc(O)cc1,leaf,acetaminophen,980,4-Nitrophenol,,,100-02-7,PubChem 동의어
+COc1ccc(NC(C)=O)cc1,leaf,acetaminophen,5827,N-(4-Methoxyphenyl)acetamide,,,51-66-1,PubChem 동의어
+Cc1ccc(C(=O)CC(=O)C(F)(F)F)cc1,leaf,celecoxib,550193,720-94-5,,,720-94-5,PubChem 동의어
+NNc1ccc(S(N)(=O)=O)cc1,leaf,celecoxib,78105,p-Hydrazinobenzenesulphonamide,,,4392-54-5,PubChem 동의어
+Cc1ccc(C(=O)C=C(O)C(F)(F)F)cc1,leaf,celecoxib,4962599,Celecoxib Impurity 26,,,720-94-5,PubChem 이 이 표기에서 CAS 를 안 돌려줘 손으로 적었다
+CC(=O)c1ccc(C)cc1,leaf,celecoxib,8500,4'-Methylacetophenone,,,122-00-9,PubChem 동의어
+CCOC(=O)C(F)(F)F,leaf,celecoxib,9794,ETHYL TRIFLUOROACETATE,,,383-63-1,PubChem 동의어
+CN1CCN(Cc2ccc(C(=O)O)cc2)CC1,leaf,imatinib,4769782,4-(4-Methyl-1-piperazinylmethyl)benzoic Acid,,,106261-48-7,PubChem 동의어
+CS(=O)(=O)c1nccc(-c2cccnc2)n1,leaf,imatinib,46909855,2-(methylsulfonyl)-4-(pyridin-3-yl)pyrimidine,,,637354-25-7,PubChem 동의어
+Cc1ccc(N)cc1N,leaf,imatinib,7261,"2,4-Diaminotoluene",,,95-80-7,PubChem 동의어
+Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1,leaf,imatinib,9965429,152460-10-1,,,152460-10-1,PubChem 동의어
+O=S(Cl)Cl,leaf,imatinib,24386,THIONYL CHLORIDE,염화싸이오닐,할로젠화 시약,7719-09-7,PubChem 동의어
+O=C(Cl)C(=O)Cl,leaf,imatinib,65578,Oxalyl chloride,,,79-37-8,PubChem 동의어
+CS(=O)(=O)CCN,leaf,lapatinib,4340561,49773-20-8,,,49773-20-8,PubChem 동의어
+Fc1cccc(CBr)c1,leaf,lapatinib,68007,3-Fluorobenzyl bromide,,,456-41-7,PubChem 동의어
+Nc1ccc(O)c(Cl)c1,leaf,lapatinib,77578,4-Amino-2-chlorophenol,,,3964-52-1,PubChem 동의어
+O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1,leaf,lapatinib,136162616,1334953-71-7,,,1334953-71-7,PubChem 동의어
+Fc1cccc(CCl)c1,leaf,lapatinib,9974,3-Fluorobenzyl chloride,,,456-42-8,PubChem 동의어
+O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1,leaf,lapatinib,71582331,SCHEMBL3010368,,,,
+OCc1cccc(F)c1,leaf,lapatinib,68008,3-Fluorobenzyl alcohol,,,456-47-3,PubChem 동의어
+CC(C)C(=O)C(=O)O,leaf,valsartan,49,3-Methyl-2-oxobutanoic acid,,,759-05-7,PubChem 동의어
+CCCCC(=O)Cl,leaf,valsartan,61186,Valeryl chloride,,,638-29-9,PubChem 동의어
+C[Si](C)(C)N=[N+]=[N-],leaf,valsartan,78378,azidotrimethylsilane,,,4648-54-8,PubChem 동의어
+N#Cc1ccccc1-c1ccc(CN)cc1,leaf,valsartan,1393341,133690-92-3,,,133690-92-3,PubChem 동의어
+NCc1ccc(Br)cc1,leaf,valsartan,77571,4-Bromobenzylamine,,,3959-07-7,PubChem 동의어
+OB(O)c1ccccc1-c1nn[nH]n1,leaf,valsartan,11171482,2-(Tetrazol-5-yl)phenylboronic acid,,,155884-01-8,PubChem 동의어
+Brc1ccccc1-c1nn[nH]n1,leaf,valsartan,560689,5-(2-Bromophenyl)-1H-tetrazole,,,73096-42-1,PubChem 동의어
+CC1(C)OB(c2ccc(CN)cc2)OC1(C)C,leaf,valsartan,2773208,4-Aminomethylphenylboronic acid pinacol ester,,,138500-88-6,PubChem 동의어
+CCN(C(C)C)C(C)C,reagent,imatinib,81531,"N,N-Diisopropylethylamine",다이아이소프로필에틸아민,염기,7087-68-5,PubChem 동의어
+CN(C)[P+](On1nnc2ccccc21)(N(C)C)N(C)C.F[P-](F)(F)(F)(F)F,reagent,imatinib,151348,Benzotriazol-1-yloxy-tris(dimethylamino)phosphonium hexafluorophosphate,BOP,커플링 시약,56602-33-6,PubChem 동의어
+O=C(O[Na])O[Na],reagent,lapatinib,516885,orb1940394,탄산나트륨,염기,497-19-8,PubChem 이 이 표기에서 CAS 를 안 돌려줘 손으로 적었다
+CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+],reagent,lapatinib,5049666,4VU0JE4YSK,트라이아세톡시수소화붕소나트륨,환원제,56553-60-7,PubChem 동의어
+O=C(O[K])O[K],reagent,lapatinib,516886,AKOS040765858,탄산칼륨,염기,584-08-7,PubChem 이 이 표기에서 CAS 를 안 돌려줘 손으로 적었다
+CCN(CC)CC,reagent,lapatinib,8471,TRIETHYLAMINE,트라이에틸아민,염기,121-44-8,PubChem 동의어
+O=P(Cl)(Cl)Cl,reagent,lapatinib,24813,PHOSPHORUS OXYCHLORIDE,옥시염화인,할로젠화 시약,10025-87-3,PubChem 동의어
+CCCC[Sn](=O)CCCC,reagent,valsartan,61221,Dibutyltin oxide,다이뷰틸주석 산화물,촉매,818-08-6,PubChem 동의어
+CC(=O)O,reagent,valsartan,176,acetic acid,아세트산,산,64-19-7,PubChem 동의어
+[BH3-]C#N.[Na+],reagent,valsartan,5003444,sodium cyanohydridoborate,사이아노수소화붕소나트륨,환원제,25895-60-7,PubChem 동의어

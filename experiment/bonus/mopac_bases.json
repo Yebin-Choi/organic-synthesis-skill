@@ -1,0 +1,189 @@
+{
+ "model": "MOPAC PM6 + COSMO(EPS=78.4)",
+ "stage": "bonus",
+ "created_at": "2026-12-13T16:22:01.888844+00:00",
+ "mopac_version": "23.2.5",
+ "question": "조건 모델이 추천한 염기가 쓸 만한 세기인지 계산으로 확인할 수 있는가",
+ "quantity": "D = ΔHf(B) - ΔHf(BH+), 단위 kcal/mol. 클수록 센 염기다. 양성자 자체의 에너지는 모든 염기에 같게 들어가므로 뺐다",
+ "absolute_pka_reported": false,
+ "why_not": "PM6 는 절대 pKa 를 낼 정확도가 없다. 순위만 쓴다",
+ "n_bases": 6,
+ "rank_by_calculation": [
+  "다이아이소프로필에틸아민",
+  "트라이에틸아민",
+  "피페리딘",
+  "N-메틸모르폴린",
+  "aniline",
+  "pyridine"
+ ],
+ "rank_by_experiment": [
+  "다이아이소프로필에틸아민",
+  "피페리딘",
+  "트라이에틸아민",
+  "N-메틸모르폴린",
+  "pyridine",
+  "aniline"
+ ],
+ "concordant_pairs": 13,
+ "total_pairs": 15,
+ "rank_agreement": 0.867,
+ "rows": [
+  {
+   "ko": "트라이에틸아민",
+   "en": "triethylamine",
+   "smiles": "CCN(CC)CC",
+   "protonated_smiles": "CC[NH+](CC)CC",
+   "pka_conj_acid": 10.75,
+   "recommended_by_models": true,
+   "heat_neutral_kcal": -25.7171,
+   "heat_cation_kcal": 59.77042,
+   "proton_affinity_proxy": -85.49,
+   "status": "ok",
+   "mopac": {
+    "neutral": {
+     "heat_kcal": -25.7171,
+     "exit": 0,
+     "ended_normally": false,
+     "n_atoms": 22
+    },
+    "cation": {
+     "heat_kcal": 59.77042,
+     "exit": 0,
+     "ended_normally": false,
+     "n_atoms": 23
+    }
+   }
+  },
+  {
+   "ko": "다이아이소프로필에틸아민",
+   "en": "N,N-diisopropylethylamine",
+   "smiles": "CCN(C(C)C)C(C)C",
+   "protonated_smiles": "CC[NH+](C(C)C)C(C)C",
+   "pka_conj_acid": 11.4,
+   "recommended_by_models": true,
+   "heat_neutral_kcal": -33.05712,
+   "heat_cation_kcal": 47.94351,
+   "proton_affinity_proxy": -81.0,
+   "status": "ok",
+   "mopac": {
+    "neutral": {
+     "heat_kcal": -33.05712,
+     "exit": 0,
+     "ended_normally": false,
+     "n_atoms": 28
+    },
+    "cation": {
+     "heat_kcal": 47.94351,
+     "exit": 0,
+     "ended_normally": false,
+     "n_atoms": 29
+    }
+   }
+  },
+  {
+   "ko": "pyridine",
+   "en": "pyridine",
+   "smiles": "c1ccncc1",
+   "protonated_smiles": "c1cc[nH+]cc1",
+   "pka_conj_acid": 5.23,
+   "recommended_by_models": true,
+   "heat_neutral_kcal": 28.14881,
+   "heat_cation_kcal": 125.37468,
+   "proton_affinity_proxy": -97.23,
+   "status": "ok",
+   "mopac": {
+    "neutral": {
+     "heat_kcal": 28.14881,
+     "exit": 0,
+     "ended_normally": false,
+     "n_atoms": 11
+    },
+    "cation": {
+     "heat_kcal": 125.37468,
+     "exit": 0,
+     "ended_normally": false,
+     "n_atoms": 12
+    }
+   }
+  },
+  {
+   "ko": "피페리딘",
+   "en": "piperidine",
+   "smiles": "C1CCNCC1",
+   "protonated_smiles": "C1CC[NH2+]CC1",
+   "pka_conj_acid": 11.12,
+   "recommended_by_models": false,
+   "heat_neutral_kcal": -17.9968,
+   "heat_cation_kcal": 67.57084,
+   "proton_affinity_proxy": -85.57,
+   "status": "ok",
+   "mopac": {
+    "neutral": {
+     "heat_kcal": -17.9968,
+     "exit": 0,
+     "ended_normally": false,
+     "n_atoms": 17
+    },
+    "cation": {
+     "heat_kcal": 67.57084,
+     "exit": 0,
+     "ended_normally": false,
+     "n_atoms": 18
+    }
+   }
+  },
+  {
+   "ko": "N-메틸모르폴린",
+   "en": "N-methylmorpholine",
+   "smiles": "CN1CCOCC1",
+   "protonated_smiles": "C[NH+]1CCOCC1",
+   "pka_conj_acid": 7.38,
+   "recommended_by_models": false,
+   "heat_neutral_kcal": -51.25105,
+   "heat_cation_kcal": 38.17951,
+   "proton_affinity_proxy": -89.43,
+   "status": "ok",
+   "mopac": {
+    "neutral": {
+     "heat_kcal": -51.25105,
+     "exit": 0,
+     "ended_normally": false,
+     "n_atoms": 18
+    },
+    "cation": {
+     "heat_kcal": 38.17951,
+     "exit": 0,
+     "ended_normally": false,
+     "n_atoms": 19
+    }
+   }
+  },
+  {
+   "ko": "aniline",
+   "en": "aniline",
+   "smiles": "Nc1ccccc1",
+   "protonated_smiles": "[NH3+]c1ccccc1",
+   "pka_conj_acid": 4.61,
+   "recommended_by_models": false,
+   "heat_neutral_kcal": 14.69885,
+   "heat_cation_kcal": 106.71805,
+   "proton_affinity_proxy": -92.02,
+   "status": "ok",
+   "mopac": {
+    "neutral": {
+     "heat_kcal": 14.69885,
+     "exit": 0,
+     "ended_normally": false,
+     "n_atoms": 14
+    },
+    "cation": {
+     "heat_kcal": 106.71805,
+     "exit": 0,
+     "ended_normally": false,
+     "n_atoms": 15
+    }
+   }
+  }
+ ],
+ "code_sha256": "37dbb28d2d7c7a6ea04cb0880e4f4c7aac607f963e7e7a76f18eff490a855844"
+}

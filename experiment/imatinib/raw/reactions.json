@@ -1,0 +1,65 @@
+{
+ "candidate": "imatinib",
+ "source": "results/imatinib/raw/aizynth_run.json",
+ "routes_considered": 3,
+ "top_route_steps": 2,
+ "n_reactions": 8,
+ "reactions": [
+  {
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 1,
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "imatinib",
+   "route_rank": 0,
+   "depth": 3,
+   "reaction_smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1.Cc1ccc(N)cc1N>>Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 1,
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 3,
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=S(Cl)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "imatinib",
+   "route_rank": 1,
+   "depth": 3,
+   "reaction_smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1.Cc1ccc(N)cc1N>>Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "imatinib",
+   "route_rank": 2,
+   "depth": 1,
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1.Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1>>Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "imatinib",
+   "route_rank": 2,
+   "depth": 3,
+   "reaction_smiles": "CN1CCN(Cc2ccc(C(=O)O)cc2)CC1.O=C(Cl)C(=O)Cl>>CN1CCN(Cc2ccc(C(=O)Cl)cc2)CC1",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "imatinib",
+   "route_rank": 2,
+   "depth": 3,
+   "reaction_smiles": "CS(=O)(=O)c1nccc(-c2cccnc2)n1.Cc1ccc(N)cc1N>>Cc1ccc(N)cc1Nc1nccc(-c2cccnc2)n1",
+   "n_reactants": 2
+  }
+ ]
+}

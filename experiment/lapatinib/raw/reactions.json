@@ -1,0 +1,72 @@
+{
+ "candidate": "lapatinib",
+ "source": "results/lapatinib/raw/aizynth_run.json",
+ "routes_considered": 3,
+ "top_route_steps": 3,
+ "n_reactions": 9,
+ "reactions": [
+  {
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 1,
+   "reaction_smiles": "CS(=O)(=O)CCN.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1>>CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 3,
+   "reaction_smiles": "Fc1cccc(CBr)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "lapatinib",
+   "route_rank": 0,
+   "depth": 5,
+   "reaction_smiles": "Nc1ccc(O)c(Cl)c1.O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "lapatinib",
+   "route_rank": 1,
+   "depth": 1,
+   "reaction_smiles": "CS(=O)(=O)CCN.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1>>CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "lapatinib",
+   "route_rank": 1,
+   "depth": 3,
+   "reaction_smiles": "Fc1cccc(CCl)c1.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "lapatinib",
+   "route_rank": 1,
+   "depth": 5,
+   "reaction_smiles": "Nc1ccc(O)c(Cl)c1.O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "lapatinib",
+   "route_rank": 2,
+   "depth": 1,
+   "reaction_smiles": "CS(=O)(=O)CCN.O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1>>CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "lapatinib",
+   "route_rank": 2,
+   "depth": 3,
+   "reaction_smiles": "O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1.OCc1cccc(F)c1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+   "n_reactants": 2
+  },
+  {
+   "candidate": "lapatinib",
+   "route_rank": 2,
+   "depth": 5,
+   "reaction_smiles": "Nc1ccc(O)c(Cl)c1.O=Cc1ccc(-c2ccc3nc[nH]c(=O)c3c2)o1>>O=Cc1ccc(-c2ccc3ncnc(Nc4ccc(O)c(Cl)c4)c3c2)o1",
+   "n_reactants": 2
+  }
+ ]
+}

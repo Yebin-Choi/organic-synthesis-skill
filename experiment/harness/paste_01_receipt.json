@@ -1,0 +1,55 @@
+{
+ "created_at": "2026-12-16T06:52:58.267263+00:00",
+ "mode": "paste",
+ "model": "solar-pro-4",
+ "endpoint": "https://api.upstage.ai/v1/chat/completions",
+ "settings_from": "skill/references/generation_settings.json",
+ "temperature": 0.2,
+ "reasoning_effort": "high",
+ "max_tokens": 128000,
+ "context_limit_tokens": 512000,
+ "output_limit_tokens": 128000,
+ "usage": {
+  "prompt_tokens": 29735,
+  "completion_tokens": 16960,
+  "total_tokens": 46695,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 13360,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "seconds": 62.3,
+ "finish_reason": "stop",
+ "status": "ok",
+ "output_was_fenced": false,
+ "read_check": {
+  "expected": {
+   "skill/references/pipeline.md": "PIPE-6V1D",
+   "skill/references/facts.json": "FACTS-3B8R"
+  },
+  "note": "paste 모드에서는 파일 열람을 검증하지 않는다"
+ },
+ "gate": null,
+ "revisions": 0,
+ "tool_trace": null,
+ "inputs": {
+  "skill/references/style.md": "b8d87b6757b8aa4a2ea86c2b6bb75e5261f2321155de32e2b8697a5cdf2b3af8",
+  "skill/references/report_outline.md": "9279eeab12302608d1e5ac0704e44a68969ad4ab122505ccb6f16608207517df",
+  "skill/references/pipeline.md": "ea02a2a1d3252e116f39f54422aae3a8fc774f49ca4f9781baf857a8f29beaff",
+  "skill/references/facts.json": "f5ec897af90570af77dac302955163aa29dcd867096c849f8302e1a2654e4234",
+  "skill/references/report_template.md": "471d4bb858a0a7fa7bebf7f31f6fa58fa9fb2e482b51ad18142572cc980a4a9e",
+  "skill/SKILL.md": "9ae79ba686a49f4b7c9e4f0508bcb0c25cb943be8f739553932f5b0b50c54e83"
+ },
+ "output": {
+  "path": "report/_harness_paste_01.md",
+  "characters": 8800,
+  "sha256": "b2c8739652ac80c7215714a54fd4c7e2c48ad15f603bd4c63fe9dfcc40a00705"
+ },
+ "code_sha256": "da2181a519efa1f1967752573164c792311f8ab1cd798dec7813d00aaa4eabb9"
+}

@@ -1,0 +1,97 @@
+{
+ "model": "EPI Suite 4.11 물성 데이터베이스 + OECD GD 39 판단 규칙",
+ "stage": "bonus",
+ "created_at": "2026-12-13T16:37:33.908022+00:00",
+ "question": "EPI Suite 의 물성값을 GD 39 에 넣으면 흡입독성 시험을 어느 쪽으로 해야 하는가",
+ "rule_applied": "포화 증기 농도 C = P*M/(R*T). P 는 EPI Suite 의 증기압, M 은 분자량, T 는 293.15 K. 이 값이 GHS 급성 흡입독성 증기 구분의 바깥 경계인 20.0 mg/L 에 닿는지로 시험 방식을 가른다",
+ "thresholds_mg_per_l": {
+  "증기 구분 경계": [
+   0.5,
+   2.0,
+   10.0,
+   20.0
+  ],
+  "분진 구분 경계": [
+   0.05,
+   0.5,
+   1.0,
+   5.0
+  ]
+ },
+ "how_values_were_read": "EPI Suite 의 EPI_PHYS.DB 와 EXP_MBVP.DB 에서 CAS 로 직접 읽었다. GUI 를 거치지 않았다. MPBPWIN 의 추정값은 화면에서 단추를 눌러야 나오므로 쓰지 않았다",
+ "n_candidates": 5,
+ "n_found_in_epi_suite": 2,
+ "n_missing_from_epi_suite": 3,
+ "coverage_note": "후보 5종 가운데 2종만 EPI Suite 데이터베이스에 있다. 없는 쪽은 자료가 만들어진 뒤에 쓰인 약이다",
+ "n_that_cannot_be_tested_as_vapour": 2,
+ "rows": [
+  {
+   "name_en": "celecoxib",
+   "name_ko": "celecoxib",
+   "chembl_id": "CHEMBL118",
+   "cas": "169590-42-5",
+   "molecular_weight_rdkit": 381.38,
+   "found_in_epi_suite": true,
+   "epi_suite_name": "Celecoxib",
+   "melting_point_c": 158.0,
+   "boiling_point_c": null,
+   "vapour_pressure_mmhg": 1.19e-09,
+   "vapour_pressure_kind": "추정값",
+   "vapour_pressure_temp_c": 25.0,
+   "vapour_pressure_reference": "NEELY,WB & BLAU,GE (1985)",
+   "physical_form_at_20c": "고체",
+   "saturated_vapour_concentration_mg_per_l": 2.48e-08,
+   "svc_reaches_the_vapour_limit": false,
+   "ghs_category_if_tested_as_vapour": 1,
+   "gd39_route": "증기로는 분류 경계에 닿지 못한다. 분진이나 에어로졸로 시험해야 한다"
+  },
+  {
+   "name_en": "imatinib",
+   "name_ko": "imatinib",
+   "chembl_id": "CHEMBL941",
+   "cas": "152459-95-5",
+   "molecular_weight_rdkit": 493.62,
+   "found_in_epi_suite": false,
+   "why": "EPI Suite 가 들고 있는 물성 데이터베이스에 이 CAS 가 없다. 자료가 2008~2010년이라 그 뒤에 쓰인 약은 빠져 있다"
+  },
+  {
+   "name_en": "lapatinib",
+   "name_ko": "lapatinib",
+   "chembl_id": "CHEMBL554",
+   "cas": "231277-92-2",
+   "molecular_weight_rdkit": 581.07,
+   "found_in_epi_suite": false,
+   "why": "EPI Suite 가 들고 있는 물성 데이터베이스에 이 CAS 가 없다. 자료가 2008~2010년이라 그 뒤에 쓰인 약은 빠져 있다"
+  },
+  {
+   "name_en": "valsartan",
+   "name_ko": "valsartan",
+   "chembl_id": "CHEMBL1069",
+   "cas": "137862-53-4",
+   "molecular_weight_rdkit": 435.53,
+   "found_in_epi_suite": false,
+   "why": "EPI Suite 가 들고 있는 물성 데이터베이스에 이 CAS 가 없다. 자료가 2008~2010년이라 그 뒤에 쓰인 약은 빠져 있다"
+  },
+  {
+   "name_en": "acetaminophen",
+   "name_ko": "acetaminophen",
+   "chembl_id": "CHEMBL112",
+   "cas": "103-90-2",
+   "molecular_weight_rdkit": 151.16,
+   "found_in_epi_suite": true,
+   "epi_suite_name": "ACETAMIDE, N-(4-HYDROXYPHENYL)",
+   "melting_point_c": 170.0,
+   "boiling_point_c": null,
+   "vapour_pressure_mmhg": 7e-06,
+   "vapour_pressure_kind": "추정값",
+   "vapour_pressure_temp_c": 25.0,
+   "vapour_pressure_reference": "NEELY,WB & BLAU,GE (1985)",
+   "physical_form_at_20c": "고체",
+   "saturated_vapour_concentration_mg_per_l": 5.79e-05,
+   "svc_reaches_the_vapour_limit": false,
+   "ghs_category_if_tested_as_vapour": 1,
+   "gd39_route": "증기로는 분류 경계에 닿지 못한다. 분진이나 에어로졸로 시험해야 한다"
+  }
+ ],
+ "code_sha256": "ac7df721ae8b87b35f30414f132ce64b9d54f8ddad98b6522c68f1f1e08ea8cc"
+}

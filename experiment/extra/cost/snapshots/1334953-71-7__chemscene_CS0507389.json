@@ -1,0 +1,14 @@
+{
+  "cas": "1334953-71-7",
+  "supplier": "ChemScene",
+  "product_no": "CS-0507389",
+  "url": "https://www.chemscene.com/product/1334953-71-7.html",
+  "found": true,
+  "fetched_at": "2026-12-16T21:40:00+09:00",
+  "method": "browser (제품 블록만 추림)",
+  "note": "카탈로그에 있고 포장 2종이 뜨지만 두 포장 모두 가격이 Inquiry 다",
+  "raw_sha256": "7154531dc128358d67fffdd6b697c409ff6ff914f7246b650ccd9c2d7725407e",
+  "raw_chars": 176,
+  "raw_text": "CAS No. 1334953-71-7\nCat. No.\tCS-0507389\nPurity\t>=98%\nMDL No.\tMFCD26387856\nStructure of 1334953-71-7\nSize\t\tGlobal Stock\tPrice \tQuantity\n250mg\t\tInquiry\n1g\t\tInquiry\n Bulk Inquiry",
+  "snapshot_file": "1334953-71-7__chemscene_CS0507389.json"
+}
