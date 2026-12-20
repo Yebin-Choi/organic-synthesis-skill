@@ -1,0 +1,262 @@
+{
+ "note": "ASKCOS/Parrot 가 돌려주는 시약·용매 SMILES 를 보고서에 쓸 이름으로 옮긴 표. scripts/verify_reagent_names.py 가 PubChem 에서 이름으로 받아온 구조와 RDKit 정규 SMILES 가 같은지 대조한다. 대조에 실패한 항목은 보고서에서 SMILES 그대로 쓴다.",
+ "map": {
+  "CN(C)C=O": {
+   "ko": "다이메틸폼아마이드",
+   "en": "N,N-dimethylformamide",
+   "kind": "용매"
+  },
+  "O": {
+   "ko": "물",
+   "en": "water",
+   "kind": "용매"
+  },
+  "CO": {
+   "ko": "메탄올",
+   "en": "methanol",
+   "kind": "용매"
+  },
+  "ClCCl": {
+   "ko": "다이클로로메테인",
+   "en": "dichloromethane",
+   "kind": "용매"
+  },
+  "O=C(O[Na])O[Na]": {
+   "ko": "탄산나트륨",
+   "en": "sodium carbonate",
+   "kind": "염기"
+  },
+  "O=C(O[K])O[K]": {
+   "ko": "탄산칼륨",
+   "en": "potassium carbonate",
+   "kind": "염기"
+  },
+  "C1CCOC1": {
+   "ko": "테트라하이드로퓨란",
+   "en": "tetrahydrofuran",
+   "kind": "용매"
+  },
+  "CCN(CC)CC": {
+   "ko": "트라이에틸아민",
+   "en": "triethylamine",
+   "kind": "염기"
+  },
+  "CCO": {
+   "ko": "에탄올",
+   "en": "ethanol",
+   "kind": "용매"
+  },
+  "Cc1ccccc1": {
+   "ko": "톨루엔",
+   "en": "toluene",
+   "kind": "용매"
+  },
+  "[Pd]": {
+   "ko": "팔라듐",
+   "en": "palladium",
+   "kind": "촉매"
+  },
+  "CC(=O)O": {
+   "ko": "아세트산",
+   "en": "acetic acid",
+   "kind": "산"
+  },
+  "Cl": {
+   "ko": "염화수소",
+   "en": "hydrogen chloride",
+   "kind": "산"
+  },
+  "CCN(C(C)C)C(C)C": {
+   "ko": "다이아이소프로필에틸아민",
+   "en": "N,N-diisopropylethylamine",
+   "kind": "염기"
+  },
+  "CN(C)[P+](On1nnc2ccccc21)(N(C)C)N(C)C.F[P-](F)(F)(F)(F)F": {
+   "ko": "BOP",
+   "en": "benzotriazol-1-yloxytris(dimethylamino)phosphonium hexafluorophosphate",
+   "kind": "커플링 시약"
+  },
+  "[NaH]": {
+   "ko": "수소화나트륨",
+   "en": "sodium hydride",
+   "kind": "염기"
+  },
+  "CC(=O)O[BH-](OC(C)=O)OC(C)=O.[Na+]": {
+   "ko": "트라이아세톡시수소화붕소나트륨",
+   "en": "sodium triacetoxyborohydride",
+   "kind": "환원제"
+  },
+  "O=P(Cl)(Cl)Cl": {
+   "ko": "옥시염화인",
+   "en": "phosphoryl chloride",
+   "kind": "할로젠화 시약"
+  },
+  "[BH3-]C#N.[Na+]": {
+   "ko": "사이아노수소화붕소나트륨",
+   "en": "sodium cyanoborohydride",
+   "kind": "환원제"
+  },
+  "c1ccc([PH](c2ccccc2)(c2ccccc2)[Pd]([PH](c2ccccc2)(c2ccccc2)c2ccccc2)([PH](c2ccccc2)(c2ccccc2)c2ccccc2)[PH](c2ccccc2)(c2ccccc2)c2ccccc2)cc1": {
+   "ko": "트라이페닐포스핀 팔라듐 착물",
+   "en": "tetrakis(triphenylphosphine)palladium(0)",
+   "kind": "촉매",
+   "verified": false,
+   "note": "ASKCOS 가 돌려준 SMILES 는 인에 수소가 하나씩 더 붙어 있어(P 가 [PH]) 조성식이 C72H64P4Pd 로 나온다. PubChem 의 Pd(PPh3)4 는 C72H60P4Pd 다. 같은 착물을 가리키지만 표기가 어긋나므로 이름을 단정하지 않고 '착물' 로 적는다."
+  },
+  "BrB(Br)Br": {
+   "ko": "삼브로민화붕소",
+   "en": "boron tribromide",
+   "kind": "탈보호 시약"
+  },
+  "c1ccncc1": {
+   "ko": "피리딘",
+   "en": "pyridine",
+   "kind": "염기"
+  },
+  "O=S(Cl)Cl": {
+   "ko": "염화싸이오닐",
+   "en": "thionyl chloride",
+   "kind": "할로젠화 시약"
+  },
+  "CC(C)=O": {
+   "ko": "아세톤",
+   "en": "acetone",
+   "kind": "용매"
+  },
+  "CCCC[Sn](=O)CCCC": {
+   "ko": "다이뷰틸주석 산화물",
+   "en": "dibutyltin oxide",
+   "kind": "촉매"
+  },
+  "O[Na]": {
+   "ko": "수산화나트륨",
+   "en": "sodium hydroxide",
+   "kind": "염기"
+  },
+  "CCOC(C)=O": {
+   "ko": "아세트산에틸",
+   "en": "ethyl acetate",
+   "kind": "용매"
+  },
+  "Br": {
+   "ko": "브로민화수소",
+   "en": "hydrogen bromide",
+   "kind": "산"
+  },
+  "CCCCO": {
+   "ko": "1-뷰탄올",
+   "en": "1-butanol",
+   "kind": "용매"
+  },
+  "CC#N": {
+   "ko": "아세토나이트릴",
+   "en": "acetonitrile",
+   "kind": "용매"
+  },
+  "[K]I": {
+   "ko": "아이오딘화칼륨",
+   "en": "potassium iodide",
+   "kind": "첨가제"
+  },
+  "CC(C)(C)O[K]": {
+   "ko": "칼륨 tert-부톡사이드",
+   "en": "potassium tert-butoxide",
+   "kind": "염기"
+  },
+  "Cc1ccccc1C": {
+   "ko": "o-자일렌",
+   "en": "o-xylene",
+   "kind": "용매"
+  },
+  "CS(C)=O": {
+   "ko": "다이메틸설폭사이드",
+   "en": "dimethyl sulfoxide",
+   "kind": "용매"
+  },
+  "C(=NC1CCCCC1)=NC1CCCCC1": {
+   "ko": "다이사이클로헥실카보다이이미드",
+   "en": "N,N'-dicyclohexylcarbodiimide",
+   "kind": "커플링 시약"
+  },
+  "C1COCCO1": {
+   "ko": "1,4-다이옥세인",
+   "en": "1,4-dioxane",
+   "kind": "용매"
+  },
+  "CC(C)(C)OC(=O)N=NC(=O)OC(C)(C)C": {
+   "ko": "다이-tert-뷰틸 아조다이카복실레이트",
+   "en": "di-tert-butyl azodicarboxylate",
+   "kind": "미츠노부 시약"
+  },
+  "CC(C)O": {
+   "ko": "2-프로판올",
+   "en": "2-propanol",
+   "kind": "용매"
+  },
+  "CCCCP(CCCC)CCCC": {
+   "ko": "트라이뷰틸포스핀",
+   "en": "tributylphosphine",
+   "kind": "포스핀"
+  },
+  "CN1CCCC1=O": {
+   "ko": "N-메틸-2-피롤리돈",
+   "en": "N-methyl-2-pyrrolidone",
+   "kind": "용매"
+  },
+  "COCCOC": {
+   "ko": "1,2-다이메톡시에테인",
+   "en": "1,2-dimethoxyethane",
+   "kind": "용매"
+  },
+  "C[Al](C)C": {
+   "ko": "트라이메틸알루미늄",
+   "en": "trimethylaluminium",
+   "kind": "루이스 산"
+  },
+  "ClC(Cl)Cl": {
+   "ko": "클로로폼",
+   "en": "chloroform",
+   "kind": "용매"
+  },
+  "ClCCCl": {
+   "ko": "1,2-다이클로로에테인",
+   "en": "1,2-dichloroethane",
+   "kind": "용매"
+  },
+  "O=C(N=NC(=O)N1CCCCC1)N1CCCCC1": {
+   "ko": "아조다이카보닐다이피페리딘",
+   "en": "1,1'-(azodicarbonyl)dipiperidine",
+   "kind": "미츠노부 시약"
+  },
+  "O=C([O-])[O-].[Cs+].[Cs+]": {
+   "ko": "탄산세슘",
+   "en": "cesium carbonate",
+   "kind": "염기"
+  },
+  "O=C([O-])[O-].[K+].[K+]": {
+   "ko": "탄산칼륨",
+   "en": "potassium carbonate",
+   "kind": "염기"
+  },
+  "O=C([O-])[O-].[Na+].[Na+]": {
+   "ko": "탄산나트륨",
+   "en": "sodium carbonate",
+   "kind": "염기"
+  },
+  "[H][H]": {
+   "ko": "수소",
+   "en": "hydrogen",
+   "kind": "기체 시약"
+  },
+  "c1ccc(P(c2ccccc2)c2ccccc2)cc1": {
+   "ko": "트라이페닐포스핀",
+   "en": "triphenylphosphine",
+   "kind": "포스핀"
+  },
+  "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1": {
+   "ko": "테트라키스(트라이페닐포스핀)팔라듐(0)",
+   "en": "tetrakis(triphenylphosphine)palladium(0)",
+   "kind": "촉매"
+  }
+ }
+}

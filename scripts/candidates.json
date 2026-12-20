@@ -1,0 +1,67 @@
+[
+ {
+  "key": "celecoxib",
+  "name_ko": "셀레콕시브",
+  "smiles": "Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+  "mw": 381.38,
+  "formula": "C17H14F3N3O2S",
+  "heavy_atoms": 26,
+  "rings": 3,
+  "rotatable": 3,
+  "tpsa": 77.98,
+  "chembl_id": "CHEMBL118",
+  "cas": "169590-42-5"
+ },
+ {
+  "key": "imatinib",
+  "name_ko": "이마티닙",
+  "smiles": "Cc1ccc(NC(=O)c2ccc(CN3CCN(C)CC3)cc2)cc1Nc1nccc(-c2cccnc2)n1",
+  "mw": 493.62,
+  "formula": "C29H31N7O",
+  "heavy_atoms": 37,
+  "rings": 5,
+  "rotatable": 7,
+  "tpsa": 86.28,
+  "chembl_id": "CHEMBL941",
+  "cas": "152459-95-5"
+ },
+ {
+  "key": "lapatinib",
+  "name_ko": "라파티닙",
+  "smiles": "CS(=O)(=O)CCNCc1ccc(-c2ccc3ncnc(Nc4ccc(OCc5cccc(F)c5)c(Cl)c4)c3c2)o1",
+  "mw": 581.07,
+  "formula": "C29H26ClFN4O4S",
+  "heavy_atoms": 40,
+  "rings": 5,
+  "rotatable": 11,
+  "tpsa": 106.35,
+  "chembl_id": "CHEMBL554",
+  "cas": "231277-92-2"
+ },
+ {
+  "key": "valsartan",
+  "name_ko": "발사르탄",
+  "smiles": "CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)C(C(=O)O)C(C)C",
+  "mw": 435.53,
+  "formula": "C24H29N5O3",
+  "heavy_atoms": 32,
+  "rings": 3,
+  "rotatable": 10,
+  "tpsa": 112.07,
+  "chembl_id": "CHEMBL1069",
+  "cas": "137862-53-4"
+ },
+ {
+  "key": "acetaminophen",
+  "name_ko": "아세트아미노펜",
+  "smiles": "CC(=O)Nc1ccc(O)cc1",
+  "mw": 151.16,
+  "formula": "C8H9NO2",
+  "heavy_atoms": 11,
+  "rings": 1,
+  "rotatable": 1,
+  "tpsa": 49.33,
+  "chembl_id": "CHEMBL112",
+  "cas": "103-90-2"
+ }
+]
